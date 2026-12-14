@@ -269,6 +269,15 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .user-pop button:hover { background: var(--blue-100); }
 
+/* MP Context Display */
+.mp-context {
+  display: flex; align-items: center; gap: 8px; padding: 8px 12px;
+  background: var(--blue-50); border: 1px solid var(--blue-200); border-radius: 8px;
+  font-size: .85rem;
+}
+.mp-context .context-label { color: var(--ink-3); font-weight: 500; }
+.mp-context .constituency-value { color: var(--navy-900); font-weight: 600; }
+
 .body {
   flex: 1; min-height: 0;
   display: grid; grid-template-columns: 252px minmax(0, 1fr) 300px;
@@ -439,16 +448,31 @@ ul { margin: 0; padding: 0; list-style: none; }
 .prompt-title { margin-top: 16px; font-size: .9rem; font-weight: 700; color: var(--navy-900); }
 .prompt-help { margin-top: 5px; color: var(--ink-2); font-size: .78rem; line-height: 1.45; }
 .prompt-list { display: grid; gap: 8px; margin-top: 10px; }
-.prompt-suggestion {
-  width: 100%; display: grid; gap: 3px; padding: 10px 11px;
-  text-align: left; background: var(--blue-50); color: var(--ink);
-  border: 1px solid var(--line); border-radius: 9px;
-  transition: background .15s, border-color .15s;
+.prompt-simple {
+  width: 100%; display: flex; align-items: center; gap: 12px; padding: 10px 12px;
+  text-align: left; background: transparent; color: var(--ink);
+  border: 0; border-radius: 6px;
+  transition: background .15s;
+  font-size: .9rem; font-weight: 500;
 }
-.prompt-suggestion strong { color: var(--blue-ink); font-size: .83rem; font-weight: 600; }
-.prompt-suggestion span { color: var(--ink-2); font-size: .76rem; line-height: 1.4; }
-.prompt-suggestion:hover:not(:disabled) { background: var(--blue-100); border-color: var(--blue-200); }
-.prompt-suggestion:disabled { opacity: .78; cursor: progress; }
+.prompt-simple .icon { width: 18px; height: 18px; color: var(--navy-700); flex: none; }
+.prompt-simple:hover:not(:disabled) { background: var(--blue-50); }
+.prompt-simple:disabled { opacity: .6; cursor: progress; }
+
+/* AI Disclaimer */
+.ai-disclaimer {
+  background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 8px;
+  padding: 12px 14px; margin: 10px 0; font-size: .85rem; color: var(--gold-ink);
+  line-height: 1.5;
+}
+.ai-disclaimer strong { color: #c97b18; }
+
+/* Duplicate Question Warning */
+.duplicate-warning {
+  background: #fef3c7; border-left: 4px solid #d97706;
+  padding: 10px 12px; margin: 8px 0; border-radius: 4px;
+  font-size: .85rem; color: #92400e;
+}
 
 /* Toast */
 .toast {

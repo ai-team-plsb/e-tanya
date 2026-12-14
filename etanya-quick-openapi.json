@@ -1,0 +1,82 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "E-Tanya Penyerahan Soalan",
+    "description": "Menyemak soalan Parlimen dengan soalan yang telah dikemukakan oleh Ahli Parlimen lain dan merekodkannya jika tiada pertindihan.",
+    "version": "1.0"
+  },
+  "servers": [
+    {
+      "url": "https://lq1k58qkie.execute-api.ap-southeast-2.amazonaws.com"
+    }
+  ],
+  "paths": {
+    "/submit-question": {
+      "post": {
+        "operationId": "submitQuestion",
+        "summary": "Semak pertindihan dan hantar soalan Parlimen",
+        "description": "Gunakan apabila Ahli Parlimen meminta untuk menghantar draf soalan. Operasi ini menyemak sama ada soalan 90 peratus atau lebih serupa dengan soalan yang telah dikemukakan oleh mana-mana Ahli Parlimen. Jika status ialah duplicate, soalan TIDAK disimpan; maklumkan peratus persamaan, nama Ahli Parlimen dan soalan asal. Jika status ialah saved, soalan telah direkodkan.",
+        "x-amzn-operation-type": "write",
+        "requestBody": {
+          "required": true,
+          "description": "Butiran soalan yang hendak dihantar.",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "description": "Soalan Parlimen dan maklumat Ahli Parlimen.",
+                "required": ["question", "mpName"],
+                "properties": {
+                  "question": {
+                    "type": "string",
+                    "description": "Teks penuh draf soalan Parlimen yang hendak dihantar."
+                  },
+                  "mpName": {
+                    "type": "string",
+                    "description": "Nama penuh Ahli Parlimen yang menghantar soalan, daripada konteks log masuk."
+                  },
+                  "constituency": {
+                    "type": "string",
+                    "description": "Kawasan Parlimen Ahli, daripada konteks log masuk."
+                  },
+                  "questionType": {
+                    "type": "string",
+                    "description": "Jenis soalan: lisan atau bertulis."
+                  },
+                  "forceSubmit": {
+                    "type": "string",
+                    "description": "Isi true hanya jika Ahli secara jelas mahu tetap menghantar walaupun soalan serupa telah wujud. Jika tidak, isi false."
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Keputusan semakan pertindihan.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": { "type": "string", "description": "saved jika soalan direkodkan, duplicate jika soalan serupa telah wujud, error jika gagal." },
+                    "success": { "type": "boolean", "description": "true jika soalan disimpan." },
+                    "similarity": { "type": "number", "description": "Peratus persamaan dengan soalan sedia ada." },
+                    "matchedMpName": { "type": "string", "description": "Nama Ahli Parlimen yang telah mengemukakan soalan serupa." },
+                    "matchedQuestion": { "type": "string", "description": "Teks soalan serupa yang telah dikemukakan." },
+                    "questionId": { "type": "string", "description": "ID rekod soalan jika disimpan." },
+                    "message": { "type": "string", "description": "Mesej ringkas untuk dipaparkan kepada Ahli." }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {}
+  }
+}

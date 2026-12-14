@@ -96,6 +96,26 @@
     });
   }
 
+  /* Kawasan MP daripada log masuk (disimpan oleh login.html), contohnya "P110 Klang" */
+  const mpConstituency = sessionStorage.getItem("etanyaConstituency") || "";
+
+  /* Padan kawasan ikut kod Parlimen (P110) jika ada, jika tidak ikut nama ("Kawasan Klang" = "Klang") */
+  function seatCode(value) {
+    const match = String(value || "").match(/\bP\.?\s*(\d{2,3})\b/i);
+    return match ? "P" + match[1].padStart(3, "0") : "";
+  }
+
+  function seatName(value) {
+    return String(value || "").replace(/^kawasan\s+/i, "").replace(/\bP\.?\s*\d{2,3}\b/i, "").trim().toLowerCase();
+  }
+
+  function sameSeat(first, second) {
+    if (!first || !second) return false;
+    const codes = [seatCode(first), seatCode(second)];
+    if (codes[0] && codes[1]) return codes[0] === codes[1];
+    return seatName(first) !== "" && seatName(first) === seatName(second);
+  }
+
   function matchesFilter(issue) {
     if (activeFilter === "myArea") return issue.myArea;
     if (activeFilter === "dewan") return Boolean(issue.dewan);
@@ -379,7 +399,8 @@
       "Saya ingin membangkitkan isu ini di Parlimen.",
       `Isu: ${issue.title}.`,
       `Kementerian: ${issue.ministry}.`,
-      `Ringkasan Radar Isu (data contoh demo, bukan fakta sahih): ${formatNumber(issue.mentions24h)} sebutan dalam 24 jam, naik ${issue.change24h}%, sentimen negatif ${issue.sentiment.negative}%.`,
+      issue.area ? `Lokasi: ${issue.area}, kawasan ${issue.constituency}.` : "",
+      `Ringkasan Isu Kawasan (data contoh demo, bukan fakta sahih): ${formatNumber(issue.mentions24h)} sebutan dalam 24 jam, naik ${issue.change24h}%, sentimen negatif ${issue.sentiment.negative}%.`,
       `Rekod Hansard (contoh): ${issue.hansard}`,
       `Sudut yang dicadangkan: ${issue.angle}`,
       issue.myArea ? "Isu ini melibatkan kawasan saya." : "",
@@ -390,7 +411,7 @@
   function buildBriefPrompt(issue) {
     return [
       `Sediakan nota taklimat ringkas untuk isu: ${issue.title}.`,
-      `Konteks daripada Radar Isu (data contoh demo, bukan fakta sahih): kementerian ${issue.ministry}; ${formatNumber(issue.mentions24h)} sebutan dalam 24 jam; sumber utama ${issue.sources.social >= issue.sources.news ? "media sosial" : "berita"}; rekod Hansard: ${issue.hansard}`,
+      `Konteks daripada Isu Kawasan (data contoh demo, bukan fakta sahih): kementerian ${issue.ministry}; ${formatNumber(issue.mentions24h)} sebutan dalam 24 jam; sumber utama ${issue.sources.social >= issue.sources.news ? "media sosial" : "berita"}; rekod Hansard: ${issue.hansard}`,
       "Susun mengikut latar belakang, perkara utama, pihak berkaitan, soalan yang wajar dibangkitkan, dan maklumat yang perlu disahkan."
     ].join(" ");
   }
@@ -407,7 +428,7 @@
       "Sebutan terkini:",
       ...issue.headlines.map((headline) => `- ${headline.text} (${headline.source}, ${headline.time})`),
       "",
-      "Nota: data contoh daripada demo Radar Isu. Sahkan dengan sumber rasmi sebelum digunakan."
+      "Nota: data contoh daripada demo Isu Kawasan. Sahkan dengan sumber rasmi sebelum digunakan."
     ].join("\n");
   }
 
@@ -451,6 +472,7 @@
     parliament.classList.add("parliament-box");
     const facts = el("dl", "parliament-facts");
     [
+      ...(issue.area ? [["Lokasi", `${issue.area} · ${issue.constituency}`]] : []),
       ["Dewan hari ini", issue.dewan ? issue.dewan.label : "Tiada dalam aturan urusan hari ini"],
       ["Rekod Hansard", issue.hansard],
       ["Sudut soalan", issue.angle]
@@ -461,7 +483,7 @@
     if (issue.dewan && issue.dewan.openInDewan) {
       const openDewan = el("button", "draft-action-btn");
       openDewan.type = "button";
-      openDewan.append(icon("i-dewan"), document.createTextNode("Buka dalam Mod Dewan"));
+      openDewan.append(icon("i-dewan"), document.createTextNode("Buka Soalan Tambahan"));
       openDewan.addEventListener("click", () => portal.showView("dewan"));
       parliament.append(openDewan);
     }
@@ -487,10 +509,10 @@
     const saveButton = el("button", "draft-action-btn");
     saveButton.type = "button";
     saveButton.append(icon("i-save"), document.createTextNode("Simpan ke Draf Saya"));
-    saveButton.addEventListener("click", () => portal.addDraft("Radar Isu: " + issue.short, buildDraftContent(issue)));
+    saveButton.addEventListener("click", () => portal.addDraft("Isu Kawasan: " + issue.short, buildDraftContent(issue)));
     actions.append(askButton, briefButton, saveButton);
 
-    const note = el("p", "detail-note", "Butang Pembantu AI menghantar konteks isu ini ke chat dan menyatakan bahawa angkanya ialah data contoh.");
+    const note = el("p", "detail-note", "Butang di atas menghantar konteks isu ini ke Sediakan Soalan dan menyatakan bahawa angkanya ialah data contoh.");
 
     els.detail.append(header, stats, trend, charts, parliament, headlines, actions, note);
   }
@@ -547,10 +569,14 @@
 
   function openIssue(id) {
     if (!data) return;
+    /* Mod Dewan menghantar id generik; buka isu Dewan untuk kawasan MP jika id itu tiada */
+    const target = data.issues.find((issue) => issue.id === id)
+      || data.issues.find((issue) => issue.dewan && issue.dewan.openInDewan)
+      || sortedIssues()[0];
     activeFilter = "all";
     syncFilterButtons();
     portal.showView("radar");
-    selectIssue(id, { focus: true });
+    selectIssue(target.id, { focus: true });
   }
 
   function syncFilterButtons() {
@@ -586,16 +612,22 @@
       if (!response.ok) throw new Error("HTTP " + response.status);
       const json = await response.json();
       if (!json || !json.meta || !Array.isArray(json.issues) || !json.issues.length) {
-        throw new TypeError("Bentuk data Radar Isu tidak sah.");
+        throw new TypeError("Bentuk data Isu Kawasan tidak sah.");
       }
+      /* Setiap MP hanya melihat isu kawasan sendiri. Tanpa kawasan, semua isu dipaparkan. */
+      const mine = json.issues.filter((issue) => sameSeat(issue.constituency, mpConstituency));
+      json.issues = (mine.length ? mine : json.issues).map((issue) => ({
+        ...issue,
+        myArea: sameSeat(issue.constituency, mpConstituency)
+      }));
       data = json;
       selectedId = sortedIssues()[0].id;
       els.updated.textContent = data.meta.updatedLabel || "";
       renderAll();
     } catch (error) {
       els.error.hidden = false;
-      els.error.textContent = "Data Radar Isu tidak dapat dimuatkan. Muat semula halaman.";
-      els.railHelp.textContent = "Data Radar Isu tidak dapat dimuatkan.";
+      els.error.textContent = "Data Isu Kawasan tidak dapat dimuatkan. Muat semula halaman.";
+      els.railHelp.textContent = "Data Isu Kawasan tidak dapat dimuatkan.";
       console.error("Could not load Radar Isu data.", error);
     }
   }

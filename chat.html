@@ -4,12 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b2a56">
-  <title>Pembantu AI e-Tanya | e-Tanya</title>
+  <title>Sediakan Soalan | e-Tanya</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8"/><path d="M8 13h5"/></symbol>
+    <symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 1a4 4 0 0 0-4 4v7a4 4 0 0 0 8 0V5a4 4 0 0 0-4-4z"/><path d="M5 10a7 7 0 0 0 14 0M12 19v3M9 22h6"/></symbol>
+    <symbol id="i-document" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M15 2H9a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1z"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
     <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
     <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
     <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
@@ -33,6 +38,11 @@
     <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
     <symbol id="i-dewan" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-6 10 6z"/></symbol>
+    <symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2 2 7v5l10 5 10-5V7L12 2Z"/><path d="M2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-corner" viewBox="0 0 24 24"><path d="M7 7v7M7 7h7M17 7a10 10 0 0 0-10 10v0M7 17h10a10 10 0 0 0 10-10"/></symbol>
   </svg>
 
   <a class="skip-link" href="#main-content">Langkau ke kandungan utama</a>
@@ -55,10 +65,14 @@
         <button id="bell" class="icon-btn" type="button" aria-label="Notifikasi">
           <svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg>
         </button>
+        <div class="mp-context" id="mp-context" aria-label="Konteks MP">
+          <span class="context-label">Kawasan:</span>
+          <span id="constituency-name" class="constituency-value">—</span>
+        </div>
         <div class="user-menu">
           <button id="user-btn" class="user-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="user-pop">
             <span class="avatar" aria-hidden="true"><svg class="icon"><use href="#i-user"/></svg></span>
-            <span class="who"><strong>YB Ahli Parlimen</strong><small id="user-name">Pengguna berdaftar</small></span>
+            <span class="who"><strong id="mp-title">YB Ahli Parlimen</strong><small id="user-name">Pengguna berdaftar</small></span>
             <svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg>
           </button>
           <div id="user-pop" class="user-pop" hidden>
@@ -71,17 +85,16 @@
     <div class="body">
       <aside class="sidebar" aria-label="Navigasi ruang kerja">
         <nav>
-          <button class="nav-item" id="nav-assistant" type="button" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Pembantu AI e-Tanya</button>
-          <button class="nav-item" id="nav-radar" type="button"><svg class="icon" aria-hidden="true"><use href="#i-radar"/></svg>Radar Isu<span class="nav-badge">Demo</span></button>
-          <button class="nav-item" id="nav-dewan" type="button"><svg class="icon" aria-hidden="true"><use href="#i-dewan"/></svg>Mod Dewan<span class="nav-badge">Demo</span></button>
-          <button class="nav-item" id="nav-drafts" type="button"><svg class="icon" aria-hidden="true"><use href="#i-note"/></svg>Draf Saya</button>
+          <button class="nav-item" id="nav-assistant" type="button" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Sediakan Soalan</button>
+          <button class="nav-item" id="nav-radar" type="button"><svg class="icon" aria-hidden="true"><use href="#i-radar"/></svg>Isu Kawasan<span class="nav-badge">Demo</span></button>
+          <button class="nav-item" id="nav-dewan" type="button"><svg class="icon" aria-hidden="true"><use href="#i-dewan"/></svg>Soalan Tambahan<span class="nav-badge">Demo</span></button>
           <button class="nav-item" id="nav-guide" type="button"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg>Panduan Pengguna</button>
         </nav>
       </aside>
 
       <main id="main-content" class="main" tabindex="-1">
-        <h1 id="page-title" class="sr-only">Pembantu AI e-Tanya</h1>
-        <section id="chat-view" class="chat-card" aria-label="Perbualan dengan Pembantu AI e-Tanya">
+        <h1 id="page-title" class="sr-only">Sediakan Soalan</h1>
+        <section id="chat-view" class="chat-card" aria-label="Perbualan untuk menyediakan soalan Parlimen">
           <p class="responsibility-note" role="note">
             <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
             <span>Jawapan AI ialah draf bantuan, bukan pengesahan rasmi. Ahli Parlimen hendaklah mengesahkan fakta, angka, sumber dan pematuhan peraturan sebelum menggunakan atau mengemukakan kandungan. Tanggungjawab semakan dan penggunaan akhir terletak pada pengguna.</span>
@@ -93,7 +106,7 @@
           <header class="insight-header">
             <div>
               <p class="guide-eyebrow">Demo · Templat produksi</p>
-              <h2 id="radar-title" tabindex="-1">Radar Isu</h2>
+              <h2 id="radar-title" tabindex="-1">Isu Kawasan</h2>
               <p>Isu yang sedang naik dalam berita, media sosial dan aduan awam, dipadankan dengan urusan Dewan hari ini dan kawasan anda.</p>
             </div>
             <p id="radar-updated" class="insight-updated"></p>
@@ -134,7 +147,7 @@
             <section id="radar-detail" class="panel radar-detail" aria-label="Butiran isu"></section>
           </div>
           <details class="panel build-notes">
-            <summary>Cara Radar Isu dibina untuk produksi</summary>
+            <summary>Cara Isu Kawasan dibina untuk produksi</summary>
             <ol class="pipeline">
               <li><strong>Sumber</strong><span>Berita dalam talian (RSS), media sosial awam, aduan awam, Hansard dan Aturan Urusan Mesyuarat harian.</span></li>
               <li><strong>Pengumpulan berjadual</strong><span>Amazon EventBridge Scheduler mencetuskan AWS Lambda atau Step Functions setiap 15 minit. Data mentah disimpan dalam Amazon S3.</span></li>
@@ -150,7 +163,7 @@
           <header class="insight-header">
             <div>
               <p class="guide-eyebrow">Demo simulasi · Dalam Dewan</p>
-              <h2 id="dewan-title" tabindex="-1">Mod Dewan</h2>
+              <h2 id="dewan-title" tabindex="-1">Soalan Tambahan</h2>
               <p>Mendengar jawapan Menteri, mengesan perkara yang tidak dijawab, dan menyediakan soalan tambahan sebelum YB perlu bangun.</p>
             </div>
           </header>
@@ -220,7 +233,7 @@
           <header class="guide-header">
             <p class="guide-eyebrow">Panduan ringkas</p>
             <h2 id="guide-title" tabindex="-1">Cara menggunakan e-Tanya</h2>
-            <p>Gunakan Pembantu AI e-Tanya untuk mendapatkan bantuan menyediakan draf pertanyaan Parlimen.</p>
+            <p>Gunakan <strong>Sediakan Soalan</strong> untuk mendapatkan bantuan AI menyediakan draf soalan Parlimen.</p>
           </header>
           <div class="guide-grid">
             <article class="guide-card">
@@ -268,13 +281,13 @@
             <article class="guide-card">
               <span class="guide-step" aria-hidden="true">7</span>
               <div>
-                <h3>Cuba Radar Isu dan Mod Dewan (demo)</h3>
-                <p><strong>Radar Isu</strong> menunjukkan isu yang sedang naik. <strong>Mod Dewan</strong> mensimulasikan 30 saat sebelum soalan tambahan. Kedua-duanya menggunakan data contoh dan boleh menghantar konteks terus kepada Pembantu AI.</p>
+                <h3>Cuba Isu Kawasan dan Soalan Tambahan (demo)</h3>
+                <p><strong>Isu Kawasan</strong> menunjukkan isu yang sedang naik di kawasan anda. <strong>Soalan Tambahan</strong> mensimulasikan 30 saat sebelum anda bangun untuk soalan tambahan dalam Dewan. Kedua-duanya menggunakan data contoh dan boleh menghantar konteks terus kepada pembantu AI.</p>
               </div>
             </article>
           </div>
-          <p class="guide-note">Jangan masukkan kata laluan atau maklumat sulit ke dalam chat. Untuk kembali, pilih <strong>Pembantu AI e-Tanya</strong> pada menu kiri.</p>
-          <button id="guide-start-chat" class="btn-primary guide-start-chat" type="button">Buka Pembantu AI e-Tanya</button>
+          <p class="guide-note">Jangan masukkan kata laluan atau maklumat sulit ke dalam chat. Untuk kembali, pilih <strong>Sediakan Soalan</strong> pada menu kiri.</p>
+          <button id="guide-start-chat" class="btn-primary guide-start-chat" type="button">Mula sediakan soalan</button>
         </section>
         <section id="draft-view" class="draft-view" aria-labelledby="draft-title" hidden>
           <header class="draft-header">
@@ -316,14 +329,14 @@
         <section class="card">
           <h2><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Urusan Parlimen</h2>
           <h3 class="prompt-title">Prompt pantas</h3>
-          <p class="prompt-help">Pilih untuk terus menghantar arahan kepada Pembantu AI e-Tanya.</p>
+          <p class="prompt-help">Pilih untuk terus menghantar arahan kepada pembantu AI.</p>
           <div id="prompt-list" class="prompt-list" aria-live="polite"></div>
         </section>
         <section class="card" aria-labelledby="rail-radar-title">
-          <h2 id="rail-radar-title"><svg class="icon" aria-hidden="true"><use href="#i-radar"/></svg>Radar Isu</h2>
+          <h2 id="rail-radar-title"><svg class="icon" aria-hidden="true"><use href="#i-radar"/></svg>Isu Kawasan</h2>
           <p id="rail-radar-help" class="prompt-help">Isu paling panas sekarang (data contoh).</p>
           <ul id="rail-radar-list" class="rail-radar-list"></ul>
-          <button id="rail-radar-open" class="rail-link" type="button">Buka Radar Isu</button>
+          <button id="rail-radar-open" class="rail-link" type="button">Buka Isu Kawasan</button>
         </section>
       </aside>
     </div>
@@ -332,6 +345,7 @@
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
 <script src="https://unpkg.com/amazon-quicksight-embedding-sdk@2.12.1/dist/quicksight-embedding-js-sdk.min.js"></script>
+<script src="js/question-utils.js"></script>
 <script>
   const promptStatus = document.getElementById("prompt-status");
   const chatContainer = document.getElementById("chat");
@@ -348,7 +362,6 @@
   const rail = document.getElementById("rail");
   const navAssistant = document.getElementById("nav-assistant");
   const navGuide = document.getElementById("nav-guide");
-  const navDrafts = document.getElementById("nav-drafts");
   const navRadar = document.getElementById("nav-radar");
   const navDewan = document.getElementById("nav-dewan");
   const draftName = document.getElementById("draft-name");
@@ -364,11 +377,17 @@
 
   sessionStorage.removeItem("etanyaEmbedUrl");
 
+  // Get MP context from sessionStorage (set by Lambda in login.html)
+  const mpName = sessionStorage.getItem("etanyaMpName") || "YB Ahli Parlimen";
+  const mpConstituency = sessionStorage.getItem("etanyaConstituency") || "—";
+
   if (!embedUrl) {
     sessionStorage.removeItem("etanyaUsername");
     window.location.replace("login.html");
   } else {
     document.getElementById("user-name").textContent = username;
+    document.getElementById("mp-title").textContent = mpName;
+    document.getElementById("constituency-name").textContent = mpConstituency;
     workspace.hidden = false;
     initializeChat(embedUrl);
   }
@@ -402,10 +421,9 @@
   }
 
   const workspaceViews = {
-    assistant: { section: chatView, nav: navAssistant, title: "Pembantu AI e-Tanya", focusId: "main-content", rail: true },
-    radar: { section: radarView, nav: navRadar, title: "Radar Isu", focusId: "radar-title", rail: false },
-    dewan: { section: dewanView, nav: navDewan, title: "Mod Dewan", focusId: "dewan-title", rail: false },
-    drafts: { section: draftView, nav: navDrafts, title: "Draf Saya", focusId: "draft-title", rail: false },
+    assistant: { section: chatView, nav: navAssistant, title: "Sediakan Soalan", focusId: "main-content", rail: true },
+    radar: { section: radarView, nav: navRadar, title: "Isu Kawasan", focusId: "radar-title", rail: false },
+    dewan: { section: dewanView, nav: navDewan, title: "Soalan Tambahan", focusId: "dewan-title", rail: false },
     guide: { section: guideView, nav: navGuide, title: "Panduan Pengguna e-Tanya", focusId: "guide-title", rail: false }
   };
   let currentView = "assistant";
@@ -659,17 +677,39 @@
     setDraftStatus("Draf dimuat turun sebagai fail .txt.");
   }
 
-  function createSuggestion(title, prompt, summary) {
+  function createSuggestion(title, prompt) {
     const button = document.createElement("button");
+    
+    // Map icons to prompts
+    const iconMap = {
+      "Soalan lisan": "i-question",
+      "Soalan bertulis": "i-document",
+      "Ucapan atau perbahasan": "i-mic",
+      "Nota taklimat isu": "i-clipboard",
+      "Soalan susulan Menteri": "i-history",
+      "Rekod dan jawapan terdahulu": "i-history",
+      "Rangka soalan Parlimen": "i-document",
+      "Fokus kawasan saya": "i-clipboard",
+      "Pelaksanaan dan hasil": "i-question",
+      "Soalan susulan": "i-history"
+    };
+    
+    const iconId = iconMap[title] || "i-question";
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("class", "icon");
+    svg.setAttribute("aria-hidden", "true");
+    const use = document.createElementNS("http://www.w3.org/2000/svg", "use");
+    use.setAttributeNS("http://www.w3.org/1999/xlink", "href", "#" + iconId);
+    svg.append(use);
+    
     const heading = document.createElement("strong");
-    const description = document.createElement("span");
-    button.className = "prompt-suggestion";
+    heading.textContent = title;
+    
+    button.className = "prompt-simple";
     button.type = "button";
     button.dataset.prompt = prompt;
     button.disabled = !chatReady || promptSending;
-    heading.textContent = title;
-    description.textContent = summary || prompt;
-    button.append(heading, description);
+    button.append(svg, heading);
     button.addEventListener("click", () => sendPrompt(prompt));
     promptList.append(button);
   }
@@ -717,7 +757,7 @@
         "Berdasarkan isu ini dan konteks perbualan: " + queryContext + ", cadangkan soalan susulan yang menguji komitmen, garis masa atau tindakan seterusnya tanpa mengulang perkara yang telah dibincangkan.",
         "Sediakan langkah susulan untuk isu: “" + queryPreview + "”"
       ]
-    ].forEach(([title, prompt, description]) => createSuggestion(title, prompt, description));
+    ].forEach(([title, prompt]) => createSuggestion(title, prompt));
   }
 
   async function initializeChat(url) {
@@ -743,7 +783,7 @@
           showWebSearch: true,
           showPromptArea: true,
           showChatHistory: true,
-          initialPrompt: "Sapa YB secara ringkas dalam Bahasa Melayu dan tanya isu Parlimen yang ingin dibantu.",
+          initialPrompt: `Saya adalah ${mpName} dari ${mpConstituency}. Kawasan parlimen saya: ${mpConstituency}. Tolong bantu saya menyediakan soalan Parlimen. Jangan tanya kawasan saya, sudah saya nyatakan di atas.`,
           showInitialPromptMessage: false
         },
         footerOptions: {
@@ -779,6 +819,41 @@
     }
   }
 
+  /* Tambah disclaimer untuk output AI */
+  function injectAIDisclaimer() {
+    // Look for recent AI message yang belum ada disclaimer
+    const chatFrame = document.querySelector(".et-quickchat-embed-frame");
+    if (!chatFrame) return;
+    
+    // Find all messages - kita cari yang baru
+    const messages = chatFrame.querySelectorAll("[role='article'], .message, [data-message]");
+    if (messages.length === 0) return;
+    
+    const lastMessage = messages[messages.length - 1];
+    if (!lastMessage || lastMessage.dataset.disclaimerAdded) return;
+    
+    // Check if this is an AI response (tugasan, ubahsuai, cadangan, etc)
+    const content = lastMessage.textContent.toLowerCase();
+    const isAIGenerated = content.includes("berikut") || 
+                         content.includes("cadangan") || 
+                         content.includes("draf") ||
+                         content.includes("bantu saya");
+    
+    if (!isAIGenerated) return;
+    
+    // Inject disclaimer
+    const disclaimer = document.createElement("div");
+    disclaimer.className = "ai-disclaimer";
+    disclaimer.innerHTML = `
+      <strong>⚠️ Amaran Penting:</strong> Jawapan ini adalah draf bantuan AI sahaja. 
+      Sebarang soalan yang anda sediakan perlu diubahsuai untuk memastikan ia berlainan 
+      daripada soalan MP lain dan mematuhi peraturan Parlimen. 
+      Tanggungjawab akhir untuk ketelitian dan ketepatan adalah kepada anda.
+    `;
+    lastMessage.append(disclaimer);
+    lastMessage.dataset.disclaimerAdded = "true";
+  }
+
   async function sendPrompt(prompt) {
     if (!chatReady || !quickChatExperience) {
       promptStatus.textContent = "Ruang perbualan masih dimuatkan. Sila cuba sebentar lagi.";
@@ -788,6 +863,23 @@
     promptSending = true;
     setPromptsEnabled(false);
     promptStatus.textContent = "Menghantar pertanyaan...";
+    
+    // Check for duplicate questions if this looks like a final question submission
+    if (prompt.toLowerCase().includes("soalan") || prompt.toLowerCase().includes("pertanyaan")) {
+      const duplicateCheck = await detectDuplicateQuestion(prompt, 0.9);
+      if (duplicateCheck.isDuplicate) {
+        // Show warning but allow sending
+        const warning = `⚠️ Amaran: Soalan yang hampir serupa (${duplicateCheck.similarity}% sama) telah disediakan oleh ${duplicateCheck.matchedQuestion.mpName} untuk ${duplicateCheck.matchedQuestion.topic}. Sila ubahsuai untuk memastikan soalan anda berlainan.`;
+        showToast(warning);
+        setTimeout(() => {
+          const msgEl = document.createElement("p");
+          msgEl.className = "duplicate-warning";
+          msgEl.textContent = warning;
+          chatContainer.insertBefore(msgEl, chatContainer.firstChild);
+        }, 500);
+      }
+    }
+    
     try {
       const response = await quickChatExperience.sendPrompt(prompt);
       if (!response.success) {
@@ -797,7 +889,10 @@
       try {
         recordQuery(prompt);
         updateSuggestedPrompts();
-        promptStatus.textContent = "Pertanyaan dihantar kepada Pembantu AI e-Tanya.";
+        promptStatus.textContent = "Pertanyaan dihantar kepada pembantu AI.";
+        
+        // Add disclaimer after a short delay
+        setTimeout(injectAIDisclaimer, 1500);
       } catch (error) {
         console.error("The prompt was sent, but its history could not be saved.", error);
         promptStatus.textContent = "Pertanyaan dihantar, tetapi sejarah cadangan tidak dapat disimpan.";
@@ -814,7 +909,7 @@
     }
   }
 
-  /* Simpan draf daripada panel lain (Radar Isu, Mod Dewan) tanpa mengganggu editor */
+  /* Simpan draf daripada panel lain (Isu Kawasan, Soalan Tambahan) tanpa mengganggu editor */
   function addDraftFromPanel(title, content) {
     const cleanTitle = String(title || "").trim().slice(0, 120);
     const cleanContent = String(content || "").trim();
@@ -851,7 +946,7 @@
       }
       showWorkspaceView("assistant");
       const sent = await sendPrompt(prompt);
-      showToast(sent ? "Dihantar kepada Pembantu AI e-Tanya." : "Pertanyaan tidak dapat dihantar. Sila cuba lagi.");
+      showToast(sent ? "Dihantar kepada pembantu AI." : "Pertanyaan tidak dapat dihantar. Sila cuba lagi.");
       return sent;
     }
   };
@@ -860,7 +955,6 @@
   navAssistant.addEventListener("click", () => showWorkspaceView("assistant"));
   navRadar.addEventListener("click", () => showWorkspaceView("radar"));
   navDewan.addEventListener("click", () => showWorkspaceView("dewan"));
-  navDrafts.addEventListener("click", () => showWorkspaceView("drafts"));
   navGuide.addEventListener("click", () => showWorkspaceView("guide"));
   document.getElementById("guide-start-chat").addEventListener("click", () => showWorkspaceView("assistant"));
   document.getElementById("save-draft").addEventListener("click", saveCurrentDraft);

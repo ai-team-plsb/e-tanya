@@ -1,248 +1,948 @@
 {
   "meta": {
     "demo": true,
-    "note": "Data contoh untuk demo sahaja. Bukan maklumat sebenar dan tidak boleh dipetik.",
+    "note": "Data contoh untuk demo sahaja. Isu, angka dan tajuk berita direka. Nama tempat ialah lokaliti sebenar dalam kawasan Parlimen berkenaan mengikut warta persempadanan 2023.",
     "updatedLabel": "Dikemas kini 3 minit lalu (contoh)",
-    "constituency": "Kawasan Contoh",
+    "seats": {
+      "P110 Klang": [
+        "N45 Bandar Baru Klang",
+        "N46 Pelabuhan Klang",
+        "N47 Pandamaran"
+      ],
+      "P099 Ampang": [
+        "N19 Bukit Antarabangsa",
+        "N20 Lembah Jaya"
+      ],
+      "P108 Shah Alam": [
+        "N40 Kota Anggerik",
+        "N41 Batu Tiga"
+      ]
+    },
     "sectors": [
-      { "id": "utiliti", "label": "Air & Tenaga" },
-      { "id": "kos", "label": "Kos Sara Hidup" },
-      { "id": "kesihatan", "label": "Kesihatan" },
-      { "id": "pendidikan", "label": "Pendidikan" },
-      { "id": "infra", "label": "Infrastruktur" },
-      { "id": "keselamatan", "label": "Keselamatan & Digital" }
+      {
+        "id": "utiliti",
+        "label": "Air & Tenaga"
+      },
+      {
+        "id": "kos",
+        "label": "Kos Sara Hidup"
+      },
+      {
+        "id": "kesihatan",
+        "label": "Kesihatan"
+      },
+      {
+        "id": "pendidikan",
+        "label": "Pendidikan"
+      },
+      {
+        "id": "infra",
+        "label": "Infrastruktur"
+      },
+      {
+        "id": "keselamatan",
+        "label": "Keselamatan & Digital"
+      }
     ]
   },
   "issues": [
     {
-      "id": "air-lembah-klang",
-      "title": "Gangguan bekalan air berulang di Lembah Klang",
-      "short": "Bekalan air",
+      "id": "klang-air-pandamaran",
+      "constituency": "P110 Klang",
+      "area": "Pandamaran dan Teluk Pulai (N47 Pandamaran)",
+      "title": "Gangguan bekalan air berulang di Pandamaran dan Teluk Pulai",
+      "short": "Bekalan air Pandamaran",
       "sector": "utiliti",
       "ministry": "Kementerian berkaitan air (contoh)",
-      "momentum": 92,
-      "mentions24h": 4820,
-      "change24h": 182,
-      "trend7d": [130, 150, 170, 310, 920, 2140, 4820],
-      "sentiment": { "negative": 68, "neutral": 25, "positive": 7 },
-      "sources": { "news": 38, "social": 47, "complaints": 15 },
-      "myArea": true,
-      "dewan": { "label": "Soalan 12 · Lisan · Hari ini", "openInDewan": true },
-      "hansard": "Dibangkitkan 3 kali sejak 2024. Jawapan terakhir tidak memberi tarikh siap projek loji.",
-      "headlines": [
-        { "source": "Berita dalam talian", "time": "2 jam lalu", "text": "Penduduk beratur ambil air dari lori tangki untuk hari ketiga" },
-        { "source": "Media sosial", "time": "4 jam lalu", "text": "Video baldi kosong di flat kos rendah dikongsi lebih 12,000 kali" },
-        { "source": "Aduan awam", "time": "Semalam", "text": "46 aduan baharu dari Kawasan Contoh dalam 24 jam" }
+      "momentum": 88,
+      "mentions24h": 2460,
+      "change24h": 77,
+      "trend7d": [
+        120,
+        140,
+        165,
+        310,
+        780,
+        1390,
+        2460
       ],
-      "angle": "Tuntut tarikh siap loji dan pelan bekalan sementara untuk kawasan paling terjejas.",
-      "keywords": ["air", "bekalan air", "loji", "paip", "lori tangki", "gangguan"]
+      "sentiment": {
+        "negative": 70,
+        "neutral": 24,
+        "positive": 6
+      },
+      "sources": {
+        "news": 30,
+        "social": 50,
+        "complaints": 20
+      },
+      "dewan": {
+        "label": "Soalan 12 · Lisan · Hari ini (contoh)",
+        "openInDewan": true
+      },
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Berita dalam talian",
+          "time": "2 jam lalu",
+          "text": "Penduduk Pandamaran beratur ambil air dari lori tangki untuk hari ketiga"
+        },
+        {
+          "source": "Media sosial",
+          "time": "5 jam lalu",
+          "text": "Video paip kering di flat Teluk Pulai dikongsi lebih 5,000 kali"
+        },
+        {
+          "source": "Aduan awam",
+          "time": "Semalam",
+          "text": "38 aduan baharu tentang tekanan air rendah dari Pandamaran dalam 24 jam"
+        }
+      ],
+      "angle": "Minta punca gangguan, tarikh pemulihan penuh dan pelan bekalan air sementara untuk Pandamaran dan Teluk Pulai.",
+      "keywords": [
+        "air",
+        "bekalan air",
+        "pandamaran",
+        "teluk pulai",
+        "lori tangki",
+        "gangguan"
+      ]
     },
     {
-      "id": "harga-beras",
-      "title": "Kenaikan harga beras tempatan di pasar raya",
-      "short": "Harga beras",
-      "sector": "kos",
-      "ministry": "Kementerian berkaitan makanan (contoh)",
-      "momentum": 78,
-      "mentions24h": 3960,
-      "change24h": 64,
-      "trend7d": [1500, 1620, 1700, 1980, 2300, 2410, 3960],
-      "sentiment": { "negative": 61, "neutral": 31, "positive": 8 },
-      "sources": { "news": 44, "social": 41, "complaints": 15 },
-      "myArea": false,
-      "dewan": { "label": "Soalan 10 · Lisan · Hari ini", "openInDewan": false },
-      "hansard": "Dibangkitkan dalam perbahasan bajet. Kerajaan menyebut semakan harga siling sedang dibuat.",
-      "headlines": [
-        { "source": "Berita dalam talian", "time": "1 jam lalu", "text": "Rak beras tempatan kosong di beberapa pasar raya" },
-        { "source": "Media sosial", "time": "5 jam lalu", "text": "Pengguna kongsi resit harga beras naik dua kali dalam sebulan" },
-        { "source": "Aduan awam", "time": "Semalam", "text": "Aduan peniaga kecil tentang bekalan tidak menentu" }
+      "id": "klang-lori-pelabuhan",
+      "constituency": "P110 Klang",
+      "area": "Pelabuhan Klang, Pulau Indah dan Teluk Gong (N46 Pelabuhan Klang)",
+      "title": "Kesesakan lori kontena di laluan ke Pelabuhan Klang dan Pulau Indah",
+      "short": "Lori kontena pelabuhan",
+      "sector": "infra",
+      "ministry": "Kementerian berkaitan pengangkutan (contoh)",
+      "momentum": 69,
+      "mentions24h": 980,
+      "change24h": 40,
+      "trend7d": [
+        410,
+        430,
+        455,
+        520,
+        610,
+        700,
+        980
       ],
-      "angle": "Minta jadual semakan harga siling dan data stok penimbal.",
-      "keywords": ["beras", "harga", "makanan", "stok", "kos sara hidup"]
+      "sentiment": {
+        "negative": 58,
+        "neutral": 35,
+        "positive": 7
+      },
+      "sources": {
+        "news": 45,
+        "social": 35,
+        "complaints": 20
+      },
+      "dewan": null,
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Berita dalam talian",
+          "time": "3 jam lalu",
+          "text": "Barisan lori kontena sejauh 2 km di laluan masuk Pelabuhan Klang pada waktu puncak"
+        },
+        {
+          "source": "Media sosial",
+          "time": "6 jam lalu",
+          "text": "Penduduk Pulau Indah kongsi masa perjalanan lebih sejam untuk keluar ke bandar Klang"
+        },
+        {
+          "source": "Aduan awam",
+          "time": "Semalam",
+          "text": "Aduan lori diletakkan di bahu jalan berhampiran perumahan Teluk Gong"
+        }
+      ],
+      "angle": "Tanya pelan laluan khas lori, jadual operasi pelabuhan dan penguatkuasaan letak lori di kawasan perumahan.",
+      "keywords": [
+        "lori",
+        "kontena",
+        "pelabuhan",
+        "pelabuhan klang",
+        "pulau indah",
+        "teluk gong",
+        "kesesakan"
+      ]
     },
     {
-      "id": "penipuan-warga-emas",
-      "title": "Penipuan dalam talian menyasarkan warga emas",
-      "short": "Penipuan dalam talian",
-      "sector": "keselamatan",
-      "ministry": "Kementerian berkaitan komunikasi (contoh)",
-      "momentum": 74,
-      "mentions24h": 2710,
-      "change24h": 57,
-      "trend7d": [900, 980, 1010, 1240, 1500, 1730, 2710],
-      "sentiment": { "negative": 72, "neutral": 23, "positive": 5 },
-      "sources": { "news": 33, "social": 52, "complaints": 15 },
-      "myArea": true,
-      "dewan": { "label": "Soalan 11 · Lisan · Hari ini", "openInDewan": false },
-      "hansard": "Pernah dibangkitkan sebagai soalan bertulis. Jawapan menyebut kempen kesedaran.",
-      "headlines": [
-        { "source": "Berita dalam talian", "time": "3 jam lalu", "text": "Pesara hilang simpanan selepas panggilan palsu kononnya dari bank" },
-        { "source": "Media sosial", "time": "6 jam lalu", "text": "Anak kongsi tangkapan skrin mesej penipuan yang diterima ibu" },
-        { "source": "Aduan awam", "time": "2 hari lalu", "text": "Aduan di pusat komuniti tentang pautan palsu bantuan tunai" }
-      ],
-      "angle": "Tanya keberkesanan sekatan nombor penipu dan bantuan pemulihan mangsa warga emas.",
-      "keywords": ["penipuan", "scam", "warga emas", "dalam talian", "bank"]
-    },
-    {
-      "id": "wad-kecemasan",
-      "title": "Kesesakan wad kecemasan hospital kerajaan",
-      "short": "Wad kecemasan",
+      "id": "klang-denggi-eng-ann",
+      "constituency": "P110 Klang",
+      "area": "Taman Eng Ann dan Bukit Kuda (N45 Bandar Baru Klang)",
+      "title": "Kes denggi meningkat di Taman Eng Ann dan Bukit Kuda",
+      "short": "Denggi Taman Eng Ann",
       "sector": "kesihatan",
       "ministry": "Kementerian berkaitan kesihatan (contoh)",
-      "momentum": 71,
-      "mentions24h": 2240,
-      "change24h": 48,
-      "trend7d": [1100, 1150, 1180, 1300, 1420, 1510, 2240],
-      "sentiment": { "negative": 58, "neutral": 34, "positive": 8 },
-      "sources": { "news": 41, "social": 39, "complaints": 20 },
-      "myArea": false,
-      "dewan": null,
-      "hansard": "Dibangkitkan semasa perbahasan bekalan. Tiada angka masa menunggu dikongsi.",
-      "headlines": [
-        { "source": "Berita dalam talian", "time": "2 jam lalu", "text": "Pesakit menunggu lebih 8 jam di zon kuning" },
-        { "source": "Media sosial", "time": "7 jam lalu", "text": "Gambar troli pesakit di koridor tular" },
-        { "source": "Aduan awam", "time": "Semalam", "text": "Aduan waris tentang kekurangan katil" }
+      "momentum": 62,
+      "mentions24h": 520,
+      "change24h": 58,
+      "trend7d": [
+        90,
+        95,
+        110,
+        160,
+        240,
+        330,
+        520
       ],
-      "angle": "Minta data purata masa menunggu dan pelan tambahan katil.",
-      "keywords": ["hospital", "wad", "kecemasan", "kesihatan", "katil"]
+      "sentiment": {
+        "negative": 64,
+        "neutral": 30,
+        "positive": 6
+      },
+      "sources": {
+        "news": 25,
+        "social": 40,
+        "complaints": 35
+      },
+      "dewan": null,
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Aduan awam",
+          "time": "4 jam lalu",
+          "text": "Penduduk Taman Eng Ann lapor air bertakung di tapak binaan terbiar"
+        },
+        {
+          "source": "Media sosial",
+          "time": "8 jam lalu",
+          "text": "Kumpulan WhatsApp penduduk Bukit Kuda minta semburan kabus segera"
+        },
+        {
+          "source": "Berita dalam talian",
+          "time": "Semalam",
+          "text": "Gotong-royong cari dan musnah jentik-jentik dirancang hujung minggu ini"
+        }
+      ],
+      "angle": "Minta data kes denggi mengikut taman, jadual semburan dan tindakan terhadap tapak binaan terbiar.",
+      "keywords": [
+        "denggi",
+        "aedes",
+        "nyamuk",
+        "taman eng ann",
+        "bukit kuda",
+        "kesihatan"
+      ]
     },
     {
-      "id": "jalan-banjir",
-      "title": "Jalan rosak selepas banjir belum dibaiki",
-      "short": "Jalan rosak banjir",
+      "id": "klang-kos-tengku-kelana",
+      "constituency": "P110 Klang",
+      "area": "Jalan Tengku Kelana (N47 Pandamaran)",
+      "title": "Peniaga kecil di Jalan Tengku Kelana tertekan dengan kos sewa dan bahan mentah",
+      "short": "Kos peniaga kecil",
+      "sector": "kos",
+      "ministry": "Kementerian berkaitan perdagangan dalam negeri (contoh)",
+      "momentum": 48,
+      "mentions24h": 410,
+      "change24h": 17,
+      "trend7d": [
+        300,
+        310,
+        290,
+        320,
+        330,
+        350,
+        410
+      ],
+      "sentiment": {
+        "negative": 55,
+        "neutral": 38,
+        "positive": 7
+      },
+      "sources": {
+        "news": 35,
+        "social": 40,
+        "complaints": 25
+      },
+      "dewan": null,
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Berita dalam talian",
+          "time": "5 jam lalu",
+          "text": "Peniaga Jalan Tengku Kelana kata jualan menurun menjelang hujung tahun"
+        },
+        {
+          "source": "Media sosial",
+          "time": "Semalam",
+          "text": "Pengguna bandingkan harga sepinggan nasi di Klang dengan tahun lalu"
+        },
+        {
+          "source": "Aduan awam",
+          "time": "2 hari lalu",
+          "text": "Peniaga minta semakan kadar sewa gerai dan lesen perniagaan"
+        }
+      ],
+      "angle": "Tanya bantuan untuk peniaga kecil, kawalan harga bahan mentah dan semakan kadar sewa gerai.",
+      "keywords": [
+        "peniaga",
+        "harga",
+        "sewa",
+        "kos sara hidup",
+        "jalan tengku kelana",
+        "bahan mentah"
+      ]
+    },
+    {
+      "id": "klang-kabel-pulau-indah",
+      "constituency": "P110 Klang",
+      "area": "Pulau Indah (N46 Pelabuhan Klang)",
+      "title": "Lampu jalan padam akibat kecurian kabel di Pulau Indah",
+      "short": "Kecurian kabel lampu",
+      "sector": "keselamatan",
+      "ministry": "Kementerian berkaitan keselamatan dalam negeri (contoh)",
+      "momentum": 52,
+      "mentions24h": 230,
+      "change24h": 53,
+      "trend7d": [
+        60,
+        70,
+        65,
+        80,
+        120,
+        150,
+        230
+      ],
+      "sentiment": {
+        "negative": 66,
+        "neutral": 29,
+        "positive": 5
+      },
+      "sources": {
+        "news": 20,
+        "social": 45,
+        "complaints": 35
+      },
+      "dewan": null,
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Aduan awam",
+          "time": "6 jam lalu",
+          "text": "Lebih 40 tiang lampu jalan di Pulau Indah dilapor padam"
+        },
+        {
+          "source": "Media sosial",
+          "time": "Semalam",
+          "text": "Penunggang motosikal kongsi rakaman jalan gelap pada waktu malam"
+        },
+        {
+          "source": "Berita dalam talian",
+          "time": "2 hari lalu",
+          "text": "Penduduk minta rondaan ditambah selepas kabel dicuri"
+        }
+      ],
+      "angle": "Minta statistik kecurian kabel, kos pembaikan dan langkah keselamatan jalan di Pulau Indah.",
+      "keywords": [
+        "kabel",
+        "lampu jalan",
+        "kecurian",
+        "pulau indah",
+        "keselamatan",
+        "gelap"
+      ]
+    },
+    {
+      "id": "ampang-cerun-bukit-antarabangsa",
+      "constituency": "P099 Ampang",
+      "area": "Bukit Antarabangsa dan Ukay Perdana (N19 Bukit Antarabangsa)",
+      "title": "Penduduk Bukit Antarabangsa minta pemantauan cerun dipertingkat selepas hujan berterusan",
+      "short": "Pemantauan cerun",
       "sector": "infra",
       "ministry": "Kementerian berkaitan kerja raya (contoh)",
-      "momentum": 66,
-      "mentions24h": 1520,
-      "change24h": 41,
-      "trend7d": [700, 720, 760, 820, 950, 1080, 1520],
-      "sentiment": { "negative": 64, "neutral": 30, "positive": 6 },
-      "sources": { "news": 35, "social": 38, "complaints": 27 },
-      "myArea": false,
-      "dewan": { "label": "Soalan 7 · Lisan · Hari ini", "openInDewan": false },
-      "hansard": "Dibangkitkan selepas musim banjir lalu. Kerajaan menyebut peruntukan pembaikan segera.",
-      "headlines": [
-        { "source": "Berita dalam talian", "time": "4 jam lalu", "text": "Lubang jalan punca dua kemalangan minggu ini" },
-        { "source": "Media sosial", "time": "8 jam lalu", "text": "Penduduk tanam pokok pisang di lubang jalan sebagai protes" },
-        { "source": "Aduan awam", "time": "2 hari lalu", "text": "Aduan jambatan kecil tidak selamat untuk bas sekolah" }
+      "momentum": 84,
+      "mentions24h": 2310,
+      "change24h": 44,
+      "trend7d": [
+        150,
+        170,
+        220,
+        480,
+        950,
+        1600,
+        2310
       ],
-      "angle": "Tanya senarai jalan yang belum dibaiki dan tarikh siap pembaikan.",
-      "keywords": ["jalan", "banjir", "lubang", "jambatan", "pembaikan"]
-    },
-    {
-      "id": "diesel-nelayan",
-      "title": "Kelewatan bayaran subsidi diesel nelayan",
-      "short": "Subsidi diesel nelayan",
-      "sector": "kos",
-      "ministry": "Kementerian berkaitan pertanian (contoh)",
-      "momentum": 61,
-      "mentions24h": 1180,
-      "change24h": 35,
-      "trend7d": [600, 610, 640, 700, 760, 870, 1180],
-      "sentiment": { "negative": 55, "neutral": 37, "positive": 8 },
-      "sources": { "news": 30, "social": 34, "complaints": 36 },
-      "myArea": true,
+      "sentiment": {
+        "negative": 62,
+        "neutral": 31,
+        "positive": 7
+      },
+      "sources": {
+        "news": 40,
+        "social": 45,
+        "complaints": 15
+      },
       "dewan": null,
-      "hansard": "Belum pernah dibangkitkan dalam penggal ini.",
+      "hansard": "Belum disemak (data contoh demo).",
       "headlines": [
-        { "source": "Berita dalam talian", "time": "5 jam lalu", "text": "Nelayan pantai tidak turun ke laut, menunggu bayaran subsidi" },
-        { "source": "Aduan awam", "time": "Semalam", "text": "Persatuan nelayan hantar memorandum kepada pejabat kawasan" },
-        { "source": "Media sosial", "time": "Semalam", "text": "Video bot tertambat di jeti dikongsi persatuan" }
+        {
+          "source": "Berita dalam talian",
+          "time": "1 jam lalu",
+          "text": "Persatuan penduduk Bukit Antarabangsa minta laporan pemantauan cerun didedahkan"
+        },
+        {
+          "source": "Media sosial",
+          "time": "3 jam lalu",
+          "text": "Penduduk Ukay Perdana kongsi gambar air mengalir di tepi cerun selepas hujan"
+        },
+        {
+          "source": "Aduan awam",
+          "time": "Semalam",
+          "text": "Aduan longkang cerun tersumbat dipanjangkan kepada pihak berkuasa tempatan"
+        }
       ],
-      "angle": "Minta tarikh bayaran dan punca kelewatan proses tuntutan.",
-      "keywords": ["diesel", "nelayan", "subsidi", "bot", "jeti"]
+      "angle": "Minta status pemantauan cerun, jadual kerja pengukuhan dan pelan tindakan kecemasan.",
+      "keywords": [
+        "cerun",
+        "tanah runtuh",
+        "bukit antarabangsa",
+        "ukay perdana",
+        "hujan",
+        "longkang"
+      ]
     },
     {
-      "id": "tarif-elektrik-pks",
-      "title": "Tarif elektrik baharu untuk perniagaan kecil",
-      "short": "Tarif elektrik PKS",
+      "id": "ampang-air-taman-kosas",
+      "constituency": "P099 Ampang",
+      "area": "Taman Kosas dan Lembah Jaya (N20 Lembah Jaya)",
+      "title": "Gangguan bekalan air di Taman Kosas dan Lembah Jaya",
+      "short": "Bekalan air Taman Kosas",
       "sector": "utiliti",
-      "ministry": "Kementerian berkaitan tenaga (contoh)",
-      "momentum": 58,
-      "mentions24h": 1310,
-      "change24h": 22,
-      "trend7d": [900, 920, 960, 1010, 1050, 1070, 1310],
-      "sentiment": { "negative": 49, "neutral": 40, "positive": 11 },
-      "sources": { "news": 52, "social": 33, "complaints": 15 },
-      "myArea": false,
-      "dewan": null,
-      "hansard": "Disebut dalam jawapan bertulis tentang struktur tarif.",
-      "headlines": [
-        { "source": "Berita dalam talian", "time": "6 jam lalu", "text": "Kedai makan kecil bimbang bil naik selepas struktur tarif baharu" },
-        { "source": "Media sosial", "time": "Semalam", "text": "Peniaga kongsi perbandingan bil dua bulan" },
-        { "source": "Aduan awam", "time": "3 hari lalu", "text": "Pertanyaan persatuan peniaga tentang kategori tarif" }
+      "ministry": "Kementerian berkaitan air (contoh)",
+      "momentum": 71,
+      "mentions24h": 1240,
+      "change24h": 38,
+      "trend7d": [
+        200,
+        210,
+        260,
+        400,
+        620,
+        900,
+        1240
       ],
-      "angle": "Tanya berapa PKS yang terkesan dan bantuan peralihan tarif.",
-      "keywords": ["elektrik", "tarif", "bil", "pks", "perniagaan kecil"]
+      "sentiment": {
+        "negative": 67,
+        "neutral": 27,
+        "positive": 6
+      },
+      "sources": {
+        "news": 32,
+        "social": 48,
+        "complaints": 20
+      },
+      "dewan": {
+        "label": "Soalan 12 · Lisan · Hari ini (contoh)",
+        "openInDewan": true
+      },
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Berita dalam talian",
+          "time": "2 jam lalu",
+          "text": "Penduduk Taman Kosas terima air secara berjadual sejak dua hari lalu"
+        },
+        {
+          "source": "Media sosial",
+          "time": "4 jam lalu",
+          "text": "Gambar baldi dan tong air di rumah pangsa Lembah Jaya tular"
+        },
+        {
+          "source": "Aduan awam",
+          "time": "Semalam",
+          "text": "27 aduan tekanan air rendah dari kawasan Lembah Jaya"
+        }
+      ],
+      "angle": "Tuntut punca gangguan, tarikh pemulihan dan agihan air berjadual yang adil untuk Taman Kosas dan Lembah Jaya.",
+      "keywords": [
+        "air",
+        "bekalan air",
+        "taman kosas",
+        "lembah jaya",
+        "gangguan",
+        "tangki"
+      ]
     },
     {
-      "id": "guru-luar-bandar",
-      "title": "Kekurangan guru di sekolah luar bandar",
-      "short": "Kekurangan guru",
+      "id": "ampang-penipuan-warga-emas",
+      "constituency": "P099 Ampang",
+      "area": "Pekan Ampang dan Kampung Melayu Ampang (N19 Bukit Antarabangsa)",
+      "title": "Penipuan dalam talian menyasarkan warga emas di Pekan Ampang",
+      "short": "Penipuan warga emas",
+      "sector": "keselamatan",
+      "ministry": "Kementerian berkaitan komunikasi (contoh)",
+      "momentum": 66,
+      "mentions24h": 690,
+      "change24h": 47,
+      "trend7d": [
+        180,
+        190,
+        210,
+        260,
+        340,
+        470,
+        690
+      ],
+      "sentiment": {
+        "negative": 74,
+        "neutral": 22,
+        "positive": 4
+      },
+      "sources": {
+        "news": 30,
+        "social": 50,
+        "complaints": 20
+      },
+      "dewan": {
+        "label": "Soalan 11 · Lisan · Hari ini (contoh)",
+        "openInDewan": false
+      },
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Berita dalam talian",
+          "time": "3 jam lalu",
+          "text": "Pesara di Pekan Ampang hilang simpanan selepas panggilan palsu kononnya dari bank"
+        },
+        {
+          "source": "Media sosial",
+          "time": "6 jam lalu",
+          "text": "Anak kongsi tangkapan skrin mesej penipuan yang diterima ibu di Kampung Melayu Ampang"
+        },
+        {
+          "source": "Aduan awam",
+          "time": "Semalam",
+          "text": "Pusat komuniti terima lebih banyak pertanyaan tentang mesej mencurigakan"
+        }
+      ],
+      "angle": "Minta data kes penipuan melibatkan warga emas dan program kesedaran di peringkat komuniti.",
+      "keywords": [
+        "penipuan",
+        "scam",
+        "warga emas",
+        "bank",
+        "mesej",
+        "pekan ampang"
+      ]
+    },
+    {
+      "id": "ampang-sekolah-pekan",
+      "constituency": "P099 Ampang",
+      "area": "Pekan Ampang dan Bandar Baru Ampang (N19 Bukit Antarabangsa)",
+      "title": "Kesesakan dan keselamatan murid di kawasan sekolah sekitar Pekan Ampang",
+      "short": "Keselamatan murid",
       "sector": "pendidikan",
       "ministry": "Kementerian berkaitan pendidikan (contoh)",
-      "momentum": 52,
-      "mentions24h": 860,
-      "change24h": 12,
-      "trend7d": [700, 720, 690, 740, 760, 770, 860],
-      "sentiment": { "negative": 46, "neutral": 44, "positive": 10 },
-      "sources": { "news": 47, "social": 31, "complaints": 22 },
-      "myArea": true,
-      "dewan": null,
-      "hansard": "Dibangkitkan setiap penggal. Jawapan terakhir menyebut pengambilan guru interim.",
-      "headlines": [
-        { "source": "Berita dalam talian", "time": "8 jam lalu", "text": "Sekolah pedalaman guna seorang guru untuk tiga subjek" },
-        { "source": "Aduan awam", "time": "2 hari lalu", "text": "PIBG minta guru Matematik tambahan" },
-        { "source": "Media sosial", "time": "3 hari lalu", "text": "Guru kongsi rutin mengajar dua kelas serentak" }
+      "momentum": 51,
+      "mentions24h": 260,
+      "change24h": 37,
+      "trend7d": [
+        140,
+        150,
+        145,
+        160,
+        170,
+        190,
+        260
       ],
-      "angle": "Minta angka kekosongan guru mengikut daerah dan tarikh penempatan.",
-      "keywords": ["guru", "sekolah", "pendidikan", "luar bandar", "pedalaman"]
+      "sentiment": {
+        "negative": 52,
+        "neutral": 40,
+        "positive": 8
+      },
+      "sources": {
+        "news": 25,
+        "social": 45,
+        "complaints": 30
+      },
+      "dewan": null,
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Media sosial",
+          "time": "2 jam lalu",
+          "text": "Ibu bapa kongsi video kereta berhenti dua lapis di hadapan sekolah"
+        },
+        {
+          "source": "Aduan awam",
+          "time": "Semalam",
+          "text": "Permohonan lintasan pejalan kaki dan pengawal trafik di Pekan Ampang"
+        },
+        {
+          "source": "Berita dalam talian",
+          "time": "2 hari lalu",
+          "text": "PIBG cadang waktu masuk berperingkat untuk kurangkan kesesakan"
+        }
+      ],
+      "angle": "Tanya peruntukan lintasan selamat, pengawal trafik sekolah dan pelan kurangkan kesesakan.",
+      "keywords": [
+        "sekolah",
+        "murid",
+        "kesesakan",
+        "lintasan",
+        "pekan ampang",
+        "trafik"
+      ]
     },
     {
-      "id": "sewa-graduan",
-      "title": "Kos sewa rumah membebankan graduan muda",
-      "short": "Sewa rumah graduan",
-      "sector": "kos",
-      "ministry": "Kementerian berkaitan perumahan (contoh)",
-      "momentum": 45,
-      "mentions24h": 740,
-      "change24h": 9,
-      "trend7d": [640, 650, 660, 670, 680, 690, 740],
-      "sentiment": { "negative": 52, "neutral": 38, "positive": 10 },
-      "sources": { "news": 28, "social": 60, "complaints": 12 },
-      "myArea": false,
-      "dewan": null,
-      "hansard": "Disebut dalam perbahasan belia. Tiada soalan khusus penggal ini.",
-      "headlines": [
-        { "source": "Media sosial", "time": "5 jam lalu", "text": "Graduan kongsi separuh gaji untuk sewa bilik" },
-        { "source": "Berita dalam talian", "time": "Semalam", "text": "Kajian kecil: sewa naik lebih cepat daripada gaji permulaan" },
-        { "source": "Aduan awam", "time": "4 hari lalu", "text": "Pertanyaan tentang skim rumah sewa mampu milik" }
-      ],
-      "angle": "Tanya status skim sewa mampu milik untuk belia.",
-      "keywords": ["sewa", "rumah", "graduan", "belia", "perumahan"]
-    },
-    {
-      "id": "klinik-desa-digital",
-      "title": "Sistem temu janji digital klinik desa kerap tergendala",
-      "short": "Klinik desa digital",
+      "id": "ampang-denggi-taman-cahaya",
+      "constituency": "P099 Ampang",
+      "area": "Taman Cahaya dan Kampung Baharu Ampang (N19 Bukit Antarabangsa)",
+      "title": "Peningkatan kes denggi di Taman Cahaya dan Kampung Baharu Ampang",
+      "short": "Denggi Taman Cahaya",
       "sector": "kesihatan",
       "ministry": "Kementerian berkaitan kesihatan (contoh)",
-      "momentum": 38,
-      "mentions24h": 420,
-      "change24h": 6,
-      "trend7d": [380, 390, 370, 400, 395, 400, 420],
-      "sentiment": { "negative": 40, "neutral": 48, "positive": 12 },
-      "sources": { "news": 25, "social": 45, "complaints": 30 },
-      "myArea": true,
-      "dewan": null,
-      "hansard": "Belum pernah dibangkitkan.",
-      "headlines": [
-        { "source": "Aduan awam", "time": "Semalam", "text": "Warga emas gagal buat temu janji dalam talian" },
-        { "source": "Media sosial", "time": "2 hari lalu", "text": "Tangkapan skrin ralat sistem temu janji" },
-        { "source": "Berita dalam talian", "time": "5 hari lalu", "text": "Klinik desa kembali guna buku temu janji manual" }
+      "momentum": 45,
+      "mentions24h": 190,
+      "change24h": 36,
+      "trend7d": [
+        70,
+        75,
+        80,
+        95,
+        120,
+        140,
+        190
       ],
-      "angle": "Tanya kadar gangguan sistem dan pilihan bukan digital untuk warga emas.",
-      "keywords": ["klinik", "temu janji", "digital", "sistem", "desa"]
+      "sentiment": {
+        "negative": 60,
+        "neutral": 34,
+        "positive": 6
+      },
+      "sources": {
+        "news": 20,
+        "social": 45,
+        "complaints": 35
+      },
+      "dewan": null,
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Aduan awam",
+          "time": "5 jam lalu",
+          "text": "Penduduk Taman Cahaya lapor longkang tersumbat dan air bertakung"
+        },
+        {
+          "source": "Media sosial",
+          "time": "Semalam",
+          "text": "Gotong-royong penduduk Kampung Baharu Ampang bersihkan kawasan rumah"
+        },
+        {
+          "source": "Berita dalam talian",
+          "time": "2 hari lalu",
+          "text": "Pihak kesihatan daerah dijangka jalankan semburan di kawasan berisiko"
+        }
+      ],
+      "angle": "Minta data kes denggi setempat serta jadual pembersihan longkang dan semburan.",
+      "keywords": [
+        "denggi",
+        "nyamuk",
+        "longkang",
+        "taman cahaya",
+        "kampung baharu ampang",
+        "kesihatan"
+      ]
+    },
+    {
+      "id": "shahalam-air-seksyen-7",
+      "constituency": "P108 Shah Alam",
+      "area": "Seksyen 7 dan Seksyen 13 (N40 Kota Anggerik)",
+      "title": "Gangguan bekalan air di Seksyen 7 dan Seksyen 13",
+      "short": "Bekalan air Seksyen 7",
+      "sector": "utiliti",
+      "ministry": "Kementerian berkaitan air (contoh)",
+      "momentum": 86,
+      "mentions24h": 2890,
+      "change24h": 65,
+      "trend7d": [
+        180,
+        200,
+        240,
+        520,
+        1100,
+        1750,
+        2890
+      ],
+      "sentiment": {
+        "negative": 69,
+        "neutral": 25,
+        "positive": 6
+      },
+      "sources": {
+        "news": 35,
+        "social": 48,
+        "complaints": 17
+      },
+      "dewan": {
+        "label": "Soalan 12 · Lisan · Hari ini (contoh)",
+        "openInDewan": true
+      },
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Berita dalam talian",
+          "time": "1 jam lalu",
+          "text": "Pelajar dan penduduk Seksyen 7 beratur di lori tangki air"
+        },
+        {
+          "source": "Media sosial",
+          "time": "3 jam lalu",
+          "text": "Penghuni pangsapuri Seksyen 13 kongsi rakaman paip kering sejak pagi"
+        },
+        {
+          "source": "Aduan awam",
+          "time": "Semalam",
+          "text": "52 aduan gangguan air dari Seksyen 7 dan Seksyen 13 dalam 24 jam"
+        }
+      ],
+      "angle": "Minta punca gangguan, tarikh pemulihan dan pelan bekalan sementara untuk kawasan padat penduduk.",
+      "keywords": [
+        "air",
+        "bekalan air",
+        "seksyen 7",
+        "seksyen 13",
+        "lori tangki",
+        "gangguan"
+      ]
+    },
+    {
+      "id": "shahalam-banjir-padang-jawa",
+      "constituency": "P108 Shah Alam",
+      "area": "Padang Jawa dan Sungai Rasau (N41 Batu Tiga)",
+      "title": "Banjir kilat berulang di Padang Jawa dan Sungai Rasau",
+      "short": "Banjir kilat Padang Jawa",
+      "sector": "infra",
+      "ministry": "Kementerian berkaitan pengurusan banjir (contoh)",
+      "momentum": 67,
+      "mentions24h": 940,
+      "change24h": 34,
+      "trend7d": [
+        130,
+        140,
+        150,
+        260,
+        480,
+        700,
+        940
+      ],
+      "sentiment": {
+        "negative": 63,
+        "neutral": 31,
+        "positive": 6
+      },
+      "sources": {
+        "news": 38,
+        "social": 42,
+        "complaints": 20
+      },
+      "dewan": null,
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Berita dalam talian",
+          "time": "4 jam lalu",
+          "text": "Jalan utama di Padang Jawa ditutup sementara selepas hujan lebat petang semalam"
+        },
+        {
+          "source": "Media sosial",
+          "time": "7 jam lalu",
+          "text": "Penduduk Sungai Rasau alihkan kenderaan ke tempat tinggi"
+        },
+        {
+          "source": "Aduan awam",
+          "time": "Semalam",
+          "text": "Aduan longkang tersumbat dan pam air tidak berfungsi"
+        }
+      ],
+      "angle": "Tanya status projek tebatan banjir, penyelenggaraan pam dan sistem amaran awal untuk Padang Jawa dan Sungai Rasau.",
+      "keywords": [
+        "banjir",
+        "banjir kilat",
+        "padang jawa",
+        "sungai rasau",
+        "longkang",
+        "tebatan banjir"
+      ]
+    },
+    {
+      "id": "shahalam-sekolah-setia-alam",
+      "constituency": "P108 Shah Alam",
+      "area": "Setia Alam (N40 Kota Anggerik)",
+      "title": "Sekolah padat dan permintaan sekolah baharu di Setia Alam",
+      "short": "Sekolah padat Setia Alam",
+      "sector": "pendidikan",
+      "ministry": "Kementerian berkaitan pendidikan (contoh)",
+      "momentum": 58,
+      "mentions24h": 470,
+      "change24h": 31,
+      "trend7d": [
+        220,
+        230,
+        240,
+        260,
+        300,
+        360,
+        470
+      ],
+      "sentiment": {
+        "negative": 50,
+        "neutral": 40,
+        "positive": 10
+      },
+      "sources": {
+        "news": 30,
+        "social": 45,
+        "complaints": 25
+      },
+      "dewan": null,
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Berita dalam talian",
+          "time": "5 jam lalu",
+          "text": "Ibu bapa di Setia Alam bimbang kelas melebihi 40 murid"
+        },
+        {
+          "source": "Media sosial",
+          "time": "Semalam",
+          "text": "Petisyen dalam talian minta sekolah menengah baharu kumpul ribuan tandatangan"
+        },
+        {
+          "source": "Aduan awam",
+          "time": "2 hari lalu",
+          "text": "Kesesakan teruk di pintu masuk sekolah pada waktu pagi"
+        }
+      ],
+      "angle": "Minta data kepadatan kelas, status tapak sekolah baharu dan jadual pembinaan.",
+      "keywords": [
+        "sekolah",
+        "murid",
+        "kelas",
+        "setia alam",
+        "pendidikan",
+        "sekolah baharu"
+      ]
+    },
+    {
+      "id": "shahalam-sewa-pelajar",
+      "constituency": "P108 Shah Alam",
+      "area": "Seksyen 7 (N40 Kota Anggerik)",
+      "title": "Kos sewa bilik pelajar meningkat di sekitar Seksyen 7",
+      "short": "Sewa bilik pelajar",
+      "sector": "kos",
+      "ministry": "Kementerian berkaitan perumahan (contoh)",
+      "momentum": 47,
+      "mentions24h": 250,
+      "change24h": 19,
+      "trend7d": [
+        160,
+        165,
+        170,
+        175,
+        190,
+        210,
+        250
+      ],
+      "sentiment": {
+        "negative": 57,
+        "neutral": 36,
+        "positive": 7
+      },
+      "sources": {
+        "news": 25,
+        "social": 55,
+        "complaints": 20
+      },
+      "dewan": null,
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Media sosial",
+          "time": "3 jam lalu",
+          "text": "Pelajar kongsi iklan bilik kongsi berharga lebih RM600 sebulan"
+        },
+        {
+          "source": "Berita dalam talian",
+          "time": "Semalam",
+          "text": "Persatuan pelajar minta lebih banyak kediaman mampu sewa"
+        },
+        {
+          "source": "Aduan awam",
+          "time": "2 hari lalu",
+          "text": "Aduan pemilik rumah naikkan sewa tanpa notis"
+        }
+      ],
+      "angle": "Tanya pelan kediaman mampu sewa untuk pelajar dan perlindungan penyewa.",
+      "keywords": [
+        "sewa",
+        "bilik",
+        "pelajar",
+        "seksyen 7",
+        "kos sara hidup",
+        "kediaman"
+      ]
+    },
+    {
+      "id": "shahalam-lumba-haram-bukit-jelutong",
+      "constituency": "P108 Shah Alam",
+      "area": "Bukit Jelutong (N40 Kota Anggerik)",
+      "title": "Lumba haram waktu malam di jalan utama Bukit Jelutong",
+      "short": "Lumba haram Bukit Jelutong",
+      "sector": "keselamatan",
+      "ministry": "Kementerian berkaitan keselamatan dalam negeri (contoh)",
+      "momentum": 53,
+      "mentions24h": 210,
+      "change24h": 31,
+      "trend7d": [
+        80,
+        85,
+        90,
+        100,
+        130,
+        160,
+        210
+      ],
+      "sentiment": {
+        "negative": 71,
+        "neutral": 25,
+        "positive": 4
+      },
+      "sources": {
+        "news": 20,
+        "social": 55,
+        "complaints": 25
+      },
+      "dewan": null,
+      "hansard": "Belum disemak (data contoh demo).",
+      "headlines": [
+        {
+          "source": "Media sosial",
+          "time": "2 jam lalu",
+          "text": "Rakaman bunyi ekzos bising pada jam 2 pagi di Bukit Jelutong tular"
+        },
+        {
+          "source": "Aduan awam",
+          "time": "Semalam",
+          "text": "Penduduk minta sekatan jalan dan rondaan pada malam hujung minggu"
+        },
+        {
+          "source": "Berita dalam talian",
+          "time": "3 hari lalu",
+          "text": "Pihak berkuasa dijangka tingkatkan operasi pada waktu malam"
+        }
+      ],
+      "angle": "Minta statistik tangkapan, jadual operasi dan langkah fizikal seperti bonggol jalan.",
+      "keywords": [
+        "lumba haram",
+        "mat rempit",
+        "bukit jelutong",
+        "ekzos",
+        "keselamatan",
+        "rondaan"
+      ]
     }
   ]
 }

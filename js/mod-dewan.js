@@ -281,9 +281,9 @@
 
     const save = button("Simpan ke Draf Saya", "btn-primary prompter-primary", "i-save");
     save.addEventListener("click", () => portal.addDraft(`Soalan tambahan: ${data.question.topic}`, buildDraftContent()));
-    const ask = button("Semak dengan Pembantu AI", "draft-action-btn", "i-send");
+    const ask = button("Semak dengan pembantu AI", "draft-action-btn", "i-send");
     ask.addEventListener("click", () => portal.askAssistant(buildAssistantPrompt()));
-    const radar = button("Lihat isu dalam Radar", "draft-action-btn", "i-radar");
+    const radar = button("Lihat dalam Isu Kawasan", "draft-action-btn", "i-radar");
     radar.addEventListener("click", () => {
       if (window.eTanyaRadar) window.eTanyaRadar.openIssue(data.meta.radarIssueId);
     });
@@ -494,7 +494,7 @@
 
   function buildAssistantPrompt() {
     return [
-      "Saya sedang dalam simulasi Mod Dewan. Semua maklumat di bawah ialah data contoh.",
+      "Saya sedang dalam simulasi Soalan Tambahan di Dewan. Semua maklumat di bawah ialah data contoh.",
       `Soalan asal (Soalan ${data.question.no}): ${questionText()}`,
       `Ringkasan jawapan Menteri: ${heardLines.join(" ")}`,
       gapsFound.length ? `Jurang dikesan: ${gapsFound.map((gap) => gap.label).join("; ")}.` : "",
@@ -516,7 +516,7 @@
       "",
       "Pelan B: " + data.planB,
       "",
-      "Nota: simulasi Mod Dewan dengan data contoh. Sahkan semua angka sebelum digunakan."
+      "Nota: simulasi Soalan Tambahan dengan data contoh. Sahkan semua angka sebelum digunakan."
     ].join("\n");
   }
 
@@ -573,14 +573,14 @@
       if (!response.ok) throw new Error("HTTP " + response.status);
       const json = await response.json();
       if (!json || !json.question || !Array.isArray(json.transcript) || !Array.isArray(json.options)) {
-        throw new TypeError("Bentuk data Mod Dewan tidak sah.");
+        throw new TypeError("Bentuk data Soalan Tambahan tidak sah.");
       }
       data = json;
       renderQuestion();
       reset();
     } catch (error) {
       els.error.hidden = false;
-      els.error.textContent = "Data Mod Dewan tidak dapat dimuatkan. Muat semula halaman.";
+      els.error.textContent = "Data Soalan Tambahan tidak dapat dimuatkan. Muat semula halaman.";
       els.start.disabled = true;
       console.error("Could not load Mod Dewan data.", error);
     }

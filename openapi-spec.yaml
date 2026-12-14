@@ -1,0 +1,266 @@
+openapi: 3.0.0
+info:
+  title: E-Tanya MP Question API
+  description: API for E-Tanya parliamentary question system with duplicate detection
+  version: 1.0.0
+  contact:
+    name: E-Tanya Support
+
+servers:
+  - url: https://your-lambda-api-gateway-url
+    description: Production Lambda endpoint
+
+paths:
+  /:
+    post:
+      summary: Handle MP login or question submission
+      description: |
+        Routes requests based on action parameter:
+        - action=login: Authenticate MP and return embedded QuickChat URL
+        - action=submit-question: Check for duplicate questions and save if unique
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              oneOf:
+                - $ref: '#/components/schemas/LoginRequest'
+                - $ref: '#/components/schemas/SubmitQuestionRequest'
+            examples:
+              login:
+                value:
+                  username: "demo1@parlimen.gov.my"
+                  password: "password123"
+                  action: "login"
+              submit-question:
+                value:
+                  username: "demo1@parlimen.gov.my"
+                  password: "password123"
+                  action: "submit-question"
+                  question: "Berapa peruntukan untuk pendidikan?"
+                  type: "lisan"
+
+      responses:
+        '200':
+          description: Success response
+          content:
+            application/json:
+              schema:
+                oneOf:
+                  - $ref: '#/components/schemas/LoginResponse'
+                  - $ref: '#/components/schemas/SubmitSuccessResponse'
+                  - $ref: '#/components/schemas/SubmitDuplicateResponse'
+              examples:
+                login-success:
+                  value:
+                    url: "https://quicksight-embed-url..."
+                    mpName: "YB Dato' Ahmad"
+                    constituency: "Kawasan Klang"
+                    mpId: "mp001"
+                question-submitted:
+                  value:
+                    success: true
+                    message: "Soalan telah disimpan dengan berjaya"
+                    questionId: "550e8400-e29b-41d4-a716-446655440000"
+                duplicate-warning:
+                  value:
+                    success: false
+                    warning: "Soalan ini serupa dengan soalan yang telah dikemukakan sebelumnya"
+                    similarity: 92.5
+                    matchedQuestion: "Berapa peruntukan untuk sektor pendidikan?"
+                    matchedMpName: "YB Ahmad"
+                    matchedMpId: "mp001"
+
+        '400':
+          description: Bad request or missing question
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                error: "Soalan tidak boleh kosong"
+
+        '401':
+          description: Authentication failed
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                error: "Nama pengguna atau kata laluan salah"
+
+        '500':
+          description: Server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                error: "Gagal menyimpan soalan"
+
+    options:
+      summary: CORS preflight
+      responses:
+        '200':
+          description: CORS headers returned
+
+components:
+  schemas:
+    LoginRequest:
+      type: object
+      required:
+        - username
+        - password
+        - action
+      properties:
+        username:
+          type: string
+          format: email
+          description: MP email address
+          example: "demo1@parlimen.gov.my"
+        password:
+          type: string
+          description: MP password
+          example: "password123"
+        action:
+          type: string
+          enum: ["login"]
+          example: "login"
+
+    SubmitQuestionRequest:
+      type: object
+      required:
+        - username
+        - password
+        - action
+        - question
+      properties:
+        username:
+          type: string
+          format: email
+          description: MP email address
+          example: "demo1@parlimen.gov.my"
+        password:
+          type: string
+          description: MP password
+        action:
+          type: string
+          enum: ["submit-question"]
+          example: "submit-question"
+        question:
+          type: string
+          description: Parliamentary question text
+          example: "Berapa peruntukan untuk sektor pendidikan?"
+        type:
+          type: string
+          enum: ["lisan", "bertulis"]
+          description: Question type (oral or written)
+          example: "lisan"
+
+    LoginResponse:
+      type: object
+      required:
+        - url
+        - mpName
+        - constituency
+        - mpId
+      properties:
+        url:
+          type: string
+          description: Embedded QuickChat iframe URL
+          example: "https://..."
+        mpName:
+          type: string
+          description: Full name of MP
+          example: "YB Dato' Ahmad Bin Khalil"
+        constituency:
+          type: string
+          description: Constituency name
+          example: "Kawasan Klang"
+        mpId:
+          type: string
+          description: Unique MP identifier
+          example: "mp001"
+
+    SubmitSuccessResponse:
+      type: object
+      required:
+        - success
+        - message
+        - questionId
+      properties:
+        success:
+          type: boolean
+          example: true
+        message:
+          type: string
+          example: "Soalan telah disimpan dengan berjaya"
+        messageEnglish:
+          type: string
+          example: "Question has been saved successfully"
+        questionId:
+          type: string
+          format: uuid
+          description: Unique question identifier
+          example: "550e8400-e29b-41d4-a716-446655440000"
+
+    SubmitDuplicateResponse:
+      type: object
+      required:
+        - success
+        - warning
+        - similarity
+        - matchedQuestion
+        - matchedMpName
+      properties:
+        success:
+          type: boolean
+          example: false
+        warning:
+          type: string
+          example: "Soalan ini serupa dengan soalan yang telah dikemukakan sebelumnya"
+        warningEnglish:
+          type: string
+          example: "This question is similar to a previously submitted question"
+        similarity:
+          type: number
+          format: float
+          description: Similarity percentage (0-100)
+          example: 92.5
+        matchedQuestion:
+          type: string
+          description: The previously submitted similar question
+          example: "Berapa peruntukan untuk sektor pendidikan?"
+        matchedMpName:
+          type: string
+          description: Name of MP who submitted the similar question
+          example: "YB Ahmad"
+        matchedMpId:
+          type: string
+          description: ID of MP who submitted the similar question
+          example: "mp001"
+
+    ErrorResponse:
+      type: object
+      required:
+        - error
+      properties:
+        error:
+          type: string
+          description: Error message in Malay
+          example: "Nama pengguna atau kata laluan salah"
+        errorEnglish:
+          type: string
+          description: Error message in English
+
+  securitySchemes:
+    basicAuth:
+      type: http
+      scheme: basic
+      description: Basic authentication (username and password in request body)
+
+tags:
+  - name: Authentication
+    description: MP login and authentication
+  - name: Questions
+    description: Parliamentary question submission and duplicate detection

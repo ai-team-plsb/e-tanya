@@ -146,6 +146,11 @@
 
       sessionStorage.setItem("etanyaEmbedUrl", result.url);
       sessionStorage.setItem("etanyaUsername", document.getElementById("u").value.trim());
+      
+      // Store MP context from Lambda response (if provided)
+      if (result.mpName) sessionStorage.setItem("etanyaMpName", result.mpName);
+      if (result.constituency) sessionStorage.setItem("etanyaConstituency", result.constituency);
+      
       window.location.assign("chat.html");
     } catch (error) {
       showMessage("Tidak dapat menghubungi perkhidmatan log masuk. Sila cuba lagi.");
