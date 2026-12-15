@@ -519,8 +519,10 @@
 
   /* ---------- Kad Radar di panel kanan chat ---------- */
   function renderRail() {
-    const related = sortedIssues().filter(isRelatedToChat);
-    const issues = (related.length ? related : sortedIssues()).slice(0, 3);
+    const mineOnly = sortedIssues().filter((issue) => issue.myArea);
+    const pool = mineOnly.length ? mineOnly : sortedIssues();
+    const related = pool.filter(isRelatedToChat);
+    const issues = (related.length ? related : pool).slice(0, 3);
     els.railHelp.textContent = related.length
       ? "Berkaitan prompt terakhir yang dihantar melalui portal (data contoh)."
       : "Isu paling panas sekarang (data contoh).";
@@ -614,9 +616,8 @@
       if (!json || !json.meta || !Array.isArray(json.issues) || !json.issues.length) {
         throw new TypeError("Bentuk data Isu Kawasan tidak sah.");
       }
-      /* Setiap MP hanya melihat isu kawasan sendiri. Tanpa kawasan, semua isu dipaparkan. */
-      const mine = json.issues.filter((issue) => sameSeat(issue.constituency, mpConstituency));
-      json.issues = (mine.length ? mine : json.issues).map((issue) => ({
+      /* Semua kawasan dalam "Semua"; penapis "Kawasan saya" ikut kawasan e-mel log masuk. */
+      json.issues = json.issues.map((issue) => ({
         ...issue,
         myArea: sameSeat(issue.constituency, mpConstituency)
       }));

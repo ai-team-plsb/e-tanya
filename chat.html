@@ -228,7 +228,34 @@
               <div id="dewan-done" class="dewan-done" hidden></div>
             </section>
           </div>
-        </section>
+        
+          <section class="panel" aria-labelledby="after-title">
+            <header class="panel-head">
+              <h3 id="after-title">Selepas sidang: belum ditanya</h3>
+              <span class="panel-hint">Data contoh</span>
+            </header>
+            <p class="panel-hint">Selepas sidang tamat, rakaman sidang disemak. Di sini ditunjukkan perkara yang belum ditanya atau belum dijawab.</p>
+            <ul id="after-list" class="dewan-gaps"></ul>
+          </section>
+          <script>
+          (function () {
+            var items = [
+              { t: "Tarikh siap loji rawatan air baharu belum dijawab.", q: "Bilakah tarikh sebenar loji rawatan air baharu di Lembah Klang akan beroperasi sepenuhnya?" },
+              { t: "Jumlah yang benar-benar dibelanjakan belum dinyatakan.", q: "Berapakah jumlah daripada peruntukan RM1.2 bilion yang telah dibelanjakan setakat ini?" },
+              { t: "Tiada pelan bekalan air sementara mengikut kawasan.", q: "Apakah pelan bekalan air sementara bagi kawasan yang terjejas sehingga projek siap?" }
+            ];
+            var list = document.getElementById("after-list");
+            items.forEach(function (it) {
+              var li = document.createElement("li");
+              var p = document.createElement("p"); p.textContent = it.t;
+              var q = document.createElement("p"); q.textContent = "Cadangan soalan: " + it.q;
+              var b = document.createElement("button");
+              b.type = "button"; b.className = "draft-action-btn"; b.textContent = "Sediakan soalan";
+              b.addEventListener("click", function () { window.eTanya.askAssistant("Sediakan soalan tambahan berdasarkan perkara ini: " + it.t + " Cadangan asal: " + it.q); });
+              li.append(p, q, b); list.append(li);
+            });
+          })();
+          </script>        </section>
         <section id="guide-view" class="guide-view" aria-labelledby="guide-title" hidden>
           <header class="guide-header">
             <p class="guide-eyebrow">Panduan ringkas</p>
