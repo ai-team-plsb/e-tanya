@@ -66,9 +66,20 @@ def load_questions_from_s3():
         return []
 
 
+def _strip_asker(text):
+    """Buang nama dan kawasan Ahli ("... [Kawasan] minta MENTERI") supaya soalan yang sama
+    daripada Ahli berbeza tetap dikesan sebagai pendua."""
+    text = " ".join(str(text or "").lower().split())
+    marker = " minta "
+    pos = text.find(marker)
+    if 0 <= pos < 120:
+        text = text[pos + 1:]
+    return text
+
+
 def calculate_similarity(text1, text2):
     """Calculate similarity ratio between two texts using SequenceMatcher."""
-    return SequenceMatcher(None, text1.lower(), text2.lower()).ratio()
+    return SequenceMatcher(None, _strip_asker(text1), _strip_asker(text2)).ratio()
 
 
 def find_duplicate(question_text, existing_questions):
