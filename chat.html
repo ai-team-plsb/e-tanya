@@ -234,8 +234,20 @@
               <h3 id="after-title">Selepas sidang: belum ditanya</h3>
               <span class="panel-hint">Data contoh</span>
             </header>
-            <p class="panel-hint">Selepas sidang tamat, rakaman sidang disemak. Di sini ditunjukkan perkara yang belum ditanya atau belum dijawab.</p>
-            <ul id="after-list" class="dewan-gaps"></ul>
+            <p class="after-intro">Selepas sidang tamat, rakaman sidang disemak. Di sini ditunjukkan perkara yang belum ditanya atau belum dijawab.</p>
+            <style>
+.after-intro{margin:0 0 14px;color:#5b6b85;font-size:14px}
+.after-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.after-item{display:flex;align-items:center;gap:16px;justify-content:space-between;padding:14px 16px;background:#fff;border:1px solid #dfe5f0;border-left:4px solid #e8903a;border-radius:12px}
+.after-text{min-width:0}
+.after-gap{margin:0 0 6px;font-weight:600;color:#12305f}
+.after-q{margin:0;padding:8px 10px;background:#eef3fb;border-radius:8px;color:#2b3a55;font-size:14px;line-height:1.45}
+.after-q span{display:block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#5b6b85;margin-bottom:2px}
+.after-btn{flex:none;border:0;border-radius:999px;padding:9px 18px;background:#12305f;color:#fff;font-weight:600;font-size:14px;cursor:pointer;white-space:nowrap}
+.after-btn:hover{background:#1b4585}
+.after-btn:focus-visible{outline:2px solid #5a8de0;outline-offset:2px}
+@media(max-width:700px){.after-item{flex-direction:column;align-items:stretch}.after-btn{width:100%}}
+</style><ul id="after-list" class="after-list"></ul>
           </section>
           <script>
           (function () {
@@ -246,13 +258,17 @@
             ];
             var list = document.getElementById("after-list");
             items.forEach(function (it) {
-              var li = document.createElement("li");
-              var p = document.createElement("p"); p.textContent = it.t;
-              var q = document.createElement("p"); q.textContent = "Cadangan soalan: " + it.q;
+              var li = document.createElement("li"); li.className = "after-item";
+              var box = document.createElement("div"); box.className = "after-text";
+              var p = document.createElement("p"); p.className = "after-gap"; p.textContent = it.t;
+              var q = document.createElement("p"); q.className = "after-q";
+              var lb = document.createElement("span"); lb.textContent = "Cadangan soalan";
+              q.append(lb, document.createTextNode(it.q));
+              box.append(p, q);
               var b = document.createElement("button");
-              b.type = "button"; b.className = "draft-action-btn"; b.textContent = "Sediakan soalan";
+              b.type = "button"; b.className = "after-btn"; b.textContent = "Sediakan soalan";
               b.addEventListener("click", function () { window.eTanya.askAssistant("Sediakan soalan tambahan berdasarkan perkara ini: " + it.t + " Cadangan asal: " + it.q); });
-              li.append(p, q, b); list.append(li);
+              li.append(box, b); list.append(li);
             });
           })();
           </script>        </section>
