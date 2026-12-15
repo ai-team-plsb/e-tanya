@@ -344,7 +344,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-<script src="https://unpkg.com/amazon-quicksight-embedding-sdk@2.12.1/dist/quicksight-embedding-js-sdk.min.js"></script>
+<script src="https://unpkg.com/amazon-quicksight-embedding-sdk@2.13.0/dist/quicksight-embedding-js-sdk.min.js"></script>
 <script src="js/question-utils.js"></script>
 <script>
   const promptStatus = document.getElementById("prompt-status");
@@ -779,16 +779,12 @@
         },
         promptOptions: {
           allowFileAttachments: true,
-          showAgentKnowledgeBoundary: false,
+          showAgentKnowledgeBoundary: true,
           showWebSearch: true,
           showPromptArea: true,
           showChatHistory: true,
           initialPrompt: `Saya adalah ${mpName} dari ${mpConstituency}. Kawasan parlimen saya: ${mpConstituency}. Tolong bantu saya menyediakan soalan Parlimen. Jangan tanya kawasan saya, sudah saya nyatakan di atas.`,
           showInitialPromptMessage: false
-        },
-        footerOptions: {
-          showBrandAttribution: false,
-          showUsagePolicy: false
         },
         onMessage: (messageEvent) => {
           if (messageEvent.eventName === "CONTENT_LOADED") {
