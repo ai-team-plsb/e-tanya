@@ -616,11 +616,16 @@
       if (!json || !json.meta || !Array.isArray(json.issues) || !json.issues.length) {
         throw new TypeError("Bentuk data Isu Kawasan tidak sah.");
       }
-      /* Semua kawasan dalam "Semua"; penapis "Kawasan saya" ikut kawasan e-mel log masuk. */
-      json.issues = json.issues.map((issue) => ({
-        ...issue,
-        myArea: sameSeat(issue.constituency, mpConstituency)
-      }));
+      /* Setiap MP hanya melihat isu kawasan sendiri. */
+      json.issues = json.issues
+        .filter((issue) => sameSeat(issue.constituency, mpConstituency))
+        .map((issue) => ({ ...issue, myArea: true }));
+      if (!json.issues.length) {
+        els.error.hidden = false;
+        els.error.textContent = "Tiada isu untuk kawasan anda buat masa ini.";
+        els.railHelp.textContent = "";
+        return;
+      }
       data = json;
       selectedId = sortedIssues()[0].id;
       els.updated.textContent = data.meta.updatedLabel || "";
