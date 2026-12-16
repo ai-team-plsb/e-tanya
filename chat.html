@@ -87,7 +87,7 @@
         <nav>
           <button class="nav-item" id="nav-assistant" type="button" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Sediakan Soalan</button>
           <button class="nav-item" id="nav-radar" type="button"><svg class="icon" aria-hidden="true"><use href="#i-radar"/></svg>Isu Kawasan<span class="nav-badge">Demo</span></button>
-          <button class="nav-item" id="nav-dewan" type="button"><svg class="icon" aria-hidden="true"><use href="#i-dewan"/></svg>Soalan Tambahan<span class="nav-badge">Demo</span></button>
+          <button class="nav-item" id="nav-dewan" type="button" hidden style="display:none"><svg class="icon" aria-hidden="true"><use href="#i-dewan"/></svg>Soalan Tambahan<span class="nav-badge">Demo</span></button>
           <button class="nav-item" id="nav-guide" type="button"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg>Panduan Pengguna</button>
         </nav>
       </aside>
@@ -95,7 +95,7 @@
       <main id="main-content" class="main" tabindex="-1">
         <h1 id="page-title" class="sr-only">Sediakan Soalan</h1>
         <section id="chat-view" class="chat-card" aria-label="Perbualan untuk menyediakan soalan Parlimen">
-          <p class="responsibility-note" role="note">
+          <p class="responsibility-note" role="note" hidden style="display:none">
             <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
             <span>Jawapan AI ialah draf bantuan, bukan pengesahan rasmi. Ahli Parlimen hendaklah mengesahkan fakta, angka, sumber dan pematuhan peraturan sebelum menggunakan atau mengemukakan kandungan. Tanggungjawab semakan dan penggunaan akhir terletak pada pengguna.</span>
           </p>
@@ -324,8 +324,8 @@
             <article class="guide-card">
               <span class="guide-step" aria-hidden="true">7</span>
               <div>
-                <h3>Cuba Isu Kawasan dan Soalan Tambahan (demo)</h3>
-                <p><strong>Isu Kawasan</strong> menunjukkan isu yang sedang naik di kawasan anda. <strong>Soalan Tambahan</strong> mensimulasikan 30 saat sebelum anda bangun untuk soalan tambahan dalam Dewan. Kedua-duanya menggunakan data contoh dan boleh menghantar konteks terus kepada pembantu AI.</p>
+                <h3>Cuba Isu Kawasan (demo)</h3>
+                <p><strong>Isu Kawasan</strong> menunjukkan isu yang sedang naik di kawasan anda. Ia menggunakan data contoh dan boleh menghantar konteks terus kepada pembantu AI.</p>
               </div>
             </article>
           </div>
@@ -368,7 +368,7 @@
         </section>
       </main>
 
-      <aside id="rail" class="rail" aria-label="Prompt urusan Parlimen">
+      <aside id="rail" class="rail" aria-label="Prompt urusan Parlimen" hidden style="display:none">
         <section class="card">
           <h2><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Urusan Parlimen</h2>
           <h3 class="prompt-title">Prompt pantas</h3>
@@ -464,7 +464,7 @@
   }
 
   const workspaceViews = {
-    assistant: { section: chatView, nav: navAssistant, title: "Sediakan Soalan", focusId: "main-content", rail: true },
+    assistant: { section: chatView, nav: navAssistant, title: "Sediakan Soalan", focusId: "main-content", rail: false },
     radar: { section: radarView, nav: navRadar, title: "Isu Kawasan", focusId: "radar-title", rail: false },
     dewan: { section: dewanView, nav: navDewan, title: "Soalan Tambahan", focusId: "dewan-title", rail: false },
     guide: { section: guideView, nav: navGuide, title: "Panduan Pengguna e-Tanya", focusId: "guide-title", rail: false }
