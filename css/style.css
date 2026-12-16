@@ -955,3 +955,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   .insight-header { flex-direction: column; align-items: flex-start; }
   .stat-row, .detail-split, .pipeline { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Tiada panel kanan: chat guna seluruh lebar */
+.body { grid-template-columns: 252px minmax(0, 1fr); }
+.main { padding-left: 16px; padding-right: 16px; }
