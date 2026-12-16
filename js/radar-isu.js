@@ -394,7 +394,7 @@
     return section;
   }
 
-  function buildQuestionPrompt(issue) {
+  function buildQuestionPrompt(issue, type) {
     return [
       "Saya ingin membangkitkan isu ini di Parlimen.",
       `Isu: ${issue.title}.`,
@@ -404,7 +404,7 @@
       `Rekod Hansard (contoh): ${issue.hansard}`,
       `Sudut yang dicadangkan: ${issue.angle}`,
       issue.myArea ? "Isu ini melibatkan kawasan saya." : "",
-      "Sediakan satu draf soalan lisan dan satu draf soalan bertulis yang padat. Jangan gunakan angka contoh sebagai fakta, dan tandakan maklumat yang perlu disahkan."
+      (type === "bertulis" ? "Sediakan satu draf soalan bertulis (bukan lisan) yang padat." : "Sediakan satu draf soalan lisan yang padat.") + " Jangan gunakan angka contoh sebagai fakta, dan tandakan maklumat yang perlu disahkan."
     ].filter(Boolean).join(" ");
   }
 
@@ -480,14 +480,6 @@
       facts.append(el("dt", "", term), el("dd", "", description));
     });
     parliament.append(facts);
-    if (issue.dewan && issue.dewan.openInDewan) {
-      const openDewan = el("button", "draft-action-btn");
-      openDewan.type = "button";
-      openDewan.append(icon("i-dewan"), document.createTextNode("Buka Soalan Tambahan"));
-      openDewan.addEventListener("click", () => portal.showView("dewan"));
-      parliament.append(openDewan);
-    }
-
     const headlines = block("Sebutan terkini");
     const headlineList = el("ul", "headline-list");
     issue.headlines.forEach((headline) => {
@@ -498,19 +490,15 @@
     headlines.append(headlineList);
 
     const actions = el("div", "detail-actions");
-    const askButton = el("button", "btn-primary detail-primary");
-    askButton.type = "button";
-    askButton.append(icon("i-send"), document.createTextNode("Sediakan soalan Parlimen"));
-    askButton.addEventListener("click", () => portal.askAssistant(buildQuestionPrompt(issue)));
-    const briefButton = el("button", "draft-action-btn");
-    briefButton.type = "button";
-    briefButton.append(icon("i-note"), document.createTextNode("Nota taklimat"));
-    briefButton.addEventListener("click", () => portal.askAssistant(buildBriefPrompt(issue)));
-    const saveButton = el("button", "draft-action-btn");
-    saveButton.type = "button";
-    saveButton.append(icon("i-save"), document.createTextNode("Simpan ke Draf Saya"));
-    saveButton.addEventListener("click", () => portal.addDraft("Isu Kawasan: " + issue.short, buildDraftContent(issue)));
-    actions.append(askButton, briefButton, saveButton);
+    const oralButton = el("button", "btn-primary detail-primary");
+    oralButton.type = "button";
+    oralButton.append(icon("i-send"), document.createTextNode("Soalan lisan"));
+    oralButton.addEventListener("click", () => portal.askAssistant(buildQuestionPrompt(issue, "lisan")));
+    const writtenButton = el("button", "btn-primary detail-primary");
+    writtenButton.type = "button";
+    writtenButton.append(icon("i-send"), document.createTextNode("Soalan bertulis"));
+    writtenButton.addEventListener("click", () => portal.askAssistant(buildQuestionPrompt(issue, "bertulis")));
+    actions.append(oralButton, writtenButton);
 
     const note = el("p", "detail-note", "Butang di atas menghantar konteks isu ini ke Sediakan Soalan dan menyatakan bahawa angkanya ialah data contoh.");
 
