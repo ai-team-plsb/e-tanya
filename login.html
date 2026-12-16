@@ -38,7 +38,7 @@
 
     <main id="main-content" class="login-main">
       <div class="login-copy">
-        <h1>Soalan Bermutu,<br>Parlimen Berimpak.</h1>
+        <h1>Sediakan Soalan Parlimen<br>dengan Bantuan AI</h1>
         <span class="gold-rule" aria-hidden="true"></span>
         <p>Memperkasa Ahli Parlimen melalui penyelidikan berasaskan kecerdasan buatan.</p>
       </div>
@@ -70,6 +70,41 @@
           <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
         </button>
         <button id="forgot" class="link-btn" type="button">Lupa Kata Laluan?</button>
+        <button id="show-register" class="link-btn" type="button">Daftar Akaun Baharu</button>
+      </form>
+
+      <form id="register-form" class="login-card" aria-labelledby="register-title" hidden>
+        <h2 id="register-title">Daftar</h2>
+        <p class="intro">Isi maklumat untuk mencipta akaun e-Tanya.</p>
+
+        <div class="field">
+          <label class="sr-only" for="r-name">Nama</label>
+          <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>
+          <input id="r-name" type="text" autocomplete="name" placeholder="Nama (cth: YB Tuan Ali bin Abu)" required>
+        </div>
+        <div class="field">
+          <label class="sr-only" for="r-area">Kawasan</label>
+          <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>
+          <input id="r-area" type="text" placeholder="Kawasan (cth: P108 Shah Alam)" required>
+        </div>
+        <div class="field">
+          <label class="sr-only" for="r-user">E-mel</label>
+          <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>
+          <input id="r-user" type="email" autocomplete="username" placeholder="E-mel" required>
+        </div>
+        <div class="field">
+          <label class="sr-only" for="r-pass">Kata Laluan</label>
+          <svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>
+          <input id="r-pass" type="password" autocomplete="new-password" minlength="6" placeholder="Kata Laluan (minimum 6 aksara)" required>
+        </div>
+
+        <p id="r-err" class="form-msg" role="alert" aria-live="polite"></p>
+
+        <button id="r-btn" class="btn-primary" type="submit">
+          <span class="label">Daftar</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </button>
+        <button id="show-login" class="link-btn" type="button">Sudah ada akaun? Log Masuk</button>
       </form>
 
       <nav class="member-shortcuts" aria-label="Pautan pantas Parlimen">
@@ -115,6 +150,55 @@
 
   document.getElementById("forgot").addEventListener("click", () => {
     showMessage("Sila hubungi pentadbir sistem untuk menetapkan semula kata laluan.", "info");
+  });
+
+  const registerForm = document.getElementById("register-form");
+  const regMsg = document.getElementById("r-err");
+  const regButton = document.getElementById("r-btn");
+  function showForm(which) {
+    loginForm.hidden = which !== "login";
+    registerForm.hidden = which !== "register";
+  }
+  document.getElementById("show-register").addEventListener("click", () => { showMessage(""); showForm("register"); });
+  document.getElementById("show-login").addEventListener("click", () => { regMsg.textContent = ""; showForm("login"); });
+
+  registerForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (regButton.disabled) return;
+    regMsg.textContent = "";
+    delete regMsg.dataset.tone;
+    regButton.disabled = true;
+    const label = regButton.querySelector(".label");
+    label.textContent = "Sedang mendaftar...";
+    const email = document.getElementById("r-user").value.trim();
+    try {
+      const response = await fetch(API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          action: "register",
+          name: document.getElementById("r-name").value.trim(),
+          constituency: document.getElementById("r-area").value.trim(),
+          username: email,
+          password: document.getElementById("r-pass").value
+        })
+      });
+      const result = await response.json();
+      if (!response.ok) {
+        regMsg.textContent = result.error || "Pendaftaran gagal. Sila cuba lagi.";
+        return;
+      }
+      registerForm.reset();
+      document.getElementById("u").value = email;
+      showForm("login");
+      showMessage("Pendaftaran berjaya. Sila log masuk.", "info");
+    } catch (error) {
+      regMsg.textContent = "Tidak dapat menghubungi perkhidmatan. Sila cuba lagi.";
+      console.error(error);
+    } finally {
+      regButton.disabled = false;
+      label.textContent = "Daftar";
+    }
   });
 
   loginForm.addEventListener("submit", async (event) => {
