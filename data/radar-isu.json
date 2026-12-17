@@ -66,7 +66,7 @@
     0,
     0,
     0,
-    4
+    0
    ],
    "sentiment": {
     "negative": 60,
@@ -112,6 +112,40 @@
     "tebatan",
     "sungai ampang",
     "mendalamkan"
+   ],
+   "coverage": {
+    "from": "20/09/2026",
+    "to": "17/11/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Penduduk Lembah Jaya berdepan dengan kejadian banjir berulang.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Facebook (16/11/2026)"
+     ]
+    },
+    {
+     "summary": "ADN Lembah Jaya, Syed Ahmad Abdul Rahman Alhadad menggesa kerja mendalamkan Sungai Ampang disiapkan sebelum musim monsun tahun depan bagi mengurangkan risiko banjir kilat.",
+     "date": "tidak dinyatakan",
+     "status": "projek sedang dijalankan, kira-kira 75 peratus selesai",
+     "legal": false,
+     "sources": [
+      "MalaysiaGazette (17/11/2026)",
+      "Facebook (16/11/2026)"
+     ]
+    },
+    {
+     "summary": "Tiga mangsa terkandas dalam kereta akibat banjir di KL dan Ampang.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Kosmo Online (20/09/2026)"
+     ]
+    }
    ]
   },
   {
@@ -133,7 +167,7 @@
     0,
     0,
     0,
-    11
+    0
    ],
    "sentiment": {
     "negative": 70,
@@ -185,6 +219,33 @@
     "jenayah",
     "pergaduhan",
     "warga asing"
+   ],
+   "coverage": {
+    "from": "31/10/2026",
+    "to": "27/11/2026"
+   },
+   "incidents": [
+    {
+     "summary": "17 individu ditahan kerana disyaki terlibat dalam pergaduhan di Flat Lembah Jaya, Ampang.",
+     "date": "31/10/2026",
+     "status": "dalam siasatan polis",
+     "legal": false,
+     "sources": [
+      "Bernama (31/10/2026)",
+      "Berita Harian (31/10/2026)",
+      "Facebook (31/10/2026)",
+      "Sinar Harian (31/10/2026)"
+     ]
+    },
+    {
+     "summary": "Aduan dilaporkan kepada polis mengenai isu warga asing 'bersepah' di Lembah Jaya.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Harian Metro (27/11/2026)"
+     ]
+    }
    ]
   },
   {
@@ -206,7 +267,7 @@
     0,
     0,
     0,
-    10
+    0
    ],
    "sentiment": {
     "negative": 60,
@@ -259,6 +320,25 @@
     "kebakaran",
     "wad",
     "kesihatan"
+   ],
+   "coverage": {
+    "from": "02/12/2026",
+    "to": "03/12/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Lelaki melecur dalam kebakaran di wad Hospital Ampang.",
+     "date": "02/12/2026",
+     "status": "dalam siasatan",
+     "legal": false,
+     "sources": [
+      "Kosmo Online (03/12/2026)",
+      "Kosmo Online (02/12/2026)",
+      "Berita Harian (02/12/2026)",
+      "Free Malaysia Today (02/12/2026)",
+      "MalaysiaGazette (02/12/2026)"
+     ]
+    }
    ]
   },
   {
@@ -280,7 +360,7 @@
     0,
     0,
     0,
-    3
+    0
    ],
    "sentiment": {
     "negative": 60,
@@ -320,6 +400,31 @@
     "kecurian",
     "kecurian kabel",
     "keselamatan"
+   ],
+   "coverage": {
+    "from": "28/08/2026",
+    "to": "20/09/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Seorang lelaki ditahan oleh polis ketika cuba mencuri kabel di Kampung Tasik Tambahan, Ampang.",
+     "date": "20/09/2026",
+     "status": "dalam siasatan polis",
+     "legal": false,
+     "sources": [
+      "Facebook (20/09/2026)"
+     ]
+    },
+    {
+     "summary": "Gerai makan mamak dan stor terbakar di Ampang Jaya.",
+     "date": "28/08/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Harian Metro (28/08/2026)",
+      "Berita Harian (28/08/2026)"
+     ]
+    }
    ]
   },
   {
@@ -341,7 +446,7 @@
     0,
     0,
     0,
-    1
+    0
    ],
    "sentiment": {
     "negative": 70,
@@ -369,6 +474,21 @@
     "pemukulan",
     "tahfiz",
     "keselamatan murid"
+   ],
+   "coverage": {
+    "from": "19/08/2026",
+    "to": "19/08/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Sebuah insiden di mana seorang guru tahfiz ditahan kerana didakwa melakukan perbuatan cabul dan memukul dua murid di Ampang Jaya.",
+     "date": "tidak dinyatakan",
+     "status": "dalam siasatan polis",
+     "legal": false,
+     "sources": [
+      "Berita Harian (19/08/2026)"
+     ]
+    }
    ]
   },
   {
@@ -390,7 +510,7 @@
     0,
     0,
     0,
-    2
+    0
    ],
    "sentiment": {
     "negative": 70,
@@ -423,6 +543,30 @@
     "kemalangan maut",
     "keselamatan jalan",
     "pengangkutan"
+   ],
+   "coverage": {
+    "from": "19/09/2026",
+    "to": "01/11/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Dua pemandu kereta maut dalam kemalangan berhampiran Bukit Antarabangsa.",
+     "date": "tidak dinyatakan",
+     "status": "dalam siasatan polis",
+     "legal": false,
+     "sources": [
+      "Utusan Malaysia (01/11/2026)"
+     ]
+    },
+    {
+     "summary": "Tiga maut dan sembilan cedera dalam kemalangan di Jalan Jelapang-Ampang.",
+     "date": "19/09/2026",
+     "status": "dalam siasatan polis",
+     "legal": false,
+     "sources": [
+      "bernama (19/09/2026)"
+     ]
+    }
    ]
   },
   {
@@ -444,7 +588,7 @@
     0,
     0,
     0,
-    1
+    0
    ],
    "sentiment": {
     "negative": 70,
@@ -472,6 +616,21 @@
     "remaja",
     "keselamatan",
     "pencarian"
+   ],
+   "coverage": {
+    "from": "30/09/2026",
+    "to": "30/09/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Dua beradik remaja perempuan dilaporkan hilang selepas keluar dari kediaman mereka di Lembah Jaya Utara, Ampang Jaya, secara berasingan pada 26 dan 27 September.",
+     "date": "26 dan 27 September",
+     "status": "dalam siasatan polis",
+     "legal": false,
+     "sources": [
+      "Facebook (30/09/2026)"
+     ]
+    }
    ]
   },
   {
@@ -493,7 +652,7 @@
     0,
     0,
     0,
-    1
+    0
    ],
    "sentiment": {
     "negative": 50,
@@ -521,6 +680,21 @@
     "ppr",
     "perumahan",
     "kerajaan tempatan"
+   ],
+   "coverage": {
+    "from": "02/12/2026",
+    "to": "02/12/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Peruntukan RM4.2 juta diperuntukkan untuk penyelenggaraan PPR Hiliran Ampang bagi memperkasa fasiliti penduduk.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Portal Berita RTM (02/12/2026)"
+     ]
+    }
    ]
   },
   {
@@ -532,7 +706,7 @@
    "sector": "infra",
    "ministry": "Kementerian Perumahan dan Kerajaan Tempatan",
    "momentum": 95,
-   "mentions24h": 2,
+   "mentions24h": 0,
    "mentions7d": 2,
    "change24h": 100,
    "trend7d": [
@@ -541,8 +715,8 @@
     0,
     0,
     0,
-    0,
-    2
+    1,
+    0
    ],
    "sentiment": {
     "negative": 70,
@@ -595,6 +769,49 @@
     "mitigasi",
     "kerajaan tempatan",
     "infrastruktur"
+   ],
+   "coverage": {
+    "from": "09/12/2026",
+    "to": "16/12/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Hujan lebat menyebabkan banjir kilat di beberapa kawasan Shah Alam.",
+     "date": "09/12/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Sinar Harian (09/12/2026)"
+     ]
+    },
+    {
+     "summary": "Wakil rakyat meminta projek tebatan dipercepat untuk menangani 'hotspot' banjir baharu di Shah Alam.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Free Malaysia Today (16/12/2026)"
+     ]
+    },
+    {
+     "summary": "24 Ahli Majlis Bandaraya Shah Alam (MBSA) mendesak pertukaran Datuk Bandar susulan isu banjir.",
+     "date": "09/12/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Facebook (09/12/2026)",
+      "DagangNews (09/12/2026)"
+     ]
+    },
+    {
+     "summary": "PAS menentang desakan untuk menjadikan Datuk Bandar sebagai kambing hitam isu banjir Shah Alam.",
+     "date": "09/12/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Free Malaysia Today (09/12/2026)"
+     ]
+    }
    ]
   },
   {
@@ -616,7 +833,7 @@
     0,
     0,
     0,
-    1
+    0
    ],
    "sentiment": {
     "negative": 80,
@@ -644,6 +861,21 @@
     "keselamatan",
     "pencegahan",
     "infrastruktur"
+   ],
+   "coverage": {
+    "from": "12/10/2026",
+    "to": "12/10/2026"
+   },
+   "incidents": [
+    {
+     "summary": "2 maut dan 5 cedera dalam nahas di Shah Alam.",
+     "date": "12/10/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Free Malaysia Today (12/10/2026)"
+     ]
+    }
    ]
   },
   {
@@ -665,7 +897,7 @@
     0,
     0,
     0,
-    1
+    0
    ],
    "sentiment": {
     "negative": 10,
@@ -693,6 +925,21 @@
     "kesihatan",
     "perkhidmatan",
     "infrastruktur"
+   ],
+   "coverage": {
+    "from": "22/11/2026",
+    "to": "22/11/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Pengaktifan semula Hospital Shah Alam telah diberi lampu hijau.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Sinar Harian (22/11/2026)"
+     ]
+    }
    ]
   },
   {
@@ -714,7 +961,7 @@
     0,
     0,
     0,
-    1
+    0
    ],
    "sentiment": {
     "negative": 10,
@@ -742,6 +989,21 @@
     "infrastruktur",
     "kerjaraya",
     "pembangunan"
+   ],
+   "coverage": {
+    "from": "24/11/2026",
+    "to": "24/11/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Kerajaan lulus peruntukan RM332 juta untuk naik taraf tiga persimpangan di Shah Alam.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Astro Awani (24/11/2026)"
+     ]
+    }
    ]
   },
   {
@@ -753,7 +1015,7 @@
    "sector": "kesihatan",
    "ministry": "Kementerian Perumahan dan Kerajaan Tempatan",
    "momentum": 45,
-   "mentions24h": 1,
+   "mentions24h": 0,
    "mentions7d": 1,
    "change24h": 100,
    "trend7d": [
@@ -762,8 +1024,8 @@
     0,
     0,
     0,
-    0,
-    1
+    1,
+    0
    ],
    "sentiment": {
     "negative": 50,
@@ -791,6 +1053,21 @@
     "lesen",
     "kerajaan tempatan",
     "peraturan"
+   ],
+   "coverage": {
+    "from": "16/12/2026",
+    "to": "16/12/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Majlis Shah Alam mengambil tindakan terhadap 4 premis pemprosesan ayam tanpa lesen.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "NST Online (16/12/2026)"
+     ]
+    }
    ]
   },
   {
@@ -812,7 +1089,7 @@
     0,
     0,
     0,
-    1
+    0
    ],
    "sentiment": {
     "negative": 10,
@@ -840,6 +1117,21 @@
     "infrastruktur",
     "pembangunan",
     "teknologi"
+   ],
+   "coverage": {
+    "from": "08/09/2026",
+    "to": "08/09/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Theta Telecoms dilantik untuk menguruskan rangkaian telekomunikasi di Shah Alam.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Berita Harian (08/09/2026)"
+     ]
+    }
    ]
   },
   {
@@ -861,7 +1153,7 @@
     0,
     0,
     0,
-    1
+    0
    ],
    "sentiment": {
     "negative": 20,
@@ -889,6 +1181,21 @@
     "sukan",
     "pembangunan",
     "infrastruktur"
+   ],
+   "coverage": {
+    "from": "10/08/2026",
+    "to": "10/08/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Status projek Stadium Shah Alam masih menjadi tanda tanya.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Utusan Malaysia (10/08/2026)"
+     ]
+    }
    ]
   },
   {
@@ -910,7 +1217,7 @@
     0,
     0,
     0,
-    1
+    0
    ],
    "sentiment": {
     "negative": 40,
@@ -938,6 +1245,21 @@
     "keselamatan",
     "pencegahan",
     "alam sekitar"
+   ],
+   "coverage": {
+    "from": "11/11/2026",
+    "to": "11/11/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Kejadian tanah runtuh di Shah Alam tanpa kemalangan jiwa.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Portal Berita RTM (11/11/2026)"
+     ]
+    }
    ]
   },
   {
@@ -959,7 +1281,7 @@
     0,
     0,
     0,
-    13
+    0
    ],
    "sentiment": {
     "negative": 80,
@@ -1011,6 +1333,33 @@
     "keselamatan",
     "pelabuhan",
     "tindakan"
+   ],
+   "coverage": {
+    "from": "09/12/2026",
+    "to": "09/12/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Sindiket penyeludupan dadah menggunakan Pelabuhan Klang sebagai laluan penghantaran dadah dari Semenanjung Malaysia ke Sabah dan Sarawak berjaya ditumpaskan menerusi Op Stenoloba dengan rampasan dadah bernilai RM52.05 juta.",
+     "date": "tidak dinyatakan",
+     "status": "sindiket ditumpaskan, dadah dirampas",
+     "legal": false,
+     "sources": [
+      "MalaysiaGazette (09/12/2026)",
+      "Facebook (09/12/2026)",
+      "Buletin TV3 (09/12/2026)",
+      "MalaysiaGazette (09/12/2026)"
+     ]
+    },
+    {
+     "summary": "307 PATI ditahan dalam Operasi Bersepadu di Jalan Klang Lama.",
+     "date": "tidak dinyatakan",
+     "status": "PATI ditahan",
+     "legal": false,
+     "sources": [
+      "Buletin TV3 (09/12/2026)"
+     ]
+    }
    ]
   },
   {
@@ -1032,7 +1381,7 @@
     0,
     0,
     0,
-    7
+    0
    ],
    "sentiment": {
     "negative": 70,
@@ -1084,6 +1433,41 @@
     "air",
     "pengurusan",
     "infrastruktur"
+   ],
+   "coverage": {
+    "from": "01/12/2026",
+    "to": "03/12/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Banjir berlaku di kawasan Klang disebabkan hujan lebat dan sangat lebat.",
+     "date": "01/12/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Harian Metro (01/12/2026)",
+      "Facebook (01/12/2026)",
+      "Harian Metro (01/12/2026)"
+     ]
+    },
+    {
+     "summary": "Dua sungai di Klang lepasi tahap bahaya dan empat lokasi catat paras amaran.",
+     "date": "02/12/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Sinar Harian (02/12/2026)"
+     ]
+    },
+    {
+     "summary": "Cadangan untuk bina kolam takungan dan longkang besar untuk mengelakkan banjir di Klang.",
+     "date": "03/12/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Kosmo Online (03/12/2026)"
+     ]
+    }
    ]
   },
   {
@@ -1105,7 +1489,7 @@
     0,
     0,
     0,
-    5
+    0
    ],
    "sentiment": {
     "negative": 60,
@@ -1157,6 +1541,57 @@
     "udara",
     "kualiti",
     "langkah"
+   ],
+   "coverage": {
+    "from": "14/10/2026",
+    "to": "23/11/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Jerebu kembali atau bau asap dikesan di kawasan Klang.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Kosmo Online (23/11/2026)"
+     ]
+    },
+    {
+     "summary": "Klang dan Pasir Gudang kekal dalam keadaan tidak sihat akibat jerebu, dengan situasi stabil menjelang malam.",
+     "date": "08/11/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Astro Awani (08/11/2026)"
+     ]
+    },
+    {
+     "summary": "IPU di Klang meningkat kepada 115, sementara Pasir Gudang turun kepada 106 setakat 4 petang.",
+     "date": "08/11/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Astro Awani (08/11/2026)"
+     ]
+    },
+    {
+     "summary": "Klang dan Pasir Gudang merekodkan bacaan IPU tertinggi setakat 11 pagi.",
+     "date": "14/10/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Astro Awani (14/10/2026)"
+     ]
+    },
+    {
+     "summary": "Klang dan Johan Setia di Selangor paling tidak sihat pada pagi itu.",
+     "date": "14/10/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Berita Harian (14/10/2026)"
+     ]
+    }
    ]
   },
   {
@@ -1178,7 +1613,7 @@
     0,
     0,
     0,
-    1
+    0
    ],
    "sentiment": {
     "negative": 50,
@@ -1206,6 +1641,21 @@
     "jalan",
     "keselamatan",
     "langkah"
+   ],
+   "coverage": {
+    "from": "19/11/2026",
+    "to": "19/11/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Kontena terbalik dan terbaring di tengah jalan di Klang.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Kosmo Online (19/11/2026)"
+     ]
+    }
    ]
   },
   {
@@ -1227,7 +1677,7 @@
     0,
     0,
     0,
-    3
+    0
    ],
    "sentiment": {
     "negative": 40,
@@ -1267,6 +1717,31 @@
     "awam",
     "tenteram",
     "langkah"
+   ],
+   "coverage": {
+    "from": "28/10/2026",
+    "to": "10/11/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Polis menyiasat individu yang memainkan mercun di persimpangan lampu isyarat di Klang.",
+     "date": "tidak dinyatakan",
+     "status": "dalam siasatan polis",
+     "legal": false,
+     "sources": [
+      "Berita Harian (10/11/2026)",
+      "Harian Metro (10/11/2026)"
+     ]
+    },
+    {
+     "summary": "Tiga lelaki ditahan atas tuduhan pecah masuk ke studio seni di Klang.",
+     "date": "28/10/2026",
+     "status": "individu ditahan",
+     "legal": true,
+     "sources": [
+      "MalaysiaGazette (28/10/2026)"
+     ]
+    }
    ]
   },
   {
@@ -1288,7 +1763,7 @@
     0,
     0,
     0,
-    1
+    0
    ],
    "sentiment": {
     "negative": 30,
@@ -1316,6 +1791,21 @@
     "gangguan",
     "perumahan",
     "langkah"
+   ],
+   "coverage": {
+    "from": "08/12/2026",
+    "to": "08/12/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Penduduk di kawasan P110 Klang mengadu tentang gangguan bunyi yang disebabkan oleh acara 'Klang Wonderland'.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Kosmo Online (08/12/2026)"
+     ]
+    }
    ]
   },
   {
@@ -1337,7 +1827,7 @@
     0,
     0,
     0,
-    1
+    0
    ],
    "sentiment": {
     "negative": 20,
@@ -1365,6 +1855,21 @@
     "penutupan",
     "kesan",
     "langkah"
+   ],
+   "coverage": {
+    "from": "04/12/2026",
+    "to": "04/12/2026"
+   },
+   "incidents": [
+    {
+     "summary": "Jalan Hulubalang 27 di Klang ditutup hingga 31 Januari.",
+     "date": "tidak dinyatakan",
+     "status": "dalam siasatan atau penutupan sementara",
+     "legal": false,
+     "sources": [
+      "Media Selangor (04/12/2026)"
+     ]
+    }
    ]
   },
   {
@@ -1386,7 +1891,7 @@
     0,
     0,
     0,
-    1
+    0
    ],
    "sentiment": {
     "negative": 10,
@@ -1414,6 +1919,21 @@
     "motosikal",
     "infrastruktur",
     "pengangkutan"
+   ],
+   "coverage": {
+    "from": "29/10/2026",
+    "to": "29/10/2026"
+   },
+   "incidents": [
+    {
+     "summary": "KKR sedang mengkaji cadangan untuk membina lorong khas motosikal di Pelabuhan Klang.",
+     "date": "tidak dinyatakan",
+     "status": "dalam kajian",
+     "legal": false,
+     "sources": [
+      "Portal Berita RTM (29/10/2026)"
+     ]
+    }
    ]
   }
  ]

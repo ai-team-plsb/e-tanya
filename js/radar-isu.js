@@ -246,7 +246,7 @@
           "data-issue": issue.id,
           tabindex: matchesFilter(issue) ? "0" : "-1",
           role: "button",
-          "aria-label": `${issue.title}. ${tier.label}, skor ${issue.momentum}. ${formatNumber(count(issue))} berita dalam 7 hari.`,
+          "aria-label": `${issue.title}. ${tier.label}, skor ${issue.momentum}. ${formatNumber(count(issue))} berita.`,
           "aria-pressed": String(issue.id === selectedId)
         });
         const title = svgEl("title");
@@ -310,7 +310,7 @@
       const meta = el("span", "radar-item-meta");
       const tierLabel = el("span", "tier-label tier-" + tier.id);
       tierLabel.append(icon(tier.icon), document.createTextNode(`${tier.label} ${issue.momentum}`));
-      meta.append(tierLabel, document.createTextNode(` · ${formatNumber(count(issue))} berita (7 hari)`));
+      meta.append(tierLabel, document.createTextNode(` · ${formatNumber(count(issue))} berita`));
       const badges = el("span", "badge-row");
       issueBadges(issue).forEach((node) => badges.append(node));
       body.append(title, meta);
@@ -353,7 +353,7 @@
     const height = 64;
     const padX = 6;
     const padY = 8;
-    const max = Math.max(...values);
+    const max = Math.max(1, ...values);
     const step = (width - padX * 2) / (values.length - 1);
     const points = values.map((value, index) => ({
       x: padX + index * step,
@@ -399,18 +399,34 @@
   }
 
   function buildQuestionPrompt(issue, type) {
+    const label = type === "bertulis" ? "Soalan bertulis" : "Soalan lisan";
+    const mpName = sessionStorage.getItem("etanyaMpName") || "";
+    const incidents = issue.incidents && issue.incidents.length
+      ? issue.incidents.map((item, index) => [
+          `${index + 1}. ${item.summary}`,
+          `   Tarikh kejadian: ${item.date}. Status: ${item.status}.` + (item.legal ? " (Melibatkan tangkapan atau kes mahkamah.)" : ""),
+          `   Sumber: ${item.sources.join(", ")}` + (item.sources.length > 1 ? ` -- ${item.sources.length} laporan bagi perkara yang sama.` : "")
+        ].join("\n"))
+      : (issue.headlines || []).map((h, index) => `${index + 1}. ${h.text} (${h.source}, ${h.time})`);
+    const coverage = issue.coverage
+      ? `Tempoh liputan berita: ${issue.coverage.from} hingga ${issue.coverage.to} (${(issue.incidents || []).length || incidents.length} perkara, ${formatNumber(count(issue))} laporan, ${sourceCount(issue)} sumber).`
+      : "";
     return [
       "Saya ingin membangkitkan isu ini di Parlimen.",
-      `Isu: ${issue.title}.`,
-      `Kementerian: ${issue.ministry}.`,
-      issue.area ? `Lokasi: ${issue.area}, kawasan ${issue.constituency}.` : "",
-      `Ringkasan Isu Kawasan (dikesan daripada berita dalam talian dan dikelaskan oleh AI): ${formatNumber(count(issue))} berita dalam 7 hari daripada ${sourceCount(issue)} sumber.`,
-      `Tajuk berita: ${(issue.headlines || []).slice(0, 3).map((h) => h.text + " (" + h.source + ")").join("; ")}.`,
-      "Semak Hansard dalam knowledge base: berapa kali isu ini pernah ditanya atau dibahas di Dewan, dan nyatakan rekod itu sebelum draf soalan.",
-      `Sudut yang dicadangkan: ${issue.angle}`,
-      issue.myArea ? "Isu ini melibatkan kawasan saya." : "",
-      (type === "bertulis" ? "Sediakan satu draf soalan bertulis (bukan lisan) yang padat." : "Sediakan satu draf soalan lisan yang padat.") + " Tandakan maklumat yang perlu disahkan dengan sumber rasmi."
-    ].filter(Boolean).join(" ");
+      "",
+      mpName ? `Ahli Parlimen: ${mpName} (${issue.constituency})` : `Kawasan: ${issue.constituency}`,
+      `Jenis soalan: ${label}`,
+      `Isu: ${issue.title}`,
+      `Kementerian dicadangkan: ${issue.ministry}`,
+      issue.angle ? `Sudut dicadangkan: ${issue.angle}` : "",
+      "",
+      "Insiden dikesan (daripada berita dalam talian, dikelaskan oleh AI -- belum disahkan):",
+      ...incidents,
+      "",
+      coverage,
+      "",
+      `Sediakan satu draf ${label.toLowerCase()} yang padat.`
+    ].filter((line, index, all) => line !== "" || (all[index - 1] !== "" && index > 0)).join("\n");
   }
 
   function buildBriefPrompt(issue) {
@@ -459,7 +475,7 @@
     const stats = el("div", "stat-row");
     stats.append(
       statTile("Skor momentum", String(issue.momentum), "daripada 100"),
-      statTile("Berita 7 hari", formatNumber(count(issue))),
+      statTile("Jumlah berita", formatNumber(count(issue))),
       statTile("Sumber berita", String(sourceCount(issue)))
     );
 
@@ -478,6 +494,7 @@
     const facts = el("dl", "parliament-facts");
     [
       ...(issue.area ? [["Lokasi", `${issue.area} · ${issue.constituency}`]] : []),
+      ...(issue.coverage ? [["Tempoh berita", `${issue.coverage.from} hingga ${issue.coverage.to}`]] : []),
       ["Sudut soalan", issue.angle]
     ].forEach(([term, description]) => {
       facts.append(el("dt", "", term), el("dd", "", description));
