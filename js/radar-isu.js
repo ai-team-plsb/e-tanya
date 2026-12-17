@@ -1,4 +1,4 @@
-/* Radar Isu (demo)
+﻿/* Radar Isu (demo)
    Membaca isu daripada data/radar-isu.json (dijana daripada berita dalam talian). Untuk produksi, tukar DATA_URL
    kepada titik akhir API yang memulangkan JSON dengan bentuk yang sama. */
 (function () {
@@ -401,32 +401,44 @@
   function buildQuestionPrompt(issue, type) {
     const label = type === "bertulis" ? "Soalan bertulis" : "Soalan lisan";
     const mpName = sessionStorage.getItem("etanyaMpName") || "";
-    const incidents = issue.incidents && issue.incidents.length
-      ? issue.incidents.map((item, index) => [
-          `${index + 1}. ${item.summary}`,
-          `   Tarikh kejadian: ${item.date}. Status: ${item.status}.` + (item.legal ? " (Melibatkan tangkapan atau kes mahkamah.)" : ""),
-          `   Sumber: ${item.sources.join(", ")}` + (item.sources.length > 1 ? ` -- ${item.sources.length} laporan bagi perkara yang sama.` : "")
-        ].join("\n"))
-      : (issue.headlines || []).map((h, index) => `${index + 1}. ${h.text} (${h.source}, ${h.time})`);
-    const coverage = issue.coverage
-      ? `Tempoh liputan berita: ${issue.coverage.from} hingga ${issue.coverage.to} (${(issue.incidents || []).length || incidents.length} perkara, ${formatNumber(count(issue))} laporan, ${sourceCount(issue)} sumber).`
-      : "";
+    /* Nama kawasan tanpa kod, ikut format kertas aturan urusan: "Nama YB [Klang]" */
+    const seatName = String(issue.constituency || "").replace(/^P\.?\s*\d+\s*/i, "").trim();
+    const ybName = mpName.replace(/^YB\s+/i, "").trim();
+    const items = issue.incidents || [];
+    const section = (category, heading) => {
+      const list = items.filter((item) => (item.category || "kejadian") === category);
+      if (!list.length) return [];
+      return [heading, ...list.map((item, index) => {
+        const when = category === "kejadian" && item.date && item.date !== "tidak dinyatakan" ? ` Tarikh: ${item.date}.` : "";
+        const status = category === "kejadian" && item.status && item.status !== "tidak dinyatakan" ? ` Status: ${item.status}.` : "";
+        const legal = item.legal ? " (Melibatkan tangkapan atau kes mahkamah.)" : "";
+        return `${index + 1}. ${item.summary}${when}${status}${legal} Sumber: ${item.sources.join(", ")}.`;
+      }), ""];
+    };
+    const facts = items.length
+      ? [
+          ...section("kejadian", "Kejadian:"),
+          ...section("perkembangan", "Perkembangan (status projek, peruntukan, kenyataan agensi):"),
+          ...section("kenyataan_yb", "Kenyataan YB sendiri sebelum ini (bukan kejadian baharu):")
+        ]
+      : [...(issue.headlines || []).map((h, index) => `${index + 1}. ${h.text} (${h.source}, ${h.time})`), ""];
+    const coverage = issue.coverage ? `Tempoh liputan berita: ${issue.coverage.from} hingga ${issue.coverage.to}.` : "";
+    const rules = type === "bertulis"
+      ? "Soalan bertulis boleh meminta beberapa maklumat atau data."
+      : "Soalan lisan mesti satu fokus sahaja dan padat.";
     return [
-      "Saya ingin membangkitkan isu ini di Parlimen.",
+      `Sediakan SATU draf ${label.toLowerCase()} sahaja berdasarkan maklumat di bawah.`,
+      "Jawab dengan draf soalan itu SAHAJA. Jangan beri analisis, jadual, semakan Hansard, versi lain atau penerangan.",
+      `Format: "${ybName || "[Nama YB]"} [${seatName}] minta MENTERI ... menyatakan ...". ${rules} Guna fakta di bawah sahaja.`,
       "",
-      mpName ? `Ahli Parlimen: ${mpName} (${issue.constituency})` : `Kawasan: ${issue.constituency}`,
-      `Jenis soalan: ${label}`,
       `Isu: ${issue.title}`,
-      `Kementerian dicadangkan: ${issue.ministry}`,
+      `Kementerian berkaitan: ${issue.ministry}`,
       issue.angle ? `Sudut dicadangkan: ${issue.angle}` : "",
       "",
-      "Insiden dikesan (daripada berita dalam talian, dikelaskan oleh AI -- belum disahkan):",
-      ...incidents,
-      "",
-      coverage,
-      "",
-      `Sediakan satu draf ${label.toLowerCase()} yang padat. Tandakan fakta yang perlu disahkan dengan sumber rasmi.`
-    ].filter((line, index, all) => line !== "" || (all[index - 1] !== "" && index > 0)).join("\n");
+      "Maklumat daripada berita dalam talian (dikelaskan oleh AI, belum disahkan):",
+      ...facts,
+      coverage
+    ].filter((line, index, all) => line !== "" || (index > 0 && all[index - 1] !== "")).join("\n").trim();
   }
 
   function buildBriefPrompt(issue) {
@@ -479,7 +491,7 @@
       statTile("Sumber berita", String(sourceCount(issue)))
     );
 
-    const trend = block("Trend sebutan 7 hari");
+    const trend = block("Berita dalam 7 hari terakhir");
     trend.append(sparkline(issue.trend7d));
 
     const charts = el("div", "detail-split");
