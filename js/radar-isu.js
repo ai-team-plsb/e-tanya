@@ -1,5 +1,5 @@
 /* Radar Isu (demo)
-   Membaca data contoh daripada data/radar-isu.json. Untuk produksi, tukar DATA_URL
+   Membaca isu daripada data/radar-isu.json (dijana daripada berita dalam talian). Untuk produksi, tukar DATA_URL
    kepada titik akhir API yang memulangkan JSON dengan bentuk yang sama. */
 (function () {
   "use strict";
@@ -99,6 +99,10 @@
   /* Kawasan MP daripada log masuk (disimpan oleh login.html), contohnya "P110 Klang" */
   const mpConstituency = sessionStorage.getItem("etanyaConstituency") || "";
 
+  /* Bilangan berita (7 hari). Data lama hanya ada mentions24h. */
+  const count = (issue) => (issue.mentions7d != null ? issue.mentions7d : issue.mentions24h);
+  const sourceCount = (issue) => new Set((issue.headlines || []).map((h) => h.source)).size;
+
   /* Padan kawasan ikut kod Parlimen (P110) jika ada, jika tidak ikut nama ("Kawasan Klang" = "Klang") */
   function seatCode(value) {
     const match = String(value || "").match(/\bP\.?\s*(\d{2,3})\b/i);
@@ -162,7 +166,7 @@
 
   function renderChart() {
     const sectors = data.meta.sectors;
-    const maxMentions = Math.max(...data.issues.map((issue) => issue.mentions24h));
+    const maxMentions = Math.max(...data.issues.map((issue) => count(issue)));
     const svg = svgEl("svg", {
       viewBox: "-40 -4 480 408",
       role: "img",
@@ -230,7 +234,7 @@
         const spread = members.length === 1 ? 0 : -18 + (36 / (members.length - 1)) * memberIndex;
         const angle = sectorAngle(sectorIndex) + spread;
         const point = polar(radiusFor(issue.momentum), angle);
-        const dotRadius = 6 + 8 * Math.sqrt(issue.mentions24h / maxMentions);
+        const dotRadius = 6 + 8 * Math.sqrt(count(issue) / maxMentions);
         const tier = tierOf(issue);
         const classes = ["radar-dot", "tier-" + tier.id];
         if (issue.dewan) classes.push("is-dewan");
@@ -242,11 +246,11 @@
           "data-issue": issue.id,
           tabindex: matchesFilter(issue) ? "0" : "-1",
           role: "button",
-          "aria-label": `${issue.title}. ${tier.label}, skor ${issue.momentum}. ${formatNumber(issue.mentions24h)} sebutan dalam 24 jam.`,
+          "aria-label": `${issue.title}. ${tier.label}, skor ${issue.momentum}. ${formatNumber(count(issue))} berita dalam 7 hari.`,
           "aria-pressed": String(issue.id === selectedId)
         });
         const title = svgEl("title");
-        title.textContent = `${issue.short} · skor ${issue.momentum} · ${formatNumber(issue.mentions24h)} sebutan (+${issue.change24h}%)`;
+        title.textContent = `${issue.short} · skor ${issue.momentum} · ${formatNumber(count(issue))} berita`;
         group.append(title);
         group.append(svgEl("circle", { cx: point.x, cy: point.y, r: dotRadius + 7, class: "dot-hit" }));
         if (issue.dewan) group.append(svgEl("circle", { cx: point.x, cy: point.y, r: dotRadius + 4, class: "dot-dewan" }));
@@ -306,7 +310,7 @@
       const meta = el("span", "radar-item-meta");
       const tierLabel = el("span", "tier-label tier-" + tier.id);
       tierLabel.append(icon(tier.icon), document.createTextNode(`${tier.label} ${issue.momentum}`));
-      meta.append(tierLabel, document.createTextNode(` · ${formatNumber(issue.mentions24h)} sebutan · +${issue.change24h}%`));
+      meta.append(tierLabel, document.createTextNode(` · ${formatNumber(count(issue))} berita (7 hari)`));
       const badges = el("span", "badge-row");
       issueBadges(issue).forEach((node) => badges.append(node));
       body.append(title, meta);
@@ -400,18 +404,19 @@
       `Isu: ${issue.title}.`,
       `Kementerian: ${issue.ministry}.`,
       issue.area ? `Lokasi: ${issue.area}, kawasan ${issue.constituency}.` : "",
-      `Ringkasan Isu Kawasan (data contoh demo, bukan fakta sahih): ${formatNumber(issue.mentions24h)} sebutan dalam 24 jam, naik ${issue.change24h}%, sentimen negatif ${issue.sentiment.negative}%.`,
-      `Rekod Hansard (contoh): ${issue.hansard}`,
+      `Ringkasan Isu Kawasan (dikesan daripada berita dalam talian dan dikelaskan oleh AI): ${formatNumber(count(issue))} berita dalam 7 hari daripada ${sourceCount(issue)} sumber.`,
+      `Tajuk berita: ${(issue.headlines || []).slice(0, 3).map((h) => h.text + " (" + h.source + ")").join("; ")}.`,
+      `Rekod Hansard: ${issue.hansard}`,
       `Sudut yang dicadangkan: ${issue.angle}`,
       issue.myArea ? "Isu ini melibatkan kawasan saya." : "",
-      (type === "bertulis" ? "Sediakan satu draf soalan bertulis (bukan lisan) yang padat." : "Sediakan satu draf soalan lisan yang padat.") + " Jangan gunakan angka contoh sebagai fakta, dan tandakan maklumat yang perlu disahkan."
+      (type === "bertulis" ? "Sediakan satu draf soalan bertulis (bukan lisan) yang padat." : "Sediakan satu draf soalan lisan yang padat.") + " Tandakan maklumat yang perlu disahkan dengan sumber rasmi."
     ].filter(Boolean).join(" ");
   }
 
   function buildBriefPrompt(issue) {
     return [
       `Sediakan nota taklimat ringkas untuk isu: ${issue.title}.`,
-      `Konteks daripada Isu Kawasan (data contoh demo, bukan fakta sahih): kementerian ${issue.ministry}; ${formatNumber(issue.mentions24h)} sebutan dalam 24 jam; sumber utama ${issue.sources.social >= issue.sources.news ? "media sosial" : "berita"}; rekod Hansard: ${issue.hansard}`,
+      `Konteks daripada Isu Kawasan (daripada berita dalam talian): kementerian ${issue.ministry}; ${formatNumber(count(issue))} berita dalam 7 hari; sumber utama ${issue.sources.social >= issue.sources.news ? "media sosial" : "berita"}; rekod Hansard: ${issue.hansard}`,
       "Susun mengikut latar belakang, perkara utama, pihak berkaitan, soalan yang wajar dibangkitkan, dan maklumat yang perlu disahkan."
     ].join(" ");
   }
@@ -420,7 +425,7 @@
     return [
       `Isu: ${issue.title}`,
       `Kementerian: ${issue.ministry}`,
-      `Skor momentum: ${issue.momentum}/100 · ${formatNumber(issue.mentions24h)} sebutan 24 jam (+${issue.change24h}%)`,
+      `Skor momentum: ${issue.momentum}/100 · ${formatNumber(count(issue))} berita dalam 7 hari`,
       `Dewan hari ini: ${issue.dewan ? issue.dewan.label : "Tiada"}`,
       `Rekod Hansard: ${issue.hansard}`,
       `Sudut soalan: ${issue.angle}`,
@@ -428,7 +433,7 @@
       "Sebutan terkini:",
       ...issue.headlines.map((headline) => `- ${headline.text} (${headline.source}, ${headline.time})`),
       "",
-      "Nota: data contoh daripada demo Isu Kawasan. Sahkan dengan sumber rasmi sebelum digunakan."
+      "Nota: isu dikesan daripada berita dalam talian. Sahkan dengan sumber rasmi sebelum digunakan."
     ].join("\n");
   }
 
@@ -454,8 +459,8 @@
     const stats = el("div", "stat-row");
     stats.append(
       statTile("Skor momentum", String(issue.momentum), "daripada 100"),
-      statTile("Sebutan 24 jam", formatNumber(issue.mentions24h)),
-      statTile("Perubahan 24 jam", "+" + issue.change24h + "%")
+      statTile("Berita 7 hari", formatNumber(count(issue))),
+      statTile("Sumber berita", String(sourceCount(issue)))
     );
 
     const trend = block("Trend sebutan 7 hari");
@@ -473,7 +478,7 @@
     const facts = el("dl", "parliament-facts");
     [
       ...(issue.area ? [["Lokasi", `${issue.area} · ${issue.constituency}`]] : []),
-      ["Dewan hari ini", issue.dewan ? issue.dewan.label : "Tiada dalam aturan urusan hari ini"],
+      ["Dewan hari ini", issue.dewan ? issue.dewan.label : "Belum disemak"],
       ["Rekod Hansard", issue.hansard],
       ["Sudut soalan", issue.angle]
     ].forEach(([term, description]) => {
@@ -484,7 +489,9 @@
     const headlineList = el("ul", "headline-list");
     issue.headlines.forEach((headline) => {
       const item = el("li");
-      item.append(el("span", "headline-text", headline.text), el("span", "headline-meta", `${headline.source} · ${headline.time}`));
+      const text = el(headline.link ? "a" : "span", "headline-text", headline.text);
+      if (headline.link) { text.href = headline.link; text.target = "_blank"; text.rel = "noopener noreferrer"; }
+      item.append(text, el("span", "headline-meta", [headline.source, headline.time].filter(Boolean).join(" · ")));
       headlineList.append(item);
     });
     headlines.append(headlineList);
@@ -500,7 +507,7 @@
     writtenButton.addEventListener("click", () => portal.askAssistant(buildQuestionPrompt(issue, "bertulis")));
     actions.append(oralButton, writtenButton);
 
-    const note = el("p", "detail-note", "Butang di atas menghantar konteks isu ini ke Sediakan Soalan dan menyatakan bahawa angkanya ialah data contoh.");
+    const note = el("p", "detail-note", "Butang di atas menghantar isu ini dan tajuk beritanya ke Sediakan Soalan. Tekan tajuk berita untuk membaca sumber asal.");
 
     els.detail.append(header, stats, trend, charts, parliament, headlines, actions, note);
   }
@@ -512,8 +519,8 @@
     const related = pool.filter(isRelatedToChat);
     const issues = (related.length ? related : pool).slice(0, 3);
     els.railHelp.textContent = related.length
-      ? "Berkaitan prompt terakhir yang dihantar melalui portal (data contoh)."
-      : "Isu paling panas sekarang (data contoh).";
+      ? "Berkaitan prompt terakhir yang dihantar melalui portal."
+      : "Isu paling banyak diberitakan di kawasan anda.";
     els.railList.replaceChildren();
     issues.forEach((issue) => {
       const tier = tierOf(issue);
@@ -523,7 +530,7 @@
       const top = el("span", "rail-radar-top");
       top.append(el("span", "legend-dot tier-" + tier.id), el("strong", "", issue.short));
       const meta = el("span", "rail-radar-meta");
-      meta.append(document.createTextNode(`${tier.label} ${issue.momentum} · +${issue.change24h}%`));
+      meta.append(document.createTextNode(`${tier.label} ${issue.momentum} · ${formatNumber(count(issue))} berita`));
       if (issue.dewan) meta.append(document.createTextNode(" · " + issue.dewan.label.split(" · ")[0]));
       button.append(top, meta);
       if (related.length) button.append(badge("Dari perbualan", "badge-chat", "i-chat"));

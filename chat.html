@@ -111,7 +111,7 @@
             </div>
             <p id="radar-updated" class="insight-updated"></p>
           </header>
-          <p class="demo-banner" role="note"><strong>Data contoh.</strong> Semua isu, angka dan tajuk berita di halaman ini direka untuk demo. Ia bukan maklumat sebenar dan tidak boleh dipetik.</p>
+          <p class="demo-banner" role="note"><strong>Daripada berita dalam talian.</strong> Isu di halaman ini dikesan daripada berita akhbar Malaysia dan dikelaskan oleh AI. Sila semak sumber asal sebelum dipetik.</p>
           <div class="filter-row" role="group" aria-label="Tapis isu" hidden style="display:none">
             <button class="filter-chip" type="button" data-radar-filter="all" aria-pressed="true">Semua</button>
             <button class="filter-chip" type="button" data-radar-filter="myArea" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Kawasan saya</button>
@@ -377,7 +377,7 @@
         </section>
         <section class="card" aria-labelledby="rail-radar-title">
           <h2 id="rail-radar-title"><svg class="icon" aria-hidden="true"><use href="#i-radar"/></svg>Isu Kawasan</h2>
-          <p id="rail-radar-help" class="prompt-help">Isu paling panas sekarang (data contoh).</p>
+          <p id="rail-radar-help" class="prompt-help">Isu paling banyak diberitakan di kawasan anda.</p>
           <ul id="rail-radar-list" class="rail-radar-list"></ul>
           <button id="rail-radar-open" class="rail-link" type="button">Buka Isu Kawasan</button>
         </section>
@@ -826,7 +826,7 @@
           showWebSearch: true,
           showPromptArea: true,
           showChatHistory: true,
-          initialPrompt: `Saya adalah ${mpName} dari ${mpConstituency}. Kawasan parlimen saya: ${mpConstituency}. Tolong bantu saya menyediakan soalan Parlimen. Jangan tanya kawasan saya, sudah saya nyatakan di atas.`,
+          initialPrompt: `Sila ingat maklumat saya untuk semua perbualan akan datang: nama saya ${mpName}, kawasan Parlimen saya ${mpConstituency}. Jangan tanya nama atau kawasan saya lagi. Tolong bantu saya menyediakan soalan Parlimen.`,
           showInitialPromptMessage: false
         },
         onMessage: (messageEvent) => {
