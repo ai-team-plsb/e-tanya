@@ -406,7 +406,7 @@
       issue.area ? `Lokasi: ${issue.area}, kawasan ${issue.constituency}.` : "",
       `Ringkasan Isu Kawasan (dikesan daripada berita dalam talian dan dikelaskan oleh AI): ${formatNumber(count(issue))} berita dalam 7 hari daripada ${sourceCount(issue)} sumber.`,
       `Tajuk berita: ${(issue.headlines || []).slice(0, 3).map((h) => h.text + " (" + h.source + ")").join("; ")}.`,
-      `Rekod Hansard: ${issue.hansard}`,
+      "Semak Hansard dalam knowledge base: berapa kali isu ini pernah ditanya atau dibahas di Dewan, dan nyatakan rekod itu sebelum draf soalan.",
       `Sudut yang dicadangkan: ${issue.angle}`,
       issue.myArea ? "Isu ini melibatkan kawasan saya." : "",
       (type === "bertulis" ? "Sediakan satu draf soalan bertulis (bukan lisan) yang padat." : "Sediakan satu draf soalan lisan yang padat.") + " Tandakan maklumat yang perlu disahkan dengan sumber rasmi."
@@ -478,8 +478,6 @@
     const facts = el("dl", "parliament-facts");
     [
       ...(issue.area ? [["Lokasi", `${issue.area} · ${issue.constituency}`]] : []),
-      ["Dewan hari ini", issue.dewan ? issue.dewan.label : "Belum disemak"],
-      ["Rekod Hansard", issue.hansard],
       ["Sudut soalan", issue.angle]
     ].forEach(([term, description]) => {
       facts.append(el("dt", "", term), el("dd", "", description));
