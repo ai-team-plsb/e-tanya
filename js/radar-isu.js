@@ -425,7 +425,7 @@
       "",
       coverage,
       "",
-      `Sediakan satu draf ${label.toLowerCase()} yang padat.`
+      `Sediakan satu draf ${label.toLowerCase()} yang padat. Tandakan fakta yang perlu disahkan dengan sumber rasmi.`
     ].filter((line, index, all) => line !== "" || (all[index - 1] !== "" && index > 0)).join("\n");
   }
 

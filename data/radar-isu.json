@@ -2,8 +2,8 @@
  "meta": {
   "demo": false,
   "note": "Isu dikesan daripada berita dalam talian (RSS akhbar Malaysia dan Google News) dan dikelaskan oleh AI. Sila semak sumber asal.",
-  "updatedLabel": "Dikemas kini 17/12/2026 11:41 AM",
-  "generatedAt": "2026-12-17T03:41:22.393025+00:00",
+  "updatedLabel": "Dikemas kini 17/12/2026 01:18 PM",
+  "generatedAt": "2026-12-17T05:18:53.145343+00:00",
   "seats": {
    "P110 Klang": [
     "N45 Bandar Baru Klang",
@@ -48,16 +48,16 @@
  },
  "issues": [
   {
-   "id": "isu-81aa711b",
+   "id": "isu-c992c20e",
    "constituency": "P099 Ampang",
-   "area": "Lembah Jaya, Ampang",
-   "title": "Menangani banjir berulang di Ampang",
-   "short": "Banjir berulang",
+   "area": "Ampang (lokasi umum, kerusi tepat belum dipastikan)",
+   "title": "Dalamkan Sungai Ampang, percepat projek tebatan banjir – Syed Ahmad",
+   "short": "Tebatan banjir",
    "sector": "infra",
-   "ministry": "Kementerian Alam Sekitar dan Air",
-   "momentum": 76,
+   "ministry": "Kementerian Perumahan dan Kerajaan Tempatan",
+   "momentum": 26,
    "mentions24h": 0,
-   "mentions7d": 4,
+   "mentions7d": 1,
    "change24h": 0,
    "trend7d": [
     0,
@@ -69,9 +69,9 @@
     0
    ],
    "sentiment": {
-    "negative": 60,
-    "neutral": 30,
-    "positive": 10
+    "negative": 0,
+    "neutral": 100,
+    "positive": 0
    },
    "sources": {
     "news": 100,
@@ -86,562 +86,41 @@
      "time": "17/11/2026",
      "text": "Dalamkan Sungai Ampang, percepat projek tebatan banjir – Syed Ahmad",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmJWV2Y3ZTVkZFhJNGFhWEpqTkJaOENrWWhYUFc2U0oxcFFYRWpfa1E3SmdidUtCNGxRSnZyd3UyY3RoZEdzRTc3NlI1a092elg2Vld0YktGT0NjQy1CMWlXMUlzWlJfWm81MXVNd181M3hQS0V3Q3J2NDNDM3NlamNlSVZhMTNwQ1dVTHJaUEU0LTljOU42OE1QNV9DRGtNZEpPaENKUQ?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "time": "16/11/2026",
-     "text": "Penduduk Lembah Jaya sudah berdepan kejadian banjir berulang #malaysiagazette",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeWUxd1ZRUXhwdldIa2tQUENCQ2EtTU9xNjFYeER1OVhDdkFqQ09ZQXI5WmNRc0hfMkxMckJaVkswTUk3WUVtelM5SDE5WGhQNVNJYy1kaExuVWx4M3BHLVVjVmVWOG9kem5XRThXdTVSSGNuOGJPMHk0Rkpjc3dGYUtJUEg3Q3FFNl9oYktfV2phVnZKZEN5Q3NHdjhBRzNOam13MlozcW5vS0lhV2gxNGhBV25zdk5WN2dGamVCYzl5R204QkRVYWdzZXQweFhsVDhjWnZFY0w?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "time": "16/11/2026",
-     "text": "ADN Lembah Jaya, Syed Ahmad Abdul Rahman Alhadad menggesa kerja mendalamkan Sungai Ampang disiapkan sebelum musim monsun tahun depan bagi mengurangkan risiko banjir kilat.\n\nMenurutnya, projek melibatkan Kampung Lembah Jaya Utara dan beberapa kampung berhampiran sudah mencapai kira-kira 75 peratus, namun baki kerja perlu disegerakan dan tarikh siap dimaklumkan kepada penduduk.\n\nberita lanjut layari www.malaysiagazette.com\n\n#malaysiagazette #SungaiAmpang #TebatanBanjir #LembahJaya",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVWktLUJKQWNhUUdvYUNzMGN0am5td2lya3RzaXdHMXgyblpfM3VUWjRhRkoxUERxbjctR05jLUh3RTkzUU00LXdza1NUTWFxaVNHQnhfMlBfV3Z6d0VIT0lTbzExelQ3NUlZeF96OG1Yck93NWcxbXpVZFZMWG9zMXAxYjZNWmFaVWpsd0VMWjRTbHUtUTBvSWMxVU9HR2Fyek5wamZzNTNBYTFKSFN3dmsxbTJBemhKQ0FhOE9SRlZoNW15WEpIYXNleXZnS1c3bDU4WDNSNWFZSGRYZXc?oc=5"
-    },
-    {
-     "source": "Kosmo Online",
-     "time": "20/09/2026",
-     "text": "[VIDEO] Banjir KL, Ampang: Tiga mangsa terkandas dalam kereta",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN1J4N1d0c3JaRE9QM1NRdzRfenc1RnZVQTJxWE1Jcnk2VjRYM1I4ZHE4SXNFS0c1S1pOdHBkYzZBNFJFRlN2cGJheFRXaW1RYUQtOUZxRVk2UWRuRFdnVGpXOFg5b1AzMl9UV0VHN21TS21zVXd0MWhwdVFCSk5KSXEtem1rM1RnOHZZTXE0Sy1aNEdQT1AySDZn?oc=5"
     }
    ],
-   "angle": "Langkah menangani banjir berulang di Ampang",
+   "angle": "Apakah langkah-langkah yang diambil untuk mempercepat projek tebatan banjir di Sungai Ampang?",
    "keywords": [
-    "banjir",
-    "tebatan",
+    "tembatan banjir",
     "sungai ampang",
-    "mendalamkan"
+    "projek",
+    "percepat"
+   ],
+   "incidents": [
+    {
+     "summary": "Syed Ahmad menggesa supaya projek tebatan banjir di Sungai Ampang dipercepatkan.",
+     "date": "17/11/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "MalaysiaGazette (17/11/2026)"
+     ]
+    }
    ],
    "coverage": {
-    "from": "20/09/2026",
+    "from": "17/11/2026",
     "to": "17/11/2026"
    },
-   "incidents": [
-    {
-     "summary": "Penduduk Lembah Jaya berdepan dengan kejadian banjir berulang.",
-     "date": "tidak dinyatakan",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Facebook (16/11/2026)"
-     ]
-    },
-    {
-     "summary": "ADN Lembah Jaya, Syed Ahmad Abdul Rahman Alhadad menggesa kerja mendalamkan Sungai Ampang disiapkan sebelum musim monsun tahun depan bagi mengurangkan risiko banjir kilat.",
-     "date": "tidak dinyatakan",
-     "status": "projek sedang dijalankan, kira-kira 75 peratus selesai",
-     "legal": false,
-     "sources": [
-      "MalaysiaGazette (17/11/2026)",
-      "Facebook (16/11/2026)"
-     ]
-    },
-    {
-     "summary": "Tiga mangsa terkandas dalam kereta akibat banjir di KL dan Ampang.",
-     "date": "tidak dinyatakan",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Kosmo Online (20/09/2026)"
-     ]
-    }
-   ]
+   "locLevel": "umum"
   },
   {
-   "id": "isu-b82b219d",
+   "id": "isu-e862676e",
    "constituency": "P099 Ampang",
-   "area": "Lembah Jaya, Ampang",
-   "title": "Kejadian jenayah dan keselamatan di Ampang",
-   "short": "Keselamatan penduduk",
-   "sector": "keselamatan",
-   "ministry": "Kementerian Dalam Negeri",
-   "momentum": 90,
-   "mentions24h": 0,
-   "mentions7d": 11,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 70,
-    "neutral": 20,
-    "positive": 10
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Harian Metro",
-     "time": "27/11/2026",
-     "text": "Altimet lapor polis isu warga asing `bersepah' di Lembah Jaya",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRXFvZnM5S3BxWmhnNUVMRTByVVZ6WGF3c3F2SDkyNWV5VUVTZEhWcDZ2TXBVWnZ0WmM1ZXdfUzJRTWZtUk5ZTVBPVk9Lc2VOdDB2RjVRcWd5Y0xxd3JHMFphSFV0ZHVkcnhtMDV6a1VWZVNFSWhDMmg4T2Q4c2FCQjR0RWZFOHpwOFdyUFNWTXN3aGZPd2hDVWVMRUFBanJlUXEwMkFaNmpYeTUzWk400gG0AUFVX3lxTE94RFdyXzF5UVItcDM3Sll3ZmNJdXlhSG9fT3huSklDWHB3VDNveUhJSUVlZVVySkR4TkoxYmRkODZuOVBaSTdCeTFxRGVuYVJlTnY0ZTk2MThNeXNqWnRmMUhGVHpXSGo2UU44OWV6UFFhNDl2XzhOdWxxeHQ0dTM0eFlDajFSbkxCMk8ySHNHdVppbEJ1ejdjWkUxclNLRTg0Z0lQMHlQX2c5b0kzVkRDZXNDdQ?oc=5"
-    },
-    {
-     "source": "Bernama",
-     "time": "31/10/2026",
-     "text": "17 Individu Ditahan Disyaki Terlibat Pergaduhan Di Ampang Jaya",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95YlB4eDNjcHR1dnBBdVNSTlhLbTNUWXlJX3ZYSWxFWkhrMTNxMGJJZmV3akR1U3Q3UkNfV240S2pZdkFHMXZoc0ZwdFdxSzlaM0xCUjlqWFF3aTVnd19KZFpEcjNtN3RfVjF5Q0NYbG0?oc=5"
-    },
-    {
-     "source": "Berita Harian",
-     "time": "31/10/2026",
-     "text": "Pergaduhan di Flat Lembah Jaya : Polis tahan 17 individu",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWjFqUEFHdlM3OWZLc2dwNEpEUm1JWjc0ZWtfUTd6eHhCUlZfa08xbTB1SmxPaTJRTzhTTktoR19zNk9UNUlTcklZd1pwQjluem9nb3AyMW54Ry1ZdnhxT0hxQWVrTFJJN1A2NkJ4cFhNLW9yY28xVEo5bHRjcGp6SUJ6R3MxUlpkWmpFaDFGT1l4c2NDUW1NUmxuRXNKRjhoWXN0dklyeU4ySElQ0gGyAUFVX3lxTE1ReDNOT3F0Z2VRd1dEcDJHLTJuVkdzSTdBamFEdVZWcGlwaU02eGw2R21KUklKZGZkbEZETzJ0N29FTmp0OXZXZWlCQkxEM09rSGxsZzV6Q0R4a2d5eDdvTFdwY0piRnUxbWZhVVdwODdaekY5RE5Ibnl0dnRxb0lLelRKZ2RzRGtRbWRHWlExNUhuVnNLRVhTQTdUa1pidUMwWGtSUmQ5YXJfTHJTRlh4TGc?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "time": "31/10/2026",
-     "text": "Pergaduhan Flat Lembah Jaya : Polis Reman 17 Individu #MGFlash \n\nSeramai 17 individu direman bagi membantu siasatan berhubung kejadian pergaduhan di Flat Lembah Jaya, Jalan 3, Lembah Jaya Utara di Ampang, awal pagi semalam. \n\n#malaysiagazette #flatlembahjaya",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSUhOQl9ydUptNlprdjRveXVERjdBVGZfR3E0emFWMHVnMWhybk9sb1h0RGVBaW1xQUNSVE92RzVNQ2V6VUtHRlJCSTY4YzZXS3VhaDY5NlJTUDg4UndZakRsMjNfc011Q3RIWHBicXMxYnhzRVBGMEZBQ2k5VXRVOXd5al9lTHZFcTVyVDIyYkQ5RFcyMXZla3RBTVhnYVJjZHNNczZtMWNYdXJOd1lsMUpmY1hZT0xGVjlJVUxGOWdKVW93WVg5U0hzVkQ3Tkw0aklDR2s5Z2UzN2lYS3c?oc=5"
-    },
-    {
-     "source": "Sinar Harian",
-     "time": "31/10/2026",
-     "text": "17 individu ditahan di Flat Lembah Jaya | Sinar Harian",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS19jRXlRRGZWOXc4WUF1eTI1QVVBUEkxQmpKVExjVEFQcjRUYWZvcDdWcjZSY0hvUXNyczVzcGFtcjVVSWZ6WUx5UC1qQXk2eG5JbkI5RmRHUGd0TmRRU3JsSlhxSnFfOEtFOG5pNzkzSEhGMlRIckIyZ21IUlZGSEIzaTJnejdmcUNueHpIcjRlLUZIbTlOb1I3TnJFZnlu0gFcQVVfeXFMTzBPVnlFT1BhNjZlZFo5MUxSRjBNQm1PY1V5bU5lcGFnNUQ3TU9rUmZwYTFZTnN2eFp2Q2xOYXg3VndlNktlY3dxN0ZreWZOcmd1bXJwTE1TaEswakw?oc=5"
-    }
-   ],
-   "angle": "Langkah meningkatkan keselamatan penduduk di Ampang",
-   "keywords": [
-    "keselamatan",
-    "jenayah",
-    "pergaduhan",
-    "warga asing"
-   ],
-   "coverage": {
-    "from": "31/10/2026",
-    "to": "27/11/2026"
-   },
-   "incidents": [
-    {
-     "summary": "17 individu ditahan kerana disyaki terlibat dalam pergaduhan di Flat Lembah Jaya, Ampang.",
-     "date": "31/10/2026",
-     "status": "dalam siasatan polis",
-     "legal": false,
-     "sources": [
-      "Bernama (31/10/2026)",
-      "Berita Harian (31/10/2026)",
-      "Facebook (31/10/2026)",
-      "Sinar Harian (31/10/2026)"
-     ]
-    },
-    {
-     "summary": "Aduan dilaporkan kepada polis mengenai isu warga asing 'bersepah' di Lembah Jaya.",
-     "date": "tidak dinyatakan",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Harian Metro (27/11/2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "isu-c84cb047",
-   "constituency": "P099 Ampang",
-   "area": "Hospital Ampang",
-   "title": "Kesesakan dan kebakaran di Hospital Ampang",
-   "short": "Kesesakan hospital",
-   "sector": "kesihatan",
-   "ministry": "Kementerian Kesihatan",
-   "momentum": 88,
-   "mentions24h": 0,
-   "mentions7d": 10,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 60,
-    "neutral": 30,
-    "positive": 10
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Kosmo Online",
-     "time": "03/12/2026",
-     "text": "Pesakit melecur, dakwaan merokok dalam wad Hospital Ampang disiasat",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWdwZUl6TDY5eDUwV2FPTGdrenRESkFLM3FPV016a015UFItb0tJZDdhVUYxVUhfU01RWVFscFJUc1FJakc3OXBlcTlsNTc5TVpReWJYcTUxVGRIdnpBcjBEV1dmb2c0OFFnMlNTSm5NUW1kM2J0RmJ6TzZFSEY5a3FSX2VZbUtwdGpySVVRUkx2X2E4cjFrVHlUZVVPWXVWUTdYWmNn?oc=5"
-    },
-    {
-     "source": "Kosmo Online",
-     "time": "02/12/2026",
-     "text": "Lelaki melecur dalam kebakaran di Hospital Ampang",
-     "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRE9wWWYwcXhBeWpYQ2xsTEt5N1l3M2I2S1BLZk45TlkwNzE0RXYtaXpfMldXWDBHbmtpTlFqVmtqTXRTSGpMU3NOdHNDSkd2TGhOTmplbXdCZDBYU0dRMlZ5S3Q1V1dCN2NCbEFEY0RhZzJ4dVZMbGJMd2IySjFOejVyQl9NVng3Z2JpUndMX3VEd21CQmJUczNmRkNDQXN0aXl3bWI1LWdGMEhrWGR4eXVUTlh1cUNoYkRzMnpMUVlYQldDQVJOMm8ybU9fSWdJdnFqT2lXRWZwbU9uRklnTk83QlAwdGNCVG1yb09IQVhSYWRycy1GdzV1a3gxbGoxd2JUVHZHcHprYnFPZzI4Z2d1VnFBa1h5aHpON2VfbGoyczI3QTVRdVhBZkxSVUk3aXJXWlQwc1pSQkFzdGJzbVlLVzRYVHct?oc=5"
-    },
-    {
-     "source": "Berita Harian",
-     "time": "02/12/2026",
-     "text": "Lelaki melecur, wad Hospital Ampang terbakar",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHp1Z3I1TEQ2MkVYTmxYYTFGTDY2Q0tYQ0RkVXk5QTFXVGhnMUllOUZ3b2lxUDlqR0hnbV9mbGZDbGt4SkliSmJQNzNSSHlPZEJqaWctTld5YTQ1STZmaGJ4N1pEalRLQTJwWGY1OUo2RUY5V2pfdHNKNlRPaUhnM1RSdENfMVlHM21wYVFaU1dkcmZfeTZrR2hVTXhYQdIBowFBVV95cUxONWNPQk9Ed3hLU1Njc0x5RjBFSmVtXzJmSkMtczNRenR4bXBjLU5NLXlUMHFmcUJJVFpNUVJYMGpkUVlYTHA5bUg1SnJlTVlIMFl3U1EyWG5pOGFLbE9vTEI1YkhRSUxDRXBXM19jR1lMcXhuUnBLVnJtb3ZnVWhfVFppQ3ZENWNSXzhnbnB2QmtSTWwtYkFJdXlwcGFlWFlaakRJ?oc=5"
-    },
-    {
-     "source": "Free Malaysia Today",
-     "time": "02/12/2026",
-     "text": "Pesakit melecur wad Hospital Ampang terbakar",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMjVEeF9qMmxOb3hxQllvalZNZDZEZTJMRWlpT3RuU0RId1cwVGFXZnB4VC1kbHZYQ1NQYW8wdHg3NWxkZHBHalpPTE1iUUpEamdtZ3NVVGo5ZkxmM3BWWHJPR192dkJUajV6MkFDVjBXM0MzNnowZV9qT0xJMHBSOS0xUGxrT3NYTzBWVUxCS20xb25YWjNHajNybzVJdVJsYlRRMFltRTJqdHhid0U2cS1OWjQ?oc=5"
-    },
-    {
-     "source": "MalaysiaGazette",
-     "time": "02/12/2026",
-     "text": "Kebakaran di wad Hospital Ampang, siasatan menyeluruh sedang dijalankan",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzZ1WTZ2YUFrLVdJbTlLSEtURnNfLWFTWkh4NldwUjBTbmpldm1IbG1yakd6RG5tWXZSVmVvY2V6aktWOUVaUVpudEF6YkVoVnkzdWZzclRyRUpPZkZ6dl9kODdRVkZMNk5JMm9hOUZseVBPVEk3eVZZUDhOQm5ncVZnbEs?oc=5"
-    }
-   ],
-   "angle": "Langkah menangani kesesakan dan kebakaran di Hospital Ampang",
-   "keywords": [
-    "kesesakan",
-    "hospital",
-    "kebakaran",
-    "wad",
-    "kesihatan"
-   ],
-   "coverage": {
-    "from": "02/12/2026",
-    "to": "03/12/2026"
-   },
-   "incidents": [
-    {
-     "summary": "Lelaki melecur dalam kebakaran di wad Hospital Ampang.",
-     "date": "02/12/2026",
-     "status": "dalam siasatan",
-     "legal": false,
-     "sources": [
-      "Kosmo Online (03/12/2026)",
-      "Kosmo Online (02/12/2026)",
-      "Berita Harian (02/12/2026)",
-      "Free Malaysia Today (02/12/2026)",
-      "MalaysiaGazette (02/12/2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "isu-7409d466",
-   "constituency": "P099 Ampang",
-   "area": "Ampang",
-   "title": "Kebakaran dan kecurian di Ampang",
-   "short": "Kebakaran dan kecurian",
-   "sector": "keselamatan",
-   "ministry": "Kementerian Dalam Negeri",
-   "momentum": 64,
-   "mentions24h": 0,
-   "mentions7d": 3,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 60,
-    "neutral": 30,
-    "positive": 10
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Facebook",
-     "time": "20/09/2026",
-     "text": "Lelaki Dicekup Ketika Sedang Curi Kabel Di Ampang #MGFlash \n\nPolis menahan seorang lelaki ketika cuba menarik keluar kabel dari sebuah lurang menggunakan kenderaan pacuan empat roda di Kampung Tasik Tambahan, Ampang, kelmarin. \n\n#malaysiagazette #curikabelampang",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTVlueWt0V0dvSk53V29saU5DUmVDLVpIOGhsZGN0VFRXYjMxOUNXU1BxM1AzcWt1RTZUUDNIMUJjV3A2TUhPMnljX0VsZFk4TVRqbnQxY3VqZm1tejUwRDRsTXRIM1AxY195eFlJWkx1SXNBcTg1bHJJTVZJdlU4SUtmelJQajR5WGxrem1VaWpGVnB3d0Y2MXV4dUkxOVlrV2dvQkxrYVQydHJ0VFBxeEpIQWd6cE5vY1dnNDlqREI3ZFRtM2FlYzNCcjd1bjRtaGRteDFGZVRINmozRXc?oc=5"
-    },
-    {
-     "source": "Harian Metro",
-     "time": "28/08/2026",
-     "text": "Gerai makan mamak, stor terbakar di Ampang Jaya",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM3h1REt2U1lFTy12X2hkZjJOcGVmdUpfTDY5cTdUYVJsTmFIc29SRktPMG5HWnIwbU0xUUNJcExrajZ5SkZzVzYzSDhDREVwRk56OEx6QlZsUURvOHdXMXNnZENwYVg3Y0NSOGdiRGtHZHlPMzVPc2s5cjk3bU5qYVNNZlpMbFc5Z050UkEzbFVwSFdRenhRd3Q5TnIwd9IBowFBVV95cUxQSHNTdm5MRVVOMXUzcEtxaGQyMXlpY21iV0gybENadzBYMktFV01la3JDNU5vOGVTM2tidHFBMG03dDRKdHN3VkRodFd5VWhEU0IteVJleUM1Tk54b3MyWmxIMEpjeGN6SUV6SnphRExFZnVSd0dqX1hkQVZsdE9NZ0YtWFVSVzhGOHRIMTlCbHpOT3B4aWxGTDByMGNrcFNIc2U0?oc=5"
-    },
-    {
-     "source": "Berita Harian",
-     "time": "28/08/2026",
-     "text": "Gerai makan, stor hampir musnah terbakar di Ampang",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNlVYb25mYlpXT3NYY3labEZmcGN6clloSEdmSmpWWmk5WUZmakU0ZmpjQW1Sb2xLZmlZTTZtTTQ0TXM2REtxcGl4SGtjOHZSVEtHWlZTVVFjOUctT0xfXzZ3eloyNTloZGF1M0FCQnhVdi1pRmhyVGJ3MjBpUElQQ29tYkRfOWxtYlFiSUliSzVqd2VBdVJ0UmxKeHdkejJTcW5OcmN30gGrAUFVX3lxTE1hU25IYkowajMtSEZkUUx6YTlEYWZJSUc1em1yaTAydzFZWDJiZ1hONy1BbllkRmhHakh3cjRKSDlkUXVWSmVqUGNoMWxsUVN3eGd6WTFjV3lqempCUU51UGxzSFZxRUlmajQ1Zzk2SG9GYTZWTEdwUDRDRGFFb3UwZUVyQWlJRkxaU0JTQllNZXVILVVSTGI5Skg4ZjdjR3BHQlRGQlpRbTNxQQ?oc=5"
-    }
-   ],
-   "angle": "Langkah menangani kebakaran dan kecurian di Ampang",
-   "keywords": [
-    "kebakaran",
-    "kecurian",
-    "kecurian kabel",
-    "keselamatan"
-   ],
-   "coverage": {
-    "from": "28/08/2026",
-    "to": "20/09/2026"
-   },
-   "incidents": [
-    {
-     "summary": "Seorang lelaki ditahan oleh polis ketika cuba mencuri kabel di Kampung Tasik Tambahan, Ampang.",
-     "date": "20/09/2026",
-     "status": "dalam siasatan polis",
-     "legal": false,
-     "sources": [
-      "Facebook (20/09/2026)"
-     ]
-    },
-    {
-     "summary": "Gerai makan mamak dan stor terbakar di Ampang Jaya.",
-     "date": "28/08/2026",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Harian Metro (28/08/2026)",
-      "Berita Harian (28/08/2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "isu-925926b2",
-   "constituency": "P099 Ampang",
-   "area": "Ampang Jaya",
-   "title": "Dakwaan cabul dan pemukulan di tahfiz Ampang",
-   "short": "Keselamatan murid",
+   "area": "Lembah Jaya",
+   "title": "Altimet lapor polis isu warga asing `bersepah' di Lembah Jaya",
+   "short": "Warga asing",
    "sector": "kos",
-   "ministry": "Kementerian Pendidikan",
-   "momentum": 42,
-   "mentions24h": 0,
-   "mentions7d": 1,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 70,
-    "neutral": 20,
-    "positive": 10
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Berita Harian",
-     "time": "19/08/2026",
-     "text": "Dakwaan cabul, pukul dua murid, guru tahfiz ditahan di Ampang Jaya",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON3ZIWUFZTjhuZ2pySkJ4aDRRbzZQUENWQ3BDWm80Uy1WODFpU3QzamtvQWhnUlkxeUx6MlNHVEFmTk9DRFJwUG5KWll5OENPWnRITGFiOUtzcUJwOEw3dWpnOTNhNU15MkNIclltb0lncmRWVndFNWlxZ3BrQXhYZ1RFN2czQlZQY09iYmVjRjdrM0NDeUpmTW1ibUpkUlpnSzBUMHQycGt4STNzVUFEd3c0bzF3YXVjaGfSAb8BQVVfeXFMTll0b1B5ekkzenAySU5xeVFZMXdQREEyeTNuMGdRQTQ5LVV0Z3ZGVHJ6MXB3ZFFWcUFxTWJ2WURYUGdXWDdfOWdUWFljcGg4eDhScFFnUkhLZC1MczlFQnAyY2ZBTzIwd0pDYUZkVElaOFRaVVZXR0Vid29vQU1ZeEJUMjZkc3oyMzVMZXJTNUp3RTg1YnQya0xibFc3T0RZZHd6a1ptZnkwb0RjcFdrS0o3Xzh1TDVPUUV2QkZ2b0E?oc=5"
-    }
-   ],
-   "angle": "Langkah menangani dakwaan cabul dan pemukulan di tahfiz",
-   "keywords": [
-    "dakwaan cabul",
-    "pemukulan",
-    "tahfiz",
-    "keselamatan murid"
-   ],
-   "coverage": {
-    "from": "19/08/2026",
-    "to": "19/08/2026"
-   },
-   "incidents": [
-    {
-     "summary": "Sebuah insiden di mana seorang guru tahfiz ditahan kerana didakwa melakukan perbuatan cabul dan memukul dua murid di Ampang Jaya.",
-     "date": "tidak dinyatakan",
-     "status": "dalam siasatan polis",
-     "legal": false,
-     "sources": [
-      "Berita Harian (19/08/2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "isu-03c2892a",
-   "constituency": "P099 Ampang",
-   "area": "Ampang",
-   "title": "Kemalangan maut di Ampang",
-   "short": "Kemalangan maut",
-   "sector": "keselamatan",
-   "ministry": "Kementerian Pengangkutan",
-   "momentum": 50,
-   "mentions24h": 0,
-   "mentions7d": 2,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 70,
-    "neutral": 20,
-    "positive": 10
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Utusan Malaysia",
-     "time": "01/11/2026",
-     "text": "Dua pemandu kereta maut kemalangan berhampiran Bukit Antarabangsa",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0dMd0puTnNxTEhvTkxUYWV4WnQ0N0RmREJGR0cxdUh1UTNoMGtFN3JlcndqN2VqX29jXzFFemVGNDZHbVI4bWFjSlh6QU5xaFJXSjVRRmg0MVI1bkk1S3Q0M3Bfc2VnOFV5MHVKMGtRVHR5dzJsdXY1eEpOLVJtYlVDUjI5czEtRm42dDNUWktqXzJjbUI4aUlGaFJLUThrWThRU2tMcW81Qi1a?oc=5"
-    },
-    {
-     "source": "bernama",
-     "time": "19/09/2026",
-     "text": "Tiga Maut, Sembilan Cedera Dalam Kemalangan Di Jalan Jelapang-Ampang",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUDB5TTJoMVhqNi1hTEdpbFUyd0EtanhZUFBqLTEzSzJnOFEyWVJaMkV1c3dpZVBVRk45a25faUNFaVo5ZDdlQ2NRQURHelVUZm55MXowdTRWYzhaZHhLdGthc1RKVnk0MXlv?oc=5"
-    }
-   ],
-   "angle": "Langkah mengurangkan kemalangan maut di Ampang",
-   "keywords": [
-    "kemalangan maut",
-    "keselamatan jalan",
-    "pengangkutan"
-   ],
-   "coverage": {
-    "from": "19/09/2026",
-    "to": "01/11/2026"
-   },
-   "incidents": [
-    {
-     "summary": "Dua pemandu kereta maut dalam kemalangan berhampiran Bukit Antarabangsa.",
-     "date": "tidak dinyatakan",
-     "status": "dalam siasatan polis",
-     "legal": false,
-     "sources": [
-      "Utusan Malaysia (01/11/2026)"
-     ]
-    },
-    {
-     "summary": "Tiga maut dan sembilan cedera dalam kemalangan di Jalan Jelapang-Ampang.",
-     "date": "19/09/2026",
-     "status": "dalam siasatan polis",
-     "legal": false,
-     "sources": [
-      "bernama (19/09/2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "isu-85bca52b",
-   "constituency": "P099 Ampang",
-   "area": "Ampang Jaya",
-   "title": "Kehilangan dua beradik remaja di Ampang",
-   "short": "Kehilangan remaja",
-   "sector": "keselamatan",
    "ministry": "Kementerian Dalam Negeri",
-   "momentum": 38,
-   "mentions24h": 0,
-   "mentions7d": 1,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 70,
-    "neutral": 20,
-    "positive": 10
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Facebook",
-     "time": "30/09/2026",
-     "text": "Polis Mohon Kesan Dua Beradik Remaja Perempuan Hilang  #MGFlash\n\nPolis memohon kerjasama daripada orang ramai untuk mengesan dua beradik perempuan yang dilaporkan hilang selepas keluar dari kediaman mereka di Lembah Jaya Utara, Ampang Jaya, secara berasingan pada 26 dan 27 September lalu.\n\n#malaysiagazette #RemajaHilang",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc2FVQ096Smduczc2cHhESGxMOU54bHpUbENhakNDSEZPNUxpT0RwUkQ1NXdveEtrUGJoUWJXaDg4dzlDd3QxT3k2bXRKcGx3bWJXdVozS2VrcHZtak1OeDR5cHFOX0VodzZ4aG0yLXZlSHRYQVNhTWt3NFQ3dzVlUXN1VEhqZlNKMno5Q1FfTWp4TVVJZnlfWjYtd0d5X1VsR2ZGOUg3QlBjdzUzejhDZE1EZHc2OTlISDlSbkFhcGNld0Rzb1RQQnJiR2ttd0d0X1Z0RmY5dUFhSGZQM0Z3?oc=5"
-    }
-   ],
-   "angle": "Langkah menangani kehilangan dua beradik remaja di Ampang",
-   "keywords": [
-    "kehilangan",
-    "remaja",
-    "keselamatan",
-    "pencarian"
-   ],
-   "coverage": {
-    "from": "30/09/2026",
-    "to": "30/09/2026"
-   },
-   "incidents": [
-    {
-     "summary": "Dua beradik remaja perempuan dilaporkan hilang selepas keluar dari kediaman mereka di Lembah Jaya Utara, Ampang Jaya, secara berasingan pada 26 dan 27 September.",
-     "date": "26 dan 27 September",
-     "status": "dalam siasatan polis",
-     "legal": false,
-     "sources": [
-      "Facebook (30/09/2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "isu-f2ca91df",
-   "constituency": "P099 Ampang",
-   "area": "Hiliran Ampang, Ampang",
-   "title": "Perubahan penyelenggaraan PPR Hiliran Ampang",
-   "short": "Penyelenggaraan PPR",
-   "sector": "infra",
-   "ministry": "Kementerian Perumahan dan Kerajaan Tempatan",
-   "momentum": 36,
+   "momentum": 26,
    "mentions24h": 0,
    "mentions7d": 1,
    "change24h": 0,
@@ -656,8 +135,8 @@
    ],
    "sentiment": {
     "negative": 50,
-    "neutral": 40,
-    "positive": 10
+    "neutral": 50,
+    "positive": 0
    },
    "sources": {
     "news": 100,
@@ -668,46 +147,242 @@
    "hansard": "Belum disemak",
    "headlines": [
     {
-     "source": "Portal Berita RTM",
-     "time": "02/12/2026",
-     "text": "Peruntukan RM4.2 juta penyelenggaraan PPR Hiliran Ampang, perkasa fasiliti penduduk",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeVV6UjBRMUY4dTRoR1pOa3o3cnhNVUQ2Q3FNWnJEbEZhZndRT0k5czV0ek42cU5uUjJlZmhKNDFTendQTlBNSlU1RW1HbTR5SkhTbkdmSDR4Q2tOdjE4NFo1QzF1Q0RMU182UFdXX1JHLWpFZTV5YnI0eV9uUElUajdBbEtzTzdHS2VJeEo1aWFEamVmU3FNaVBrMnhMUzJIX3BmbnBjdXlCTHo4Vkd3OWxfVXd6b3VxbF9QWUZlSnkzSkJENGR5LTRoM21QamxRSnJpYWZVaGhLOERJdlZOcHZjWHEtaTJiRW5xRGMxVQ?oc=5"
+     "source": "Harian Metro",
+     "time": "27/11/2026",
+     "text": "Altimet lapor polis isu warga asing `bersepah' di Lembah Jaya",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2hOUnM2YXlMWDQ5dEZZZkxETWVjelpMb3IteVVyenNuRmUyWEJBODVBQ3FNNDVybWE4QjU5Y1h1c0NYQi1lcThyVENlRF80dmQ3cURSZDFoNVY0dGVUYzkzVzc5UVdoa2cwT3E2QXp6WllwUDJ3OHY3SC1mT29kemNsWWotSG9sSFI4X0ViVTJzdU92bXVqZkQwX3c3dWRFbjlWSEtNLVN4bmFoWkhySm1sSTBYWTc3Tm8tMGpRV1hHQdIBtAFBVV95cUxPeERXcl8xeVFSLXAzN0pZd2ZjSXV5YUhvX094bkpJQ1hwd1Qzb3lISUlFZWVVckpEeE5KMWJkZDg2bjlQWkk3QnkxcURlbmFSZU52NGU5NjE4TXlzalp0ZjFIRlR6V0hqNlFOODllelBRYTQ5dl84TnVscXh0NHUzNHhZQ2oxUm5MQjJPMkhzR3VaaWxCdXo3Y1pFMXJTS0U4NGdJUDB5UF9nOW9JM1ZEQ2VzQ3U?oc=5"
     }
    ],
-   "angle": "Langkah menangani perubahan penyelenggaraan PPR di Ampang",
+   "angle": "Apakah langkah yang diambil untuk menangani isu warga asing bersepah di Lembah Jaya?",
    "keywords": [
-    "penyelenggaraan",
-    "ppr",
-    "perumahan",
-    "kerajaan tempatan"
+    "warga asing",
+    "bersepah",
+    "lembah jaya",
+    "polis"
    ],
-   "coverage": {
-    "from": "02/12/2026",
-    "to": "02/12/2026"
-   },
    "incidents": [
     {
-     "summary": "Peruntukan RM4.2 juta diperuntukkan untuk penyelenggaraan PPR Hiliran Ampang bagi memperkasa fasiliti penduduk.",
-     "date": "tidak dinyatakan",
+     "summary": "Altimet melaporkan kepada polis mengenai isu warga asing yang bersepah di Lembah Jaya.",
+     "date": "27/11/2026",
+     "status": "dalam siasatan polis",
+     "legal": false,
+     "sources": [
+      "Harian Metro (27/11/2026)"
+     ]
+    }
+   ],
+   "coverage": {
+    "from": "27/11/2026",
+    "to": "27/11/2026"
+   },
+   "locLevel": "tempat"
+  },
+  {
+   "id": "isu-9d57fa94",
+   "constituency": "P099 Ampang",
+   "area": "Ampang (lokasi umum, kerusi tepat belum dipastikan)",
+   "title": "Myanmar man dies after falling from 16th floor of Ampang condominium",
+   "short": "Kematian jatuh",
+   "sector": "keselamatan",
+   "ministry": "Kementerian Kesihatan",
+   "momentum": 44,
+   "mentions24h": 0,
+   "mentions7d": 1,
+   "change24h": 0,
+   "trend7d": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sentiment": {
+    "negative": 100,
+    "neutral": 0,
+    "positive": 0
+   },
+   "sources": {
+    "news": 100,
+    "social": 0,
+    "complaints": 0
+   },
+   "dewan": null,
+   "hansard": "Belum disemak",
+   "headlines": [
+    {
+     "source": "NST Online",
+     "time": "13/12/2026",
+     "text": "Myanmar man dies after falling from 16th floor of Ampang condominium",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSTZvLUdyWnVta2JoUmZhUmpndW1IWC1kc1hWOWczNTF3NGhoVEdKeHR4Y0VPd1FRWnNWOUNLeVMwZTNpLTNxM29yOEhldUcxWjlnZFUtLUxOUkp2eFRmY3FlLU15cEhuY1dXRmNZV29XSFBudjhOeGRoTWhqZFpBNFhKQWlUdW8xZS1reXAwR21rSHhzTUpLMlowSUE4NWdKd0h0RTZvekgyVG53MmtyblhBYkpfTUsw0gG4AUFVX3lxTFBJNm8tR3JadW1rYmhSZmFSamd1bUhYLWRzWFY5ZzM1MXc0aGhUR0p4dHhjRU93UVFac1Y5Q0t5UzBlM2ktM3Ezb3I4SGV1RzFaOWdkVS0tTE5SSnZ4VGZjcWUtTXlwSG5jV1dGY1lXb1dIUG52OE54ZGhNaGpkWkE0WEpBaVR1bzFlLWt5cDBHbWtIeHNNSksyWjBJQTg1Z0p3SHRFNm96SDJUbncya3JuWEFiSl9NSzA?oc=5"
+    }
+   ],
+   "angle": "Langkah keselamatan untuk pencegahan kemalangan di bangunan tinggi",
+   "keywords": [
+    "kematian",
+    "jatuh",
+    "kondominium",
+    "keselamatan"
+   ],
+   "incidents": [
+    {
+     "summary": "Seorang lelaki Myanmar meninggal dunia selepas jatuh dari tingkat 16 kondominium di Ampang.",
+     "date": "13/12/2026",
      "status": "tidak dinyatakan",
      "legal": false,
      "sources": [
-      "Portal Berita RTM (02/12/2026)"
+      "NST Online (13/12/2026)"
      ]
     }
-   ]
+   ],
+   "coverage": {
+    "from": "13/12/2026",
+    "to": "13/12/2026"
+   },
+   "locLevel": "umum"
   },
   {
-   "id": "isu-f96db4d9",
+   "id": "isu-d1a5e20d",
+   "constituency": "P099 Ampang",
+   "area": "Ampang (lokasi umum, kerusi tepat belum dipastikan)",
+   "title": "Doktor Tersalah Inject Ubat Perancang DEPO Pada Wanita Hamil 8 Minggu",
+   "short": "Kes kesalahan",
+   "sector": "kesihatan",
+   "ministry": "Kementerian Kesihatan",
+   "momentum": 44,
+   "mentions24h": 0,
+   "mentions7d": 1,
+   "change24h": 0,
+   "trend7d": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sentiment": {
+    "negative": 100,
+    "neutral": 0,
+    "positive": 0
+   },
+   "sources": {
+    "news": 100,
+    "social": 0,
+    "complaints": 0
+   },
+   "dewan": null,
+   "hansard": "Belum disemak",
+   "headlines": [
+    {
+     "source": "Kisah Dunia",
+     "time": "10/12/2026",
+     "text": "[AMPANG] Doktor Tersalah Inject Ubat Perancang DEPO Pada Wanita Hamil 8 Minggu",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRlNOdU1UU2ZEaC1SRHBtWlAtTEhmNU41Z09IVV9vVEhGV2ZIR0Z0ZHZRa2FoM2lwWnNaOWlJcm5iUzZ6a1RsQlZxMDdhQzhQQW1UVFdtQ1lBUDRWMUUzMkFLVGR5Vll4RVdKUld0SzlZcmtDWXdYYVItZWpkcmZxZmRBVFdwMTJDRk42akM2RGd0ZThxem45Uzh2X1U2NlhXQVE?oc=5"
+    }
+   ],
+   "angle": "Apakah langkah yang diambil untuk menangani kes kesalahan perubatan ini?",
+   "keywords": [
+    "kesalahan perubatan",
+    "suntik ubat",
+    "wanita hamil",
+    "doktor tersalah"
+   ],
+   "incidents": [
+    {
+     "summary": "Doktor tersalah melakukan suntikan ubat perancang DEPO pada seorang wanita hamil 8 minggu di Ampang.",
+     "date": "10/12/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Kisah Dunia (10/12/2026)"
+     ]
+    }
+   ],
+   "coverage": {
+    "from": "10/12/2026",
+    "to": "10/12/2026"
+   },
+   "locLevel": "umum"
+  },
+  {
+   "id": "isu-fb9c3d35",
+   "constituency": "P099 Ampang",
+   "area": "Lembah Jaya",
+   "title": "Projek M Araya RM1.92 bilion: Altimet mahu infrastruktur Lembah Jaya ditingkatkan",
+   "short": "Projek infrastruktur",
+   "sector": "infra",
+   "ministry": "Kementerian Perumahan dan Kerajaan Tempatan",
+   "momentum": 34,
+   "mentions24h": 0,
+   "mentions7d": 1,
+   "change24h": 0,
+   "trend7d": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sentiment": {
+    "negative": 0,
+    "neutral": 100,
+    "positive": 0
+   },
+   "sources": {
+    "news": 100,
+    "social": 0,
+    "complaints": 0
+   },
+   "dewan": null,
+   "hansard": "Belum disemak",
+   "headlines": [
+    {
+     "source": "Suara Keadilan",
+     "time": "05/12/2026",
+     "text": "Projek M Araya RM1.92 bilion: Altimet mahu infrastruktur Lembah Jaya ditingkatkan",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTHFVS2ZhRklLSUU2NE9LUHd3Q1E0b1Bwa0xkTl90OUJJSlVqOVJHeUNHbWlTREU4LUZkTTFtcWpkQ3FidV9Ebk85QWpyanQ2OGhMN0lNV2dqQmFvc3ZvOUJiVXRfSjEwZVUtWDI4aHVzeWxUbEcxV3N1RFpiLXhSd2NQLUdwald3QlBPRU43YU50SXRJQ2E2d3NuVDZhMzlMX1R2NVZiZE8zZjJmNS1KalNBQ24?oc=5"
+    }
+   ],
+   "angle": "Apakah langkah yang diambil untuk memastikan projek ini meningkatkan infrastruktur di Lembah Jaya?",
+   "keywords": [
+    "projek",
+    "infrastruktur",
+    "m araya",
+    "lembah jaya"
+   ],
+   "incidents": [
+    {
+     "summary": "Projek M Araya bernilai RM1.92 bilion dicadangkan untuk meningkatkan infrastruktur di Lembah Jaya.",
+     "date": "05/12/2026",
+     "status": "dicadangkan",
+     "legal": false,
+     "sources": [
+      "Suara Keadilan (05/12/2026)"
+     ]
+    }
+   ],
+   "coverage": {
+    "from": "05/12/2026",
+    "to": "05/12/2026"
+   },
+   "locLevel": "tempat"
+  },
+  {
+   "id": "isu-e943b4d7",
    "constituency": "P108 Shah Alam",
    "area": "Shah Alam",
-   "title": "Isu Banjir dan Mitigasi di Shah Alam",
-   "short": "Banjir, saliran",
+   "title": "Banjir kilat terperangkap ramai di Shah Alam",
+   "short": "Banjir kilat",
    "sector": "infra",
    "ministry": "Kementerian Perumahan dan Kerajaan Tempatan",
    "momentum": 95,
    "mentions24h": 0,
-   "mentions7d": 2,
+   "mentions7d": 5,
    "change24h": 100,
    "trend7d": [
     0,
@@ -732,103 +407,89 @@
    "hansard": "Belum disemak",
    "headlines": [
     {
-     "source": "Free Malaysia Today",
+     "source": "FMT",
      "time": "16/12/2026",
      "text": "‘Hotspot’ banjir baharu Shah Alam, wakil rakyat mahu projek tebatan dipercepat",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxdm5xZUlQV0dtYnpkbFZTdGVKSzBESTAwN3BUSF91Z3pYemtCU0RYTFEwR0F6WDBjSGk1WW12ZDN4T0lBMm9ob21QRFdOX241UEpNWjRCUHgwR19wd3BuVDhR?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOajZsLWMweEtJMjNjeFlmRTRwRDlLelBTbDZnajFUWVg2VXVYZTdfLXR2em15elFyVThZVlpaWFBqNzVHOWlLUFc1T2xYQUhzdWpQRnJqR2xOZ1BiMHNtWmpyWm1YLWh4OGZNUUVTSlJJT2RIN2luMkZWU2YzNVZaQ1pzRVRlUUNMTHFoQ3pNQXJkVkt1YWN1UU4yX1hGa3d1QTd6X3F3SGwyZUFjMngtMVg3OVlwVTlnZjFnMUVSZ3Q0TTFaZ01qOXV0TkZQWkxJQ1RXYnRiZm03SVEzWWc?oc=5"
+    },
+    {
+     "source": "Sinar Daily",
+     "time": "09/12/2026",
+     "text": "Heavy rain triggers flash floods in several areas in Shah Alam",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGxVWTF4UHZocmtBS0xFUTllU3AzTlpoaDlZaG1fb0N0dV9oSTduc09xQjFkZXFNNmVnYjhOT0ZCU2NlR1RaTVRGZFhFYXNzSDE0cDRMN3QzQzVWbk1tSXpwd2huMmd2Rk1GSm5KTzBIUG1ScHBlYWM5UFBwSk9NMkRVczREdEc0Ym5UY2dpUjVFR3ZlUDB5MlY5SkVxeUdUWTVyM05yeFpuT1hpdHBHRHVTUHlubWQ0dUE?oc=5"
     },
     {
      "source": "Sinar Harian",
      "time": "09/12/2026",
-     "text": "Hujan lebat cetus banjir kilat di beberapa kawasan Shah Alam | Sinar Harian",
+     "text": "Hujan lebat cetus banjir kilat di beberapa kawasan Shah Alam",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN1pUSVlCV0NjZ0FzSlRSZE8xbWF4YXhwVGFjVV9TT0h5T0FfVkNwamZ3aWtHSmNaQWVwWWl6X1NyTXhOdGJzdmNqZFFaU3R6clNGdWhmZjRhY0YtX3lhRFFCY1huUW1IVElRenRZSXYtbkx0Nmg4VWtNX0g5OGZ0MUlJRWtJZEhkRmR2TjVjQVdveGZNdU83bUJjczRrR2RzTjgtcUNBRTBNMEJKZUVOYnd2WkRUMkNpb2FaUzB2QWszd9IBXEFVX3lxTE1sMlN1cmlWcld0UVVJemhkWGczWW1kV2hBYkNQWE85Q3hNSUhTWnRpcXBkRi1LdjZpT0I1TEhkSEN5OFdTQndsQW0tWlY4NmR2cGR6QnNYaXBLSWxx?oc=5"
     },
     {
-     "source": "Facebook",
+     "source": "Media Selangor",
      "time": "09/12/2026",
-     "text": "Malaysia Gazette. . Banjir Sudah Bertahun, Kenapa Datuk Bandar Baru Dilantik Kena Tukar? – Sukri #mgflash \n\nYang Dipertua Pas Shah Alam, Mohamed Sukri Omar mengecam desakan 24 Ahli Majlis Bandaraya Shah Alam (MBSA) yang mahu kerajaan negeri Selangor mempertimbangkan pertukaran Datuk Bandar susulan banjir di Shah Alam.\n\n#malaysiagazette #Banjir #MBSA",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkgwbi16U1hnUGREWkVzSzdUVTlhUzQ1N2MwUTZRY1JzcGlhN24xaE11V3ltR1JCR3h6bFhFbnp3aG10WDBmMC1LMkw0N2hlS19JMXluQVNoTlJhamxZOGlCZXVxakFPYXk1UkJTeDVteHhHSUFmcFV2M3ZNeUtOMGRhalYyWjdQbEIxX0JpbnBpcjlpTjdELUlwQVNRUmNaLTdIU01BMFhIaUdwd0xoQzdybjhDaHlZaEwwQU0ySC1PQ0xQcXM4Tmp2OHNmVy15V2hLVC1tc2V1UXlQVE5Z?oc=5"
+     "text": "Banjir kilat landa beberapa kawasan di Shah Alam",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sQmVxTHJUTEk3Q2hpZkVsM2tTcmlIVG1WaWtwemdvUUhqVTg4T0ZMNUlWMmRja0JLOFV1anVaZFpuZ1BGNFo4VVVrSE1TalFiWXRLS0dn?oc=5"
     },
     {
-     "source": "DagangNews",
-     "time": "09/12/2026",
-     "text": "24 ahli majlis MBSA desak tukar Datuk Bandar Shah Alam susulan isu banjir",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUGQzczR1YlloUUlSWU5VYjN1NDhNV3NFdVA2OU9qb1l2REk5aHdqM1JCQlN1b1J1elRJblZHWTF2ZUtGeWstcy01YV9jREM3VjV5OTVXVHFVaEI1V1hCbDdvVG9kNXlFa2EwRm13OVJPU0NSa0xxcVdoUUoyQzJadWV2dE1OZlJZOURQaHFSaTlpa3pLX3YxNlZBWlBHUXNqZHFCTm00XzFLb1RJbFRVckZwSUNpMklHaHJrTmFaNlN0VHJfV05BZ0ZGYjc?oc=5"
-    },
-    {
-     "source": "Free Malaysia Today",
-     "time": "09/12/2026",
-     "text": "Jangan jadikan datuk bandar kambing hitam isu banjir Shah Alam, kata PAS",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMEV6NlkxcW1BSzFRNmpUSkUxTlNmRVR5cUY4Y2VzUUZEUEc4bmJGQlVSV2wybnJvcnRrOTRQSk0zME5CTWM4WmJFNlFETktXV1Z3ZVVtY2c2YXhuTUVLeHdMb2k4aUNnd042enoxSlViMWpDYXNTU2hONWZ6X29GVC1Yb0N0d2lCUVMwN3lOZ01LTWFSQjdmOVdQV2lfVng5aVZQZ1RWbnJSS2YtVzd6cUp0RlppV1hrck05TDRsMndDUi1pcTVTN0wxbFByeHhkTVVCWl9nZFo?oc=5"
+     "source": "mStar",
+     "time": "08/12/2026",
+     "text": "Setia Alam, i-City mula dinaiki air... Pakar hartanah kongsi kawasan berisiko banjir di Shah Alam",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbllBcEJtVjctSVliODh6Z0pFeUtIaGlQdTd2TDhQeEZPR1FoeGxlVUpIbzJUWmRYU3V0X215RjFJYjFwVEVuOG5PdTFrdjBGXzROMDIyWlZFLTN3d201OWJJSS1icVY1NkduYjFzYUZpTUhXX2RUdl9qQXVQU2s5QXJnRzhoZER6OXdLQVBrd0RObFcwVy1KalRKYUhsT0xmcUoyNDBORUNRZ1lBZ2JzdkdCbTlhNE9YWFlWam9qRVJnbHJOMy1ZMGZrdXZSQWF4QlZiaER0WGxUdw?oc=5"
     }
    ],
-   "angle": "Langkah-langkah dan projek mitigasi banjir di Shah Alam",
+   "angle": "Apakah langkah yang diambil untuk menangani banjir kilat di Shah Alam?",
    "keywords": [
-    "banjir",
-    "salirannya",
+    "banjir kilat",
+    "shah alam",
+    "mbsa",
+    "infrastruktur",
     "mitigasi",
-    "kerajaan tempatan",
-    "infrastruktur"
+    "saliniran"
+   ],
+   "incidents": [
+    {
+     "summary": "Hujan lebat menyebabkan banjir kilat di beberapa kawasan di Shah Alam.",
+     "date": "09/12/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Sinar Daily (09/12/2026)",
+      "Sinar Harian (09/12/2026)",
+      "Media Selangor (09/12/2026)",
+      "mStar (08/12/2026)"
+     ]
+    },
+    {
+     "summary": "Wakil rakyat meminta projek tebatan dipercepatkan untuk menangani 'hotspot' banjir baharu di Shah Alam.",
+     "date": "16/12/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "FMT (16/12/2026)"
+     ]
+    }
    ],
    "coverage": {
-    "from": "09/12/2026",
+    "from": "08/12/2026",
     "to": "16/12/2026"
    },
-   "incidents": [
-    {
-     "summary": "Hujan lebat menyebabkan banjir kilat di beberapa kawasan Shah Alam.",
-     "date": "09/12/2026",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Sinar Harian (09/12/2026)"
-     ]
-    },
-    {
-     "summary": "Wakil rakyat meminta projek tebatan dipercepat untuk menangani 'hotspot' banjir baharu di Shah Alam.",
-     "date": "tidak dinyatakan",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Free Malaysia Today (16/12/2026)"
-     ]
-    },
-    {
-     "summary": "24 Ahli Majlis Bandaraya Shah Alam (MBSA) mendesak pertukaran Datuk Bandar susulan isu banjir.",
-     "date": "09/12/2026",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Facebook (09/12/2026)",
-      "DagangNews (09/12/2026)"
-     ]
-    },
-    {
-     "summary": "PAS menentang desakan untuk menjadikan Datuk Bandar sebagai kambing hitam isu banjir Shah Alam.",
-     "date": "09/12/2026",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Free Malaysia Today (09/12/2026)"
-     ]
-    }
-   ]
+   "locLevel": "tempat"
   },
   {
-   "id": "isu-74bd91e1",
+   "id": "isu-f9adfd05",
    "constituency": "P108 Shah Alam",
-   "area": "Shah Alam",
-   "title": "Nahas di Shah Alam: Kemalangan dan Keselamatan",
-   "short": "Kemalangan, keselamatan",
-   "sector": "keselamatan",
-   "ministry": "Kementerian Kesihatan",
-   "momentum": 48,
+   "area": "Setia Alam",
+   "title": "Pokok tumbang dan tanah runtuh di Setia Alam",
+   "short": "Setia Alam",
+   "sector": "infra",
+   "ministry": "Kementerian Perumahan dan Kerajaan Tempatan",
+   "momentum": 82,
    "mentions24h": 0,
-   "mentions7d": 1,
+   "mentions7d": 8,
    "change24h": 0,
    "trend7d": [
     0,
-    0,
+    1,
     0,
     0,
     0,
@@ -836,9 +497,9 @@
     0
    ],
    "sentiment": {
-    "negative": 80,
-    "neutral": 10,
-    "positive": 10
+    "negative": 34,
+    "neutral": 33,
+    "positive": 33
    },
    "sources": {
     "news": 100,
@@ -849,110 +510,113 @@
    "hansard": "Belum disemak",
    "headlines": [
     {
-     "source": "Free Malaysia Today",
-     "time": "12/10/2026",
-     "text": "2 maut, 5 cedera nahas di Shah Alam",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGhjY3BnUjA4eXREQXYwQUZnZGVJR3dybmZ5R1pYTUJaTkxzYUVzaVQ1d29pelFkRXVtWEhQa3ZNT2RoejZpRE5WUVJQOUlhRERWSzNuNEdsczJodEtDOXltcWVHRXFWR1pFSFB6UGdFTTV0NzRvVXVXN2FEbUhPc0hCNHVwYWtqd2tXelhFdlRoNkhCcjRzU0ZPbVlCWkNSNThpTU85RQ?oc=5"
+     "source": "Newswav",
+     "time": "12/12/2026",
+     "text": "MBSA pasang kanvas di cerun runtuh Setia Alam, pemilik tanah diberi notis",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXZvTFVScEtJYUhTX0FvYXl0c2I0a1dsb05XWm5YQ0RHU1BLNjZHWUhkVDdzSEdHUlVaa2VmZzcwTHRwX3NKOGoySGlwTmlEeVBNY1VyZnllMUs5OTR4ZDd5WlFhOFp3ZDk1bTZWWk83Z2MxLWdwRmtqTnMtNmljbE80N2k1N2pCdV9WQ3ZvVkl5Y1ozSjVnZGZ5Y1JFUDUwbjBud3JCSlRwS1RsSUw0ckhEMA?oc=5"
+    },
+    {
+     "source": "Kosmo",
+     "time": "07/12/2026",
+     "text": "[VIDEO] Pokok tumbang hempap Myvi di Setia Alam",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc1JuX1lyTVhZRDY4ME9jak9vYkx2RXlaTlZJUnlxWFJiM0N0Ty1rMHU3WHFuNTc5QXBlV2pkVUI2R1VEaFA3X2VIMFdybGVvR1BTSEtHQnUtd1JIRFdrY1kzRHM1YlpJeHdraWZoUldJZzh5ZFYzT2ZkeEJqeDByWUljSmdVTGxXUmc?oc=5"
+    },
+    {
+     "source": "FMT",
+     "time": "06/12/2026",
+     "text": "Pokok tumbang hempap 3 kereta di Setia Alam",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZDZCNVIwaDc2eTF2SUxudzlSdmV1c01tT0FXOFY3ZWQxRDBHS2FnYTZTVExLRUtwMFR4NTlRdGhkaU9PdEg1bVV3djdtaDRreU1raktqbHRHRUp3NWNvQkRKLWZXOVo2dFVPQlkxaG41NmltOUhqTmR1b2dsMjV6ZzVkNHhLS3RDNzI0UEwyQndmNElTQmhsOEJuQXI4N2ZpZU9DSHpXQ0RRb01GWHNMVjlMNA?oc=5"
+    },
+    {
+     "source": "Harian Metro",
+     "time": "06/12/2026",
+     "text": "Pokok tumbang hempap kenderaan di Persiaran Setia Alam",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ3BYMUhPZWJSLXFGdkNKTWc3eFZvTzJBSG5MVzUwSVlkRFR4REgzcmpXNnctczV1d2t4RGwtb3RwNldSZURJWkJ0WXF2RE16Q2RxN21LeHRFSkNvMERiUGtUUW9LVU1KZ0trbDIwQ2JlQWZrUWlsOFktV1RZY3VMLWlwSlFJOFpRUDQyeWZ0NTNYYW1NNWVhRWVObnZnd0t5d2ZRTnQ1ckvSAa4BQVVfeXFMTllYYjhLNGJOVkxhaVFGMHVvRGg3OW5WaDBuNGo0cVBzSkJmYnRSN2VmVDM2WU9rZFpTaEZEaHYxRHNNbndrdEhjUkVJb1lMbzJDNG9EQmZUYkxMdnZVLTN1T01hc3p4NEVjSEhiaW1sTjc5V0RaSmFieFBmbm45S1BTNWhzT0dYbWota3hzMmpKWWRONjFsWUZLS21FOHd6ZThMMDR3bkdvLVczU0FR?oc=5"
+    },
+    {
+     "source": "NST Online",
+     "time": "06/12/2026",
+     "text": "Man injured as falling tree crushes 3 cars in Setia Alam",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSUl6ZkNXMmltNFk4cFlxcXRmRnJUTURvc1ZYZi1DTmNNRFdCTFAwd1dYSjdZTHQ3bE84aE9UTUl2dTNjQV9QZmVtRHp4RnoybG02dndfNDdZa0JicDZSZXlibmJZUklad2lyRTN3NHoyYTFQMk95ZVFad2h3WGlCamx1MWtzcmdiLTF5WkhEbVE1THhrT09EMGotcW42d0hZaWZIWlJR0gGrAUFVX3lxTE9uekxudHhQRVJ5NTRVR0w1QVprVHozQnFvS2RTdU9LeW5JYjVTUVR0dXNFQlhCWHlMcEpUX09HaU5JOEgzQVRZWUxqYTZSTm14OS16SVota05lM1QzUnU4dU94YklhX2Rxdy1KYmhabk1HQ0t1YUlpVkVzMGhPZTF0NmdaVTJSazV1TDEyU21BazhIaUdKa3dCWWRYNjVRb3ZoVHI4aUxqZDF3OA?oc=5"
+    },
+    {
+     "source": "Bernama",
+     "time": "19/11/2026",
+     "text": "Runtuhan Tanah Lereng Bukit Di Setia Alam, Tiada Mangsa Terlibat",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54bHk1V19KMVFRNVV3XzcwLW4tNnJ3NE9fdU9DaG03VmVhLWNCU0dyN0hZdklJbFN3WFV2a25KSG8zcXpqM3E2NUN6di1sYkdLVUxrQ2VScDNpQnNaOW41Y0ptWU01NUFNTVE1ZVRrUEk?oc=5"
+    },
+    {
+     "source": "Bernama",
+     "time": "19/11/2026",
+     "text": "Hillslope Landslide In Setia Alam, No Casualties Reported",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwcnluMjI3RHYtdTBWbmV0RkU0ekRCc2ZiamppVERwRTcxMzN5bmoyY2VXVVZWdkl2aWJpdVR5OE9aamNFanhZS1lXSGxpcDdoMGxjcjRNRXVXMEZMbUk4cndZTDNfRGpWZjF3?oc=5"
+    },
+    {
+     "source": "Malay Mail",
+     "time": "19/11/2026",
+     "text": "Setia Alam landslide: Road near Sri Pinang Apartments closed, no casualties",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYVgtcnRXYVdLY0c5STh4LW1fMUtWQ1JFaS1KdlJZem9OQVgybWVEQ3hsMUw5ZjhtQjI0R0tSRVc0T3pSdmFzYWp5ZkJWaGZzZ1BucVFGTXJWalZQd3FBNEFvZVdlZ0U2NUF3UWlRVXNZUHlGVjV4LU1xcmZRODZVdmhOV1FtMzRXRVlUSlNCTF9QRXNEYi10VDJlTzRmTTA3c1AzTlg3cUcwald6aTUyR29nNGFLNTlyN1lFaEJDMHBBOWlacHByeVp1VdIB0AFBVV95cUxOLVRSdUJMT2xqc3lidmtjTE1QUVdyQzdnTGRDN3ByS3ZQV25JTU5RMGVWaFNudnBKQzRnYnN3eHQxMDI2dENkVHdfM3l4RHJibXFwUVV6VERJUjloVFhIWGtCamtmYUNTVHMwRHlrZkdoUzRITERNSU4zdjJQYlV0MkJVcWEwbC1YMmdoa0MwZ2h4Ry0zb1NjTm9MYVM3ZlpDQUdFOXVKMk9RMUoyYVUzRGhwOEF6aXVLVldQZ25IUERjYlZWeWFadVlZdjgxVnlC?oc=5"
     }
    ],
-   "angle": "Langkah-langkah keselamatan dan pencegahan kemalangan di Shah Alam",
+   "angle": "Apakah langkah yang diambil untuk menangani isu pokok tumbang dan tanah runtuh di Setia Alam?",
    "keywords": [
-    "kemalangan",
-    "keselamatan",
-    "pencegahan",
-    "infrastruktur"
+    "pokok tumbang",
+    "tanah runtuh",
+    "setia alam",
+    "kelewatan lrt",
+    "mbsa"
    ],
-   "coverage": {
-    "from": "12/10/2026",
-    "to": "12/10/2026"
-   },
    "incidents": [
     {
-     "summary": "2 maut dan 5 cedera dalam nahas di Shah Alam.",
-     "date": "12/10/2026",
-     "status": "tidak dinyatakan",
+     "summary": "Pokok tumbang dan menghantam tiga kereta di Persiaran Setia Alam.",
+     "date": "06/12/2026",
+     "status": "Satu lelaki cedera, tiga kereta rosak.",
      "legal": false,
      "sources": [
-      "Free Malaysia Today (12/10/2026)"
+      "Kosmo (07/12/2026)",
+      "FMT (06/12/2026)",
+      "Harian Metro (06/12/2026)",
+      "NST Online (06/12/2026)"
+     ]
+    },
+    {
+     "summary": "Runtuhan tanah di lereng bukit di Setia Alam, tiada mangsa terlibat.",
+     "date": "19/11/2026",
+     "status": "Jalan berhampiran Sri Pinang Apartments ditutup.",
+     "legal": false,
+     "sources": [
+      "Bernama (19/11/2026)",
+      "Bernama (19/11/2026)",
+      "Malay Mail (19/11/2026)"
+     ]
+    },
+    {
+     "summary": "MBSA pasang kanvas di cerun runtuh Setia Alam, pemilik tanah diberi notis.",
+     "date": "12/12/2026",
+     "status": "Tindakan diambil untuk mengatasi masalah cerun runtuh.",
+     "legal": false,
+     "sources": [
+      "Newswav (12/12/2026)"
      ]
     }
-   ]
-  },
-  {
-   "id": "isu-1b5c6744",
-   "constituency": "P108 Shah Alam",
-   "area": "Shah Alam",
-   "title": "Pengaktifan Semula Hospital Shah Alam",
-   "short": "Hospital, kesihatan",
-   "sector": "kesihatan",
-   "ministry": "Kementerian Kesihatan",
-   "momentum": 46,
-   "mentions24h": 0,
-   "mentions7d": 1,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 10,
-    "neutral": 30,
-    "positive": 60
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Sinar Harian",
-     "time": "22/11/2026",
-     "text": "Lampu hijau Hospital Shah Alam pula menyala | Sinar Harian",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMGRCY0JJczdtMFRvY2ZQcC1mTUR6VlZyRmFuMDktUDFGR0xYUFdEMGdnS3paNUd1cGJTQ2dlTlZXaDUzNTFzNXZZMFV0Q3VTYzlCNUNoWmFEQkFwdTBsc3dxMkZKcmZQZEFVV3VJZFdQQjhNNTdWWHlaajJnaDZISUlTUHhKZU1EcXdRb0syNXFPNEZqTWFCTElzNm0zTmFwbEJxTlBXQzJEVHfSAVxBVV95cUxOWlBNNzJ4NVZ2Q0pBZF94YTFGdVFNR0oxVTlINDRYSGNUTEhucUF3U2JYWklHcDJrNW84dzB0bTJHUENFVFgxa0JmajBtek54M25hSWpiQ21pUzFlNA?oc=5"
-    }
-   ],
-   "angle": "Status dan perkhidmatan Hospital Shah Alam",
-   "keywords": [
-    "hospital",
-    "kesihatan",
-    "perkhidmatan",
-    "infrastruktur"
    ],
    "coverage": {
-    "from": "22/11/2026",
-    "to": "22/11/2026"
+    "from": "19/11/2026",
+    "to": "12/12/2026"
    },
-   "incidents": [
-    {
-     "summary": "Pengaktifan semula Hospital Shah Alam telah diberi lampu hijau.",
-     "date": "tidak dinyatakan",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Sinar Harian (22/11/2026)"
-     ]
-    }
-   ]
+   "locLevel": "tempat"
   },
   {
-   "id": "isu-82a24be5",
+   "id": "isu-e85fe2a3",
    "constituency": "P108 Shah Alam",
-   "area": "Shah Alam",
-   "title": "Naik Taraf Persimpangan Shah Alam",
-   "short": "Jalan, infrastruktur",
+   "area": "Shah Alam (lokasi umum, kerusi tepat belum dipastikan)",
+   "title": "Kesesakan lalu lintas di Shah Alam",
+   "short": "Kesesakan lalulintas",
    "sector": "infra",
    "ministry": "Kementerian Kerja Raya",
-   "momentum": 44,
+   "momentum": 38,
    "mentions24h": 0,
-   "mentions7d": 1,
+   "mentions7d": 3,
    "change24h": 0,
    "trend7d": [
     0,
@@ -964,9 +628,9 @@
     0
    ],
    "sentiment": {
-    "negative": 10,
-    "neutral": 30,
-    "positive": 60
+    "negative": 50,
+    "neutral": 0,
+    "positive": 50
    },
    "sources": {
     "news": 100,
@@ -976,55 +640,209 @@
    "dewan": null,
    "hansard": "Belum disemak",
    "headlines": [
+    {
+     "source": "Kosmo",
+     "time": "01/12/2026",
+     "text": "[VIDEO] Shah Alam huru-hara, ramai ‘sangkut’ di lebuh raya sejak petang",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMGFhT0kyVEctdlF3eWFlZkg0TGFIQy1YNEMzMi1fT0g4cTN6N1RzNVZfcVRlUnVVd2VVT0R1LW51ZTNZSFlkN3gxTndMNkVCME9UQTFMeGJJdG1RRHNwM01zdk1Dek9PejQyMkdra0JwVExibHNUWlh6Rlo1SVNwcG45NlBZVC1CVkRpWmpjRERGTDRwcTlPNnV4NU4yX25ORFdVUjd3?oc=5"
+    },
     {
      "source": "Astro Awani",
      "time": "24/11/2026",
      "text": "Kesesakan: Kerajaan lulus RM332 juta naik taraf tiga persimpangan di Shah Alam",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaVYzWnBMV3N2VERoVlhXVVNfT0xRbS1fdDZNNU5uWlhNd1lobU5wT0I0YlFSdk45YW5VcWdjOVVlRWJlejJCejJxQ0JkcDJySlExNmxqQm1rbTE1NThIRExvRVAzZDV4Tk5WNHFURnlzLUZaTjFRWFhIMWNya1V1cl93Yzg0amdsSEtMMFJzMXBPS05hSkkyVjBDSjNsSHVJNGRobU00OGM0TC1oTG9tYlFIQzJsUFdWdUZCeg?oc=5"
+    },
+    {
+     "source": "BusinessToday Malaysia",
+     "time": "24/11/2026",
+     "text": "Govt Approves RM332 Million To Ease Shah Alam Traffic Congestion",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmNVOWhIczhpNUQxSkVUVHZPZ2hTNWdSRzBOaVNwVzdZcXpSQXJ3c1U3YmgxcWhQeF9qbjR4TXBUem9GQ3dhd1YxeEZHd0xnT2J6QmJJTGx0cWpoTTl1dFpyQ29rcU5EN1ZhNUNBSm5keFBFUHRnSUsxRnFkZjNJS1RnTUVUaHg1OVIyU05ubDU3UlJBRkR5UnFaZ05wSFJYMk5PN3Jrc2N6M2FqZkE?oc=5"
     }
    ],
-   "angle": "Progres dan impak naik taraf persimpangan di Shah Alam",
+   "angle": "Apakah langkah lanjut kementerian untuk menangani kesesakan?",
    "keywords": [
-    "persimpangan",
-    "infrastruktur",
-    "kerjaraya",
-    "pembangunan"
+    "kesesakan",
+    "lalu lintas",
+    "shah alam",
+    "persimpangan"
    ],
-   "coverage": {
-    "from": "24/11/2026",
-    "to": "24/11/2026"
-   },
    "incidents": [
     {
-     "summary": "Kerajaan lulus peruntukan RM332 juta untuk naik taraf tiga persimpangan di Shah Alam.",
-     "date": "tidak dinyatakan",
+     "summary": "Huru-hara dan kesesakan lalu lintas di Shah Alam sejak petang.",
+     "date": "01/12/2026",
      "status": "tidak dinyatakan",
      "legal": false,
      "sources": [
-      "Astro Awani (24/11/2026)"
+      "Kosmo (01/12/2026)"
+     ]
+    },
+    {
+     "summary": "Kerajaan meluluskan RM332 juta untuk menaik taraf tiga persimpangan di Shah Alam bagi mengurangkan kesesakan lalu lintas.",
+     "date": "24/11/2026",
+     "status": "projek diluluskan",
+     "legal": false,
+     "sources": [
+      "Astro Awani (24/11/2026)",
+      "BusinessToday Malaysia (24/11/2026)"
      ]
     }
-   ]
+   ],
+   "coverage": {
+    "from": "24/11/2026",
+    "to": "01/12/2026"
+   },
+   "locLevel": "umum"
   },
   {
-   "id": "isu-e3eb7f22",
+   "id": "isu-969d1c5c",
    "constituency": "P108 Shah Alam",
-   "area": "Shah Alam",
-   "title": "Tindakan Majlis Shah Alam Terhadap Premis Tanpa Lesen",
-   "short": "Perumahan, lesen",
-   "sector": "kesihatan",
-   "ministry": "Kementerian Perumahan dan Kerajaan Tempatan",
-   "momentum": 45,
+   "area": "Dataran Kemerdekaan Shah Alam",
+   "title": "Road closures around Dataran Kemerdekaan Shah Alam this Sun morning",
+   "short": "Jalan ditutup",
+   "sector": "infra",
+   "ministry": "Kementerian Kerja Raya",
+   "momentum": 26,
    "mentions24h": 0,
    "mentions7d": 1,
-   "change24h": 100,
+   "change24h": 0,
    "trend7d": [
     0,
     0,
     0,
     0,
     0,
+    0,
+    0
+   ],
+   "sentiment": {
+    "negative": 50,
+    "neutral": 50,
+    "positive": 0
+   },
+   "sources": {
+    "news": 100,
+    "social": 0,
+    "complaints": 0
+   },
+   "dewan": null,
+   "hansard": "Belum disemak",
+   "headlines": [
+    {
+     "source": "the square itself is closed till Nov 23",
+     "time": "18/11/2026",
+     "text": "Road closures around Dataran Kemerdekaan Shah Alam this Sun morning",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVElIeEU0Uk5GX3hsSllqbHRMdTQtbVhCWWVRNkgxSHJ2QmZmWXBrWENjYllKU1pGNnAzaFVEdlh1RWdEZG9hSHczNDJwVnNpWW1saFQ4YzRzMnVyVGcwMUN5R3BnbG5MaG9hd3otQjd5eTA0Q2Q5eGxJd1k4MGFLS252Yl91d1Q1R29hNDF4R1k4OFVYQXpReEZLS1ptSWtGeTBqdnZRekVmbk5Zck11SkJpQ2NnbmRZZl8zWWdwUnltUlpVMVg2YWRWbTNxT2xsWC1HSnhB?oc=5"
+    }
+   ],
+   "angle": "Apakah langkah yang diambil untuk menangani penutupan jalan di sekitar Dataran Kemerdekaan Shah Alam?",
+   "keywords": [
+    "jalan ditutup",
+    "dataran kemerdekaan",
+    "shah alam",
+    "pengangkutan"
+   ],
+   "incidents": [
+    {
+     "summary": "Penutupan jalan di sekitar Dataran Kemerdekaan Shah Alam pada pagi Ahad ini.",
+     "date": "18/11/2026",
+     "status": "penutupan jalan",
+     "legal": false,
+     "sources": [
+      "the square itself is closed till Nov 23 (18/11/2026)"
+     ]
+    }
+   ],
+   "coverage": {
+    "from": "18/11/2026",
+    "to": "18/11/2026"
+   },
+   "locLevel": "tempat"
+  },
+  {
+   "id": "isu-48aa3703",
+   "constituency": "P108 Shah Alam",
+   "area": "Kota Anggerik, Shah Alam",
+   "title": "500 murid, 18 penuntut IPT terima bantuan pendidikan Kota Anggerik",
+   "short": "Bantuan pendidikan",
+   "sector": "pendidikan",
+   "ministry": "Kementerian Pendidikan Malaysia",
+   "momentum": 26,
+   "mentions24h": 0,
+   "mentions7d": 1,
+   "change24h": 0,
+   "trend7d": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sentiment": {
+    "negative": 0,
+    "neutral": 0,
+    "positive": 100
+   },
+   "sources": {
+    "news": 100,
+    "social": 0,
+    "complaints": 0
+   },
+   "dewan": null,
+   "hansard": "Belum disemak",
+   "headlines": [
+    {
+     "source": "Newswav",
+     "time": "29/11/2026",
+     "text": "500 murid, 18 penuntut IPT terima bantuan pendidikan Kota Anggerik",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR3puTDhrczQteFZZT1ppN3JKeWpXOUNjZjE0alBIa085MkNNNjl5V2NSOFViX3dNSW81RjBHV3BySzBXN3V1NXJtNWVTWnhBWVlmQ21CV3liRExqc045ZHpXNXZCQkp6dFVnZ2JXMC1lUU9keEZFNnN2V203d3lXSm9MU3RtYkpMbDlwazF2ZVBaVkxuaUNxd2ZDMTA0bEFWbWw2QnpRaXFBQQ?oc=5"
+    }
+   ],
+   "angle": "Apakah jumlah keseluruhan bantuan pendidikan yang diberikan kepada murid dan penuntut di Kota Anggerik?",
+   "keywords": [
+    "bantuan pendidikan",
+    "murid",
+    "penuntut",
+    "kota anggerik",
+    "shah alam"
+   ],
+   "incidents": [
+    {
+     "summary": "500 murid dan 18 penuntut IPT menerima bantuan pendidikan di Kota Anggerik.",
+     "date": "29/11/2026",
+     "status": "Bantuan telah diberikan.",
+     "legal": false,
+     "sources": [
+      "Newswav (29/11/2026)"
+     ]
+    }
+   ],
+   "coverage": {
+    "from": "29/11/2026",
+    "to": "29/11/2026"
+   },
+   "locLevel": "tempat"
+  },
+  {
+   "id": "isu-19d558ce",
+   "constituency": "P110 Klang",
+   "area": "Klang (lokasi umum, kerusi tepat belum dipastikan)",
+   "title": "Banjir melanda kawasan Klang, laluan terputus dan paras air tinggi",
+   "short": "Banjir Klang",
+   "sector": "infra",
+   "ministry": "Kementerian Perumahan dan Kerajaan Tempatan",
+   "momentum": 82,
+   "mentions24h": 0,
+   "mentions7d": 5,
+   "change24h": 0,
+   "trend7d": [
+    0,
     1,
+    1,
+    0,
+    0,
+    0,
     0
    ],
    "sentiment": {
@@ -1041,632 +859,82 @@
    "hansard": "Belum disemak",
    "headlines": [
     {
-     "source": "NST Online",
-     "time": "16/12/2026",
-     "text": "Shah Alam council acts against 4 unlicensed chicken processing premises",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzYwTHBTY2Eta2FhRXJYWUs2ZXN6T3duU3E4VzVMVWdaTUZ0MVJCQklrU2pqVUNNTDRCZDlJTnQ3T2JtRXZZeTNrVVlOc0g4MmZiZ1BTN1hEMm1ibVF2a21mbEo4RDZfVFB3dzN2VWd6RGZPejMwdklwOWw3VTlDbUhmR2JmcWdCUlRzVWh0RkgyRU5wN2NDVUFWYkl1X09wdXBSLXdJbW5jV19GdnMyRzJoSjltUdIBuwFBVV95cUxNb3ZMRlpCSDdOejJxck1xNjlucm50WTJ3TEdQcG1yV1c4dXVpd3NZdThVWW0yWHNzS1lpdGN6ZDFMY0NKM18xa085d2thYUJPdWFtRll2RWVKZS1UYkpXa2E5WEpQSy16MTA4NnA3Rl9lSmdHdUdpZExwOHNBRU1ndkhrUzZTN05EMUFPQ2pGWDJfTDcxeEl3enhMcXFsV190MWQzdjFhXzN3bXh5Ulk4QVBaamMwdmZVU0hV?oc=5"
-    }
-   ],
-   "angle": "Langkah-langkah menangani premis tanpa lesen di Shah Alam",
-   "keywords": [
-    "premis",
-    "lesen",
-    "kerajaan tempatan",
-    "peraturan"
-   ],
-   "coverage": {
-    "from": "16/12/2026",
-    "to": "16/12/2026"
-   },
-   "incidents": [
-    {
-     "summary": "Majlis Shah Alam mengambil tindakan terhadap 4 premis pemprosesan ayam tanpa lesen.",
-     "date": "tidak dinyatakan",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "NST Online (16/12/2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "isu-cfb458a4",
-   "constituency": "P108 Shah Alam",
-   "area": "Shah Alam",
-   "title": "Rangkaian Telekomunikasi di Shah Alam",
-   "short": "Telekomunikasi, infrastruktur",
-   "sector": "utiliti",
-   "ministry": "Kementerian Komunikasi dan Multimedia",
-   "momentum": 40,
-   "mentions24h": 0,
-   "mentions7d": 1,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 10,
-    "neutral": 40,
-    "positive": 50
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Berita Harian",
-     "time": "08/09/2026",
-     "text": "Theta Telecoms dilantik kendali rangkaian telekomunikasi Shah Alam",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZG13V0pKZTdyNlhCcFRfUVJubzFLRHJnc29XZG44emI4ZVU3cUJVbW95b3JCTjNfby1XdU0wMjZTbW9sVi0wdWFUN1U4MDIwV0xxVTVHc2tzVUpaMmNRcFIxdXVpN2IxQ3JiZ01hZFBVSWVFRDk0MzJuaWw0bGNZaHFFSldzVWlDWk9Wckc0UDJDRzZTRHpiTjVHVjJuV1FmSWZLeEdtRG5BakxJVnUtU2RNOGhtN0E1VnVOcVhEN29xWUnSAcgBQVVfeXFMUDl6S1pnbG9XYmJVQmJndENlSmhNdVJMZ1R3Y0FaWlZLZjBDLWtGdHVEZFNfN0pCU2k2R2NRYjR3MDhXT2M1amRQOEZlTjY0QmpqaVlRV2tYejJGR3MyZG9QZTRhTGVEamNnY2lnS05SUndHQ3pwOUlpWHNxNlJuY0hBYXR4MndsUUZtTHdHRF8zNWhUWlhGYW5hOUgyRU5uUjNzcWVZdlRqOUxJUXdwVGhUa1VWbDY5VGl3S2U2WWhCRC1RemhMNlI?oc=5"
-    }
-   ],
-   "angle": "Status dan perkembangan rangkaian telekomunikasi di Shah Alam",
-   "keywords": [
-    "telekomunikasi",
-    "infrastruktur",
-    "pembangunan",
-    "teknologi"
-   ],
-   "coverage": {
-    "from": "08/09/2026",
-    "to": "08/09/2026"
-   },
-   "incidents": [
-    {
-     "summary": "Theta Telecoms dilantik untuk menguruskan rangkaian telekomunikasi di Shah Alam.",
-     "date": "tidak dinyatakan",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Berita Harian (08/09/2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "isu-31a929cb",
-   "constituency": "P108 Shah Alam",
-   "area": "Shah Alam",
-   "title": "Projek Stadium Shah Alam",
-   "short": "Stadium, sukan",
-   "sector": "infra",
-   "ministry": "Kementerian Belia dan Sukan",
-   "momentum": 38,
-   "mentions24h": 0,
-   "mentions7d": 1,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 20,
-    "neutral": 30,
-    "positive": 50
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Utusan Malaysia",
-     "time": "10/08/2026",
-     "text": "Status projek Stadium Shah Alam masih jadi tanda tanya",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaWJXQkVocEl2V0dybE1WRnNleXFwTi1JbUVvT0dQc1RORUN6alRMd1FhYzNrYUx6eUI5ZUlCOFZ2d1gzOU9udjBkTzdRVlFZY09LRFdpcDQzdVZXV0owRUlGbjRld3lNOE1ZRXAyT2xlYnpMcnFLbkxDTkZKaEhDS1NHYXE2X1RsejIzbTlCNzZtWkRjUGVfeXhnS3dCVFBfelJYNW5lWTZEMXppWmc?oc=5"
-    }
-   ],
-   "angle": "Kepastian dan status projek Stadium Shah Alam",
-   "keywords": [
-    "stadium",
-    "sukan",
-    "pembangunan",
-    "infrastruktur"
-   ],
-   "coverage": {
-    "from": "10/08/2026",
-    "to": "10/08/2026"
-   },
-   "incidents": [
-    {
-     "summary": "Status projek Stadium Shah Alam masih menjadi tanda tanya.",
-     "date": "tidak dinyatakan",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Utusan Malaysia (10/08/2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "isu-84b8542a",
-   "constituency": "P108 Shah Alam",
-   "area": "Shah Alam",
-   "title": "Tanah Runtuh di Shah Alam",
-   "short": "Tanah runtuh, keselamatan",
-   "sector": "keselamatan",
-   "ministry": "Kementerian Alam Sekitar dan Air",
-   "momentum": 36,
-   "mentions24h": 0,
-   "mentions7d": 1,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 40,
-    "neutral": 30,
-    "positive": 30
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Portal Berita RTM",
-     "time": "11/11/2026",
-     "text": "Tiada kemalangan jiwa dalam kejadian tanah runtuh di Shah Alam",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcVZTTkxvdXJzanhnZWNUZUlSY1JOVkZVV3JXUUN1WXBmaUhkSjRZeFczZ1ZkdmJqc2NDMWdNMDRSYUpobFlOby1nYjlOU3FTaU5acER6SjJYVktaZEhHR01IZHJmeTRhOWYwRFMzYi1ycXBXX05XZkNOMWRWcGFyR0dYSnlicDJ3RnhFUmI2amhaNzZsd3R0VVlZMkpaRlZ1S3BQSmpvUzdkU3VCd1FwRldtTlY0aDV2MmxGdDBrWWNmamdQaHRN?oc=5"
-    }
-   ],
-   "angle": "Langkah-langkah pencegahan tanah runtuh di Shah Alam",
-   "keywords": [
-    "tanah runtuh",
-    "keselamatan",
-    "pencegahan",
-    "alam sekitar"
-   ],
-   "coverage": {
-    "from": "11/11/2026",
-    "to": "11/11/2026"
-   },
-   "incidents": [
-    {
-     "summary": "Kejadian tanah runtuh di Shah Alam tanpa kemalangan jiwa.",
-     "date": "tidak dinyatakan",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Portal Berita RTM (11/11/2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "isu-bec9dffb",
-   "constituency": "P110 Klang",
-   "area": "Pelabuhan Klang",
-   "title": "Isu dadah dan keselamatan di Pelabuhan Klang",
-   "short": "Dadah, keselamatan",
-   "sector": "keselamatan",
-   "ministry": "Kementerian Dalam Negeri",
-   "momentum": 92,
-   "mentions24h": 0,
-   "mentions7d": 13,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 80,
-    "neutral": 15,
-    "positive": 5
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "MalaysiaGazette",
-     "time": "09/12/2026",
-     "text": "Op Stenoloba: Sindiket Dadah Guna Pelabuhan Klang, Ada Kaitan Dengan Geng Devid Tumpas",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTBlbzNCVUM3Z2kzREhYcUhCSlgzNFlSb3l3SXYzb3J1TlJ1Qkp2aEF2WHB3bkJJV21TVmpaZTJEVzNnd191T1hLV2lxQkU3YmhsNFhDOU1WRWw0RlpydU5BWWQ0Q09fUWlHSXE4Z0RlT3VwQ2JlekpyU2RHc25FN3pBbW9ENGFodFVJYkc3SnN5WUVuSUxMRmNhR0VrcXhBbTlUVjIwaXBibFJ2b3Y0cC1qMllkTkpjNmp0VTlMV19jQQ?oc=5"
+     "source": "Suara Keadilan",
+     "time": "13/12/2026",
+     "text": "Banjir di Klang: Fokus kepada penyiapan projek tebatan banjir, senggaraan perparitan",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRVdtNGYycVJ1YmlGZC0tLXBfR0YwaDRaNF9UU0l3V1VRU2pmU3cxZGNIa1BiTU1PcnI3MEgyNjFFeHFHcFdYeFRGOG9RcF81b3gtQmVRbk02cjZGVmg1RmU4Z2RtSTdfVmx5NHhXTFRsZkZkcWdMVVRxT1oweVpfX2c5YVh2YXdaLXhyUDlWTG1wMHJVOVkwOXY1TktIYWo2bUtvTVU5ZEY4ODZxdzhmckJhNldsQnc?oc=5"
     },
     {
-     "source": "Facebook",
-     "time": "09/12/2026",
-     "text": "Malaysia Gazette. . Op Stenoloba: Sindiket Dadah Guna Pelabuhan Klang, Ada Kaitan Dengan Geng Devid Tumpas\n\nSindiket penyeludupan dadah yang menggunakan Pelabuhan Klang dekat sini sebagai laluan penghantaran dari Semenanjung Malaysia ke Sabah dan Sarawak berjaya ditumpaskan menerusi Op Stenoloba dengan rampasan dadah bernilai RM52.05 juta.\n\nVideo: Hafiz Zaharuddin\n\n#malaysiagazette #OpStenoloba",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaU1qOU5GTG43dEpkeFJyQ1BEN2JNZDZZSVY1Tkt6d1NvTTVxWXgzczdOWTZYSG9wUDlGdjU4dDNCUS1MSkVueXhIS21HX09qMzE5RkdoNjFkcUVmcHZnQThvaEhMT0JGeHNoV0VWemhPNUVzdEVobTNwTHdSMGRGcHFFVnRxUXcwRzF1bUJFZHZ0d053eDlRb091aFVPMnJsTGtjNGJsOWZJQi1pMWRtbFEtM2xtOXozRTdack5pSlpYcDI1RzZEWUVZallidDJPSU5RQXhZZjBTdWxRa2ZV?oc=5"
+     "source": "Newswav",
+     "time": "12/12/2026",
+     "text": "Sejauh mana kemajuan Projek Tebatan Banjir Klang? Ini status terkini",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSERXUERyYWFwYnBlQV8tbTJITFZTbFh6dTdXWUpBT2NLT01RTW9rbVhEbDd3STlkczZsRHoydWl0WWZfbXZFMEtRNmk1NGE5VThSV1l0dTlZTUFMRVlPcDNCRjNsVXIzN2VlNUxDN1NZYVRaanB4dXB2T1piQXJYMmY3OWY0RFJRLWhOYmloYzR5Y051VzB1NTRvMmFrclFmcVFucnJFTzl1dlNW?oc=5"
     },
     {
-     "source": "Buletin TV3",
-     "time": "09/12/2026",
-     "text": "Pelabuhan Klang jadi transit dadah RM52 juta ke Sabah, Sarawak",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcExLNWdid1BLRWxXSXg1LXBXcVZSTWNaNTNuZGpxX0JWN0V3Z1dOTkZId3VNRjVOeTBPdW41dnphMENzUVNqZElNZGMwejF5VUs5OFZpc0NHTm91dHZVbHVNYno0ZDhJT2l0YTdJenNkYlJDaEdxT0lXeGwycDJxVkxDUnE3dUlWaTZIVlRSTjNsTzNqOTMxVWlsOU0?oc=5"
-    },
-    {
-     "source": "MalaysiaGazette",
-     "time": "09/12/2026",
-     "text": "Sindiket dadah guna Pelabuhan Klang, ada kaitan dengan Geng Devid tumpas",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdTdQa1lLcy1kYlhNMExkbk9uempHSk9oT013MjRJTWtrM09vOXYwY3Nud29NeU1SUnlMbVZ2QlFvR1F6YTg0dE5OWkVmMU94MDF5MXRQOG4zajBGcGlYT2JHRXh3enpfUWdSTUhvVHc1QXRfY0VGcGZJTks4Q3E5eXNCOGpJSHpCOXdsckU1cVJ2SklIZVozVHlWcWxJWVllcjgtOGJBcW1DXzdxdmtHUg?oc=5"
-    },
-    {
-     "source": "Buletin TV3",
-     "time": "09/12/2026",
-     "text": "307 PATI ditahan dalam Operasi Bersepadu di Jalan Klang Lama",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNURMU01RcUdkRkgtTXBxSUc4US0waWxmNXJCclkwUDJkdW9uU05KYjI1SlBKV1RYQ2tEcGNST3RvMlZTUzR0eXFnSl9YVzh6WF84bHpUcHV3ckpEZ09obFhQVEFSM3FWcGZrRTI5QnlBYzkyWkh0NjZLWFpvTm01U0ZyTmR0WDgzM1FvMVZuX3dDU045czBlNGJSWkE?oc=5"
-    }
-   ],
-   "angle": "Langkah-langkah untuk menangani isu dadah dan keselamatan di pelabuhan.",
-   "keywords": [
-    "dadah",
-    "keselamatan",
-    "pelabuhan",
-    "tindakan"
-   ],
-   "coverage": {
-    "from": "09/12/2026",
-    "to": "09/12/2026"
-   },
-   "incidents": [
-    {
-     "summary": "Sindiket penyeludupan dadah menggunakan Pelabuhan Klang sebagai laluan penghantaran dadah dari Semenanjung Malaysia ke Sabah dan Sarawak berjaya ditumpaskan menerusi Op Stenoloba dengan rampasan dadah bernilai RM52.05 juta.",
-     "date": "tidak dinyatakan",
-     "status": "sindiket ditumpaskan, dadah dirampas",
-     "legal": false,
-     "sources": [
-      "MalaysiaGazette (09/12/2026)",
-      "Facebook (09/12/2026)",
-      "Buletin TV3 (09/12/2026)",
-      "MalaysiaGazette (09/12/2026)"
-     ]
-    },
-    {
-     "summary": "307 PATI ditahan dalam Operasi Bersepadu di Jalan Klang Lama.",
-     "date": "tidak dinyatakan",
-     "status": "PATI ditahan",
-     "legal": false,
-     "sources": [
-      "Buletin TV3 (09/12/2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "isu-fd2eae89",
-   "constituency": "P110 Klang",
-   "area": "Klang",
-   "title": "Banjir dan pengurusan air di kawasan Klang",
-   "short": "Banjir, air",
-   "sector": "infra",
-   "ministry": "Kementerian Alam Sekitar dan Air",
-   "momentum": 90,
-   "mentions24h": 0,
-   "mentions7d": 7,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 70,
-    "neutral": 20,
-    "positive": 10
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Kosmo Online",
+     "source": "Kosmo",
      "time": "03/12/2026",
      "text": "Bina kolam takungan, longkang besar elak banjir di Klang",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM28tczlKenBKSDBKSWxTMGVYcVZCZk5mVmt0YjFYQVN6Qjc1cl9xS0J3MFRiVmZBSW5WdXRVMmtVVFVEVUluUUNLcS05Mm9qdXRyeUo1OUt3Z2ZoT2s4Qmd2R1pCVVNQX2J3Qk1kNEVrUl9qWHNQM3A2NXNaZlE3YnFLdkNBOEV0LXY4WXJaQjlDcDZYRS1R?oc=5"
     },
     {
-     "source": "Sinar Harian",
-     "time": "02/12/2026",
-     "text": "Dua sungai di Klang lepasi tahap bahaya, empat lokasi catat paras amaran | Sinar Harian",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWlkxXy1heDdRWVJMNU93RXFoa0J5UFNGaWVWS1c1ZzhGZ25oMnRma19wNy1fTWxsRU1vdm85T05CRXdrYUw3RkNFdzVvZVlNTkYydkw2UDRkNGZGYzcwRmpyOFpkdmwyREp5YXNuMTlyZ2tFNm5zZHEwNURxZVNIRUY0SHNoa3RSOERMcmJ0VTVnLXFQTGhVNHVFTVphM3laVXVLQ1RzRTRhRFJtUkVya0ZqVGJiek12LUVZOENwemx4Nm9XNy1haGNTY9IBXEFVX3lxTFA5T2J2bERJQmYxUGRHeGY3SEItRDkyYVM5UVROeWRFa1VZWi1nVUR4R3lmSEQtTGlKeFlVN0lZVTN2dmR6QTVqVnV0cmdhV0xUTllBd1V1cVN2akVv?oc=5"
+     "source": "Berita Harian",
+     "time": "01/12/2026",
+     "text": "Banjir Klang: Laluan di beberapa kawasan terputus, paras bah cecah satu meter",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX2xwc0lVZHZSNHpqekVLWEVRQm54cjVONWtZTGhPRlZmRElGTGE5emd5U3RQbUhtNUJMVW9qWHpGWmZhSzFNNkROeU4wMVhYdHRkZXUtTFlYU3JrX0k2R1JiUWY4b0lnTHZmU0VhVUpWd2sxQW9kZE5IUVRHY2U3ckFETDYyU1g1NVZIY3k4NHdNYzZDR2JGaHdfZ0NjdE9qVDlKRW9nRkRrd1Z1WWZ6ZWt5alBCTmJoNHI3bVJHYlB1TktNd01kMXJFWkRPRGZYaG1r0gHGAUFVX3lxTFBoUC1lNzZQLVYzM2drSDBKbFpCRTdBS3hiZkxqMUFZNTBMbWdJNHk2V0o2LU52N0hNdEw4QXhhT01OV24wUUJIbXlwdDkxVnZPVUdxdnE4TENhN2hRM1VESkEyZU5rejVGSDNNVVhWTzNEaUU1TngybzBzeVY2SDhKMHRwT0Q4eElIT2Q4VnZzaDAydWlLZHh0a0pTaXVfa2NPZVA2ZElicnhxaHdwdWVnc0ZvQ0F5MjllNnhEcUctUHRoWjlLQQ?oc=5"
     },
     {
-     "source": "Harian Metro",
-     "time": "01/12/2026",
-     "text": "Hujan kategori lebat dan sangat lebat punca banjir di Petaling, Klang dan Kuala Selangor semalam - JPS Selangor",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU0dQM2xsSm1BN0pMQV9MUlFlNUpETFFoS29HMkt1aHdFQXd4SjBBM1QxZl9Kc2VGRnNMTkN6dFp4UGhaQmxlclMxWVNSVVU5LVJVQktSclRvYl9Bd1JHR0ZVN1VXY1JaRTVoWkx3OGpCeG9XT3pKLUdKa0xHNzIyVUVNbFNDQ3c3bXlUZ0U2d21tRDNENWJPVjFKSDBuOHBVWVNhSVRRYXFDT0FvZVNrVlJCTVk5dGk5NFA2TFc5Y0fSAcYBQVVfeXFMT3RQTDFfMWFkTWZCMkFzSlh6d1RsLXRRXzViRDNxbmI1UVJTT0N2UjZEOWZvZWgtajBCalZNYWV3aVlpRHRFamx6aEFfTFZ2Y2piYkZWNDhCQ1hoRnFuMmFOWnlGNlRvTEZZNDFqV1NaNWRBWW01X0Y4NmhWb1IzRDdUZ2RUX1ZMVXNETm5qMlJSZjFmTk1tcy1DYlM5eFR5aVlLN0hmanV5eE1PV2JxSDhoeGJqSnh0bFlwYWtPUHZSNjNfY1dB?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "time": "01/12/2026",
-     "text": "Malaysia Gazette. . Hujan Lebat Semalam Punca 10 Kawasan Banjir Di Selangor #mgflash \n\nHujan lebat dan sangat lebat semalam menjadi punca berlaku banjir di 10 kawasan membabitkan Petaling (6), Klang (3) dan Kuala Selangor (1).\n\nJabatan Pengairan dan Saliran (JPS) Negeri Selangor dalam kenyataan, memaklumkan hujan yang dikategorikan lebat antara 30 hingga 60 milimeter (mm) dan sangat lebat melebihi 60mm berlaku semalam.\n\n#malaysiagazette #BanjirSelangor",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVUdXUmk2LTRSVjVQUnE5Z0VLa3IyZlo4VG5HdjAyTTBlWC1oWHFHTV9NN1Z2aEUzdTBxR3VHc0ZsODlHcVRxZDR6cm5tR0pjRFJjYXZ6elVOeENPZkpDaEF0NzNrcHV4ai1rU0pVZk1sczI3UHkzVWlJS1l6SEZEeWltYWFyaGFRT2o0Y04wdlVJeDFzaWxJNmZUQ2liNG54M3hYZEJKVk5wZ0gwTndDUEtORWNQeVY0TERjdER4VGpCd2tCYzlXNVRHY0d3bWJBeWRoY1ZHOWpsNkUxOGc?oc=5"
-    },
-    {
-     "source": "Harian Metro",
-     "time": "01/12/2026",
-     "text": "Banjir putuskan laluan di Klang, paras air cecah satu meter",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd1JJd09mbmZaWjJPMjNtZDRWcDc3a0s0Y3FaTGhrVk9pVU1PUk04bENZSUEyY1o5MVdOR1R1U1ExNW5KSWZhZGUyaEFnZTBMT055SUpWbW5HVzZpemt6Vm84Z3l3Nk1STkZ1c1doNEo2ZklOVEYtT1dZcjVYWndBUXBoZl9TQzdPREFEdTZiZjREM1dmaWRoYzdXUjQ3ckI3WUgzM1ZLX1lTUTQ5dXfSAbMBQVVfeXFMTzU5aWNFSU5XM1A2Y0N6ejR4dHZJSXJib2RtMk5oMUc1Y1BhTmZHVlhJVnBqTGRzQl95Wi0zZUpLQk9jcm1IbzJnM3p3RERUaHRsRXFWVzV1elVOWm1GbzdOR2h1bFJuMUg5dmRIYkotSmJ1MVZyZE5iellkUU5US3c1UWY4d1I3cDByaFRUaW1aejRuZTZRWW9PTU9CZDk5d1hKZTBTbi1PLVB6X1Fhb002T00?oc=5"
+     "source": "MalaysiaGazette",
+     "time": "18/11/2026",
+     "text": "Banjir: Penderitaan rakyat Klang lubuk keuntungan kontraktor? – Ganabatirau",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmlmMWx0ZzFZaTVzWEJicVQ0NmFlWUdESnJVUHp0QlA4LU9aeXNpWXpNS1RJQmxaUHNzOHY1Zl9pNVZWT3p1SnRFQXI1UHpnYTdlblYwd2lBOF9CSjZXQUpNZ3lCWWJUMkV0bS05V1EyQTNUYVFwRDlzNnpRRXplNFQzTXRTVFRZRVJuN2pLMGZoMXdZS1ZWalJLS1V6LXJaTXdrZ3ZiOVF1bUxYa1hxQQ?oc=5"
     }
    ],
-   "angle": "Langkah-langkah untuk menangani masalah banjir dan pengurusan air.",
+   "angle": "Apakah langkah-langkah yang diambil untuk menangani banjir di Klang?",
    "keywords": [
     "banjir",
-    "air",
-    "pengurusan",
-    "infrastruktur"
+    "klang",
+    "tebatan",
+    "kolam takungan",
+    "penyiapan projek"
    ],
-   "coverage": {
-    "from": "01/12/2026",
-    "to": "03/12/2026"
-   },
    "incidents": [
     {
-     "summary": "Banjir berlaku di kawasan Klang disebabkan hujan lebat dan sangat lebat.",
-     "date": "01/12/2026",
+     "summary": "Banjir melanda kawasan Klang, menyebabkan laluan terputus dan paras air tinggi.",
+     "date": "18/11/2026",
      "status": "tidak dinyatakan",
      "legal": false,
      "sources": [
-      "Harian Metro (01/12/2026)",
-      "Facebook (01/12/2026)",
-      "Harian Metro (01/12/2026)"
+      "Berita Harian (01/12/2026)",
+      "MalaysiaGazette (18/11/2026)"
      ]
     },
     {
-     "summary": "Dua sungai di Klang lepasi tahap bahaya dan empat lokasi catat paras amaran.",
-     "date": "02/12/2026",
-     "status": "tidak dinyatakan",
+     "summary": "Terdapat fokus kepada penyiapan projek tebatan banjir dan senggaraan perparitan untuk menangani isu banjir di Klang.",
+     "date": "13/12/2026",
+     "status": "dalam pembinaan",
      "legal": false,
      "sources": [
-      "Sinar Harian (02/12/2026)"
-     ]
-    },
-    {
-     "summary": "Cadangan untuk bina kolam takungan dan longkang besar untuk mengelakkan banjir di Klang.",
-     "date": "03/12/2026",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Kosmo Online (03/12/2026)"
+      "Suara Keadilan (13/12/2026)",
+      "Newswav (12/12/2026)",
+      "Kosmo (03/12/2026)"
      ]
     }
-   ]
-  },
-  {
-   "id": "isu-7d5d53fc",
-   "constituency": "P110 Klang",
-   "area": "Klang",
-   "title": "Jerebu dan kualiti udara di kawasan Klang",
-   "short": "Jerebu, udara",
-   "sector": "infra",
-   "ministry": "Kementerian Alam Sekitar dan Air",
-   "momentum": 78,
-   "mentions24h": 0,
-   "mentions7d": 5,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 60,
-    "neutral": 30,
-    "positive": 10
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Kosmo Online",
-     "time": "23/11/2026",
-     "text": "[VIDEO] Jerebu kembali atau bau asap apa di Klang?",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlo1U3pLQ2c3RHEzMmM4d0Z4V0gtMF9xbEhPcDctYXY3WWl1OGpDdlhyZGg1cFZFYU5CS1R0SlpmSFRoWmcxb2llZUR0OVhvNXVUYU5iZjZ4YUhweHdwN3EyaGJyWG9xaHB5VzdMMExLWGtZVGhCeFA3TXFPOXdpdDVpX0FfdV9CTS1WTA?oc=5"
-    },
-    {
-     "source": "Astro Awani",
-     "time": "08/11/2026",
-     "text": "Pasir Gudang dan Klang kekal tidak sihat, situasi jerebu stabil menjelang malam",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3V4clZ0d21CQ2VhS04wX25aZFlWbVIyNXQtZG9XTGtJOGVJSEwzb3RYaF9LXzBNdGlyNVhkNF9hanFfM0lHeGtJaFJLRElKRjRqTmRUNjZsdV9GcnR1SmdaR3hGRk9qSmRXSUJYaWJhbGJacjhEblZwQ1FySG9USHdlLTNsZVNYb0VuQ1djTWxpNXBuRVZOTDhWSmR2dncyUmlrSTc5bEk1bk1ydzY5UEV4SnBfeXVaWEdub1ln?oc=5"
-    },
-    {
-     "source": "Astro Awani",
-     "time": "08/11/2026",
-     "text": "Jerebu: IPU Klang meningkat kepada 115, Pasir Gudang turun kepada 106 setakat 4 petang",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHdndjJPNjdvUDRoNDlDWTJwV1FrUkd6OEJXeUZId0dyS1lNckhZWjQ1SlNMREk5c0t6WXB5NVRkNlJtT05ZeHZRNGJRQ1E2eEtFR204MmFvZkRXRzlnTG8yaWpYN09BT1Utd1E1VjVldUtCLS1ZMHRQSGstSTFnZ1dkQ0U2azlvQmNMUUVMc0tpUDIwVjUxWW56Q2tkRmNDcFBpNHdFTUVieDRyMXVrUWg5cDBlYmZ2X0hrU3VBZjBqNmVZZVE?oc=5"
-    },
-    {
-     "source": "Astro Awani",
-     "time": "14/10/2026",
-     "text": "Jerebu: Klang, Pasir Gudang rekod bacaan IPU tertinggi setakat 11 pagi",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYTJGU1JXY3RSaEJxTjdrYW9WeFo2ZVVSNXhvczlLa3JrcWNzSTk5R09ZaExGdk9pZjBIYzJqNE1xTzBnQTNuemtXaktXSzE0d29oSU1yY3dpUEpFMk05dkk0VHZhMDFKcVlVcTVIMlJxUEN3ajh3QmlmQ05NSm8yeS1MRk5pMDZlMWFXZGlGRnYyajdwU0FZRFA4WTBRbjd4c1JycmJZVzViT25oM0dNbw?oc=5"
-    },
-    {
-     "source": "Berita Harian",
-     "time": "14/10/2026",
-     "text": "Klang dan Johan Setia di Selangor paling tidak sihat pagi ini",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZVdEVkdheDM2RW1NODYxY28xV21uc2JnUVdZQWpoQThDZzQ4dk81Qll2V0tLNzhfTEl0NlJXakk4VzB6b3RUVU5WcEFhQmxmb05nazVwNzFVZjFEZHE5VXFjTVB5d2phMktqOFVreVN1XzNkdl9nNzAyNG44UWhqTDFrYWt4cEZfMVZvVmpid0tfWVI5ZlNkU0s1MFFnQjZwM01MeEVOdk92aVZqbHBWY3d3bldTdXg0WC1Ta9IBwgFBVV95cUxPYVF2NGZSeWd3T0V5djJSSEVRUEJBczExRmJLU1BFbWZNVERYTWdZTWJaRmlFa0JCRkJPbmU1clJrNUJPY1B3X0Z0SWZ5c0l0SEdjUnJraTlxTmR1eGJlTUhwb081SVoxRUk0TlJLNVlhYlRRa042MHg1dVJ2V0tWRUhLbElUZW9nZC1acnV0UzhsOW5aZG45VW5QV1NjOVlkTlg1TWRFWHVWYjVQVEhwOWlBNUt1WTdjSWhwajhWX19rZw?oc=5"
-    }
-   ],
-   "angle": "Langkah-langkah untuk menangani masalah jerebu dan meningkatkan kualiti udara.",
-   "keywords": [
-    "jerebu",
-    "udara",
-    "kualiti",
-    "langkah"
    ],
    "coverage": {
-    "from": "14/10/2026",
-    "to": "23/11/2026"
+    "from": "18/11/2026",
+    "to": "13/12/2026"
    },
-   "incidents": [
-    {
-     "summary": "Jerebu kembali atau bau asap dikesan di kawasan Klang.",
-     "date": "tidak dinyatakan",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Kosmo Online (23/11/2026)"
-     ]
-    },
-    {
-     "summary": "Klang dan Pasir Gudang kekal dalam keadaan tidak sihat akibat jerebu, dengan situasi stabil menjelang malam.",
-     "date": "08/11/2026",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Astro Awani (08/11/2026)"
-     ]
-    },
-    {
-     "summary": "IPU di Klang meningkat kepada 115, sementara Pasir Gudang turun kepada 106 setakat 4 petang.",
-     "date": "08/11/2026",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Astro Awani (08/11/2026)"
-     ]
-    },
-    {
-     "summary": "Klang dan Pasir Gudang merekodkan bacaan IPU tertinggi setakat 11 pagi.",
-     "date": "14/10/2026",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Astro Awani (14/10/2026)"
-     ]
-    },
-    {
-     "summary": "Klang dan Johan Setia di Selangor paling tidak sihat pada pagi itu.",
-     "date": "14/10/2026",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Berita Harian (14/10/2026)"
-     ]
-    }
-   ]
+   "locLevel": "umum"
   },
   {
-   "id": "isu-7d195f1a",
+   "id": "isu-07f996bd",
    "constituency": "P110 Klang",
-   "area": "Klang",
-   "title": "Insiden kontena terbalik di Klang",
-   "short": "Kontena, jalan",
-   "sector": "infra",
-   "ministry": "Kementerian Pengangkutan",
-   "momentum": 44,
-   "mentions24h": 0,
-   "mentions7d": 1,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 50,
-    "neutral": 40,
-    "positive": 10
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Kosmo Online",
-     "time": "19/11/2026",
-     "text": "[VIDEO] Kontena ‘letih’, terbaring tengah jalan di Klang",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQkltUVdvZWhleEFTNUtyaGg4R3JjaUlDeXNwdXBxeFBvQkdINzNoOTZUS0VvNGIwOWx5QWV2czN6R01NOTJtWDlJbkV1WklVTzJFaHBONFBrRmxsOUUydC02dWxjQWRIUDlCVWNsOVBxX25kOUpESHNhREtzcjd0VjJHcVVEMDZubkVzNmlVamtIZw?oc=5"
-    }
-   ],
-   "angle": "Langkah-langkah untuk mengelakkan insiden kontena terbalik di jalan raya.",
-   "keywords": [
-    "kontena",
-    "jalan",
-    "keselamatan",
-    "langkah"
-   ],
-   "coverage": {
-    "from": "19/11/2026",
-    "to": "19/11/2026"
-   },
-   "incidents": [
-    {
-     "summary": "Kontena terbalik dan terbaring di tengah jalan di Klang.",
-     "date": "tidak dinyatakan",
-     "status": "tidak dinyatakan",
-     "legal": false,
-     "sources": [
-      "Kosmo Online (19/11/2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "isu-e620da59",
-   "constituency": "P110 Klang",
-   "area": "Klang",
-   "title": "Keselamatan awam dan ketenteraman di Klang",
-   "short": "Keselamatan, awam",
+   "area": "Pelabuhan Klang",
+   "title": "Sindiket dadah gunakan Pelabuhan Klang untuk transit dadah",
+   "short": "Transit dadah",
    "sector": "keselamatan",
    "ministry": "Kementerian Dalam Negeri",
-   "momentum": 62,
+   "momentum": 49,
    "mentions24h": 0,
    "mentions7d": 3,
    "change24h": 0,
@@ -1680,9 +948,322 @@
     0
    ],
    "sentiment": {
-    "negative": 40,
-    "neutral": 50,
-    "positive": 10
+    "negative": 0,
+    "neutral": 0,
+    "positive": 100
+   },
+   "sources": {
+    "news": 67,
+    "social": 33,
+    "complaints": 0
+   },
+   "dewan": null,
+   "hansard": "Belum disemak",
+   "headlines": [
+    {
+     "source": "Facebook",
+     "time": "09/12/2026",
+     "text": "Malaysia Gazette. . Op Stenoloba: Sindiket Dadah Guna Pelabuhan Klang, Ada Kaitan Dengan Geng Devid Tumpas\n\nSindiket penyeludupan dadah yang menggunakan Pelabuhan Klang dekat sini sebagai laluan penghantaran dari Semenanjung Malaysia ke Sabah dan Sarawak berjaya ditumpaskan menerusi Op Stenoloba dengan rampasan dadah bernilai RM52.05 juta.\n\nVideo: Hafiz Zaharuddin\n\n#malaysiagazette #OpStenoloba",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaU1qOU5GTG43dEpkeFJyQ1BEN2JNZDZZSVY1Tkt6d1NvTTVxWXgzczdOWTZYSG9wUDlGdjU4dDNCUS1MSkVueXhIS21HX09qMzE5RkdoNjFkcUVmcHZnQThvaEhMT0JGeHNoV0VWemhPNUVzdEVobTNwTHdSMGRGcHFFVnRxUXcwRzF1bUJFZHZ0d053eDlRb091aFVPMnJsTGtjNGJsOWZJQi1pMWRtbFEtM2xtOXozRTdack5pSlpYcDI1RzZEWUVZallidDJPSU5RQXhZZjBTdWxRa2ZV?oc=5"
+    },
+    {
+     "source": "Buletin TV3",
+     "time": "09/12/2026",
+     "text": "Pelabuhan Klang jadi transit dadah RM52 juta ke Sabah, Sarawak",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcExLNWdid1BLRWxXSXg1LXBXcVZSTWNaNTNuZGpxX0JWN0V3Z1dOTkZId3VNRjVOeTBPdW41dnphMENzUVNqZElNZGMwejF5VUs5OFZpc0NHTm91dHZVbHVNYno0ZDhJT2l0YTdJenNkYlJDaEdxT0lXeGwycDJxVkxDUnE3dUlWaTZIVlRSTjNsTzNqOTMxVWlsOU0?oc=5"
+    },
+    {
+     "source": "Berita Harian",
+     "time": "08/12/2026",
+     "text": "Pelabuhan Klang jadi transit dadah RM52j ke Sabah, Sarawak",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYTBoMWRJYmk0bzBGcVVEYy1kdUgwWE5mMmhqXzJtekpaeXYtVFdFMjhFWmN0U0l1amxTb3dEQWlBU3ZsZXRFd2UwRVpnZF9ld0ZuTmRtZmxETkFCMW5EUDhmZDJBT09BZVcteTVHTk1WdVlHVGNlV0xhQmwySE1STTB5Mk9jYTVKS0tpdEJuSlFQTWhGbmNaZFBpbzhJeXRBWmtJUDRzcmpwbnlzcXVNYdIBtgFBVV95cUxPaHFlUThKalJBaXdnVzRiZm93UTF1a0ZGZzRCa1JJSHJqb2p4bmdyNUVUcklTVEhuZFJIS21sZ0lBcnFGZUVROVFHXzZyTWZIYTVnYlNyQTB4OG9VR095T0hOalk2X25fTndFLXR4V0h3RmlNX2hVR2VSWHVUcDBBdFRBLUZFbTc5dVQwd1czMFRjMjhQX05ZaFpnM1AyaHhZZ2lId1FzeE5kNGZpb2ExWkJzWWpWQQ?oc=5"
+    }
+   ],
+   "angle": "Langkah menangani sindiket dadah di Pelabuhan Klang",
+   "keywords": [
+    "dadah",
+    "pelabuhan klang",
+    "sindiket",
+    "operasi stenoloba",
+    "rampasan",
+    "transit"
+   ],
+   "incidents": [
+    {
+     "summary": "Sindiket penyeludupan dadah menggunakan Pelabuhan Klang sebagai laluan penghantaran dadah dari Semenanjung Malaysia ke Sabah dan Sarawak, bernilai RM52.05 juta, telah ditumpaskan menerusi Op Stenoloba.",
+     "date": "09/12/2026",
+     "status": "sindiket ditumpaskan, dadah dirampas",
+     "legal": true,
+     "sources": [
+      "Facebook (09/12/2026)",
+      "Buletin TV3 (09/12/2026)",
+      "Berita Harian (08/12/2026)"
+     ]
+    }
+   ],
+   "coverage": {
+    "from": "08/12/2026",
+    "to": "09/12/2026"
+   },
+   "locLevel": "tempat"
+  },
+  {
+   "id": "isu-afbe16bc",
+   "constituency": "P110 Klang",
+   "area": "Klang (lokasi umum, kerusi tepat belum dipastikan)",
+   "title": "Jalan rosak atau ditutup di kawasan Klang",
+   "short": "Jalan rosak",
+   "sector": "infra",
+   "ministry": "Kementerian Kerja Raya",
+   "momentum": 47,
+   "mentions24h": 0,
+   "mentions7d": 3,
+   "change24h": 0,
+   "trend7d": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sentiment": {
+    "negative": 100,
+    "neutral": 0,
+    "positive": 0
+   },
+   "sources": {
+    "news": 100,
+    "social": 0,
+    "complaints": 0
+   },
+   "dewan": null,
+   "hansard": "Belum disemak",
+   "headlines": [
+    {
+     "source": "Kosmo",
+     "time": "08/12/2026",
+     "text": "[VIDEO] ‘Klang Wonderland’ kembali lagi, penduduk tak lena tidur alih kereta",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUVKMmpRWFBSNnFaZUhaZkNVZFVmQURuYzBOb2ZNQWFFNDUwWmVqZVBaMjNJakVjUXhuV1hVNlg4bTVrM3ctSjVhcU1FRWtrRl9nSFA2enJPa2ZnYmxhYlMtd1pidEZPd0lwMmE3a2VKQmtaRndqV0E0OHBlZ3dHaGVKeDBWZlRiS18xSFZMUHBMeFlvUF9iT05Td0tEV29feGc4UnF0VlRrdGxG?oc=5"
+    },
+    {
+     "source": "Media Selangor",
+     "time": "04/12/2026",
+     "text": "Jalan Hulubalang 27, Klang ditutup hingga 31 Januari",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MTXlaYTJNRGJGd1ExNjBnVzhzM3pVX3BJV3RVb0VrTGhSZDJqT0xJaHFnRURzRnJCU1I4Z3R4Q3RDRHEzeWJWLVB1NDZ6VXY4Qk1HQnhR?oc=5"
+    },
+    {
+     "source": "Kosmo",
+     "time": "19/11/2026",
+     "text": "[VIDEO] Kontena ‘letih’, terbaring tengah jalan di Klang",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQkltUVdvZWhleEFTNUtyaGg4R3JjaUlDeXNwdXBxeFBvQkdINzNoOTZUS0VvNGIwOWx5QWV2czN6R01NOTJtWDlJbkV1WklVTzJFaHBONFBrRmxsOUUydC02dWxjQWRIUDlCVWNsOVBxX25kOUpESHNhREtzcjd0VjJHcVVEMDZubkVzNmlVamtIZw?oc=5"
+    }
+   ],
+   "angle": "Apakah langkah yang diambil untuk menangani masalah jalan rosak dan ditutup di kawasan Klang?",
+   "keywords": [
+    "jalan rosak",
+    "jalan ditutup",
+    "klang",
+    "infrastruktur"
+   ],
+   "incidents": [
+    {
+     "summary": "Penduduk di kawasan Klang menghadapi masalah tidur kerana perlu mengalihkan kereta akibat acara 'Klang Wonderland'.",
+     "date": "08/12/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Kosmo (08/12/2026)"
+     ]
+    },
+    {
+     "summary": "Jalan Hulubalang 27 di Klang ditutup hingga 31 Januari.",
+     "date": "04/12/2026",
+     "status": "ditutup hingga 31 Januari",
+     "legal": false,
+     "sources": [
+      "Media Selangor (04/12/2026)"
+     ]
+    },
+    {
+     "summary": "Kontena terbaring di tengah jalan di Klang menyebabkan gangguan lalu lintas.",
+     "date": "19/11/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Kosmo (19/11/2026)"
+     ]
+    }
+   ],
+   "coverage": {
+    "from": "19/11/2026",
+    "to": "08/12/2026"
+   },
+   "locLevel": "umum"
+  },
+  {
+   "id": "isu-687b0f49",
+   "constituency": "P110 Klang",
+   "area": "Klang (lokasi umum, kerusi tepat belum dipastikan)",
+   "title": "Jerebu meningkat di Klang, API tertinggi di negara",
+   "short": "Jerebu Klang",
+   "sector": "utiliti",
+   "ministry": "Kementerian Alam Sekitar dan Air",
+   "momentum": 42,
+   "mentions24h": 0,
+   "mentions7d": 2,
+   "change24h": 0,
+   "trend7d": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sentiment": {
+    "negative": 100,
+    "neutral": 0,
+    "positive": 0
+   },
+   "sources": {
+    "news": 100,
+    "social": 0,
+    "complaints": 0
+   },
+   "dewan": null,
+   "hansard": "Belum disemak",
+   "headlines": [
+    {
+     "source": "The Sun Malaysia",
+     "time": "05/12/2026",
+     "text": "Unhealthy API recorded in 34 areas nationwide, Klang highest",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLW9FcnJoMzFxNmR6Uktmb3E3R01TWnlnczYtWl8tblh4LVZiQzF3YmZXUU4ydDlyaWMzZE1jbUhMYmVaVFNDNFR1VzJ2eUYwa3YtaEFMalRReGRKSWFqeXU5RGFMRmJ2UzlvYTEzY2pnSmVOTWhZRVFyYmJMMkt0di1rUXNMdXFwWFg2bHRRZktkX212Ry1RV2FPS0xZR2dBLXFOOVNBcmhMR2daQ25GVg?oc=5"
+    },
+    {
+     "source": "Kosmo",
+     "time": "23/11/2026",
+     "text": "[VIDEO] Jerebu kembali atau bau asap apa di Klang?",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlo1U3pLQ2c3RHEzMmM4d0Z4V0gtMF9xbEhPcDctYXY3WWl1OGpDdlhyZGg1cFZFYU5CS1R0SlpmSFRoWmcxb2llZUR0OVhvNXVUYU5iZjZ4YUhweHdwN3EyaGJyWG9xaHB5VzdMMExLWGtZVGhCeFA3TXFPOXdpdDVpX0FfdV9CTS1WTA?oc=5"
+    }
+   ],
+   "angle": "Langkah menangani jerebu di Klang",
+   "keywords": [
+    "jerebu",
+    "pencemaran udara",
+    "api",
+    "klang"
+   ],
+   "incidents": [
+    {
+     "summary": "Jerebu meningkat di Klang, dengan API tertinggi di negara.",
+     "date": "tidak dinyatakan",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "The Sun Malaysia (05/12/2026)",
+      "Kosmo (23/11/2026)"
+     ]
+    }
+   ],
+   "coverage": {
+    "from": "23/11/2026",
+    "to": "05/12/2026"
+   },
+   "locLevel": "umum"
+  },
+  {
+   "id": "isu-6cf4fc44",
+   "constituency": "P110 Klang",
+   "area": "Klang (lokasi umum, kerusi tepat belum dipastikan)",
+   "title": "Dua sungai di Klang lepasi tahap bahaya, empat lokasi catat paras amaran",
+   "short": "Pencemaran sungai",
+   "sector": "utiliti",
+   "ministry": "Kementerian Alam Sekitar dan Air",
+   "momentum": 26,
+   "mentions24h": 0,
+   "mentions7d": 1,
+   "change24h": 0,
+   "trend7d": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sentiment": {
+    "negative": 100,
+    "neutral": 0,
+    "positive": 0
+   },
+   "sources": {
+    "news": 100,
+    "social": 0,
+    "complaints": 0
+   },
+   "dewan": null,
+   "hansard": "Belum disemak",
+   "headlines": [
+    {
+     "source": "Sinar Harian",
+     "time": "02/12/2026",
+     "text": "Dua sungai di Klang lepasi tahap bahaya, empat lokasi catat paras amaran",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWlkxXy1heDdRWVJMNU93RXFoa0J5UFNGaWVWS1c1ZzhGZ25oMnRma19wNy1fTWxsRU1vdm85T05CRXdrYUw3RkNFdzVvZVlNTkYydkw2UDRkNGZGYzcwRmpyOFpkdmwyREp5YXNuMTlyZ2tFNm5zZHEwNURxZVNIRUY0SHNoa3RSOERMcmJ0VTVnLXFQTGhVNHVFTVphM3laVXVLQ1RzRTRhRFJtUkVya0ZqVGJiek12LUVZOENwemx4Nm9XNy1haGNTY9IBXEFVX3lxTFA5T2J2bERJQmYxUGRHeGY3SEItRDkyYVM5UVROeWRFa1VZWi1nVUR4R3lmSEQtTGlKeFlVN0lZVTN2dmR6QTVqVnV0cmdhV0xUTllBd1V1cVN2akVv?oc=5"
+    }
+   ],
+   "angle": "Langkah menangani pencemaran sungai di Klang",
+   "keywords": [
+    "pencemaran",
+    "sungai",
+    "klang",
+    "tahap bahaya"
+   ],
+   "incidents": [
+    {
+     "summary": "Dua sungai di Klang lepasi tahap bahaya, empat lokasi catat paras amaran.",
+     "date": "02/12/2026",
+     "status": "tidak dinyatakan",
+     "legal": false,
+     "sources": [
+      "Sinar Harian (02/12/2026)"
+     ]
+    }
+   ],
+   "coverage": {
+    "from": "02/12/2026",
+    "to": "02/12/2026"
+   },
+   "locLevel": "umum"
+  },
+  {
+   "id": "isu-089230a7",
+   "constituency": "P110 Klang",
+   "area": "Klang (lokasi umum, kerusi tepat belum dipastikan)",
+   "title": "Rumah setingkat, butik pengantin dan kedai runcit terbakar di Klang",
+   "short": "Kebakaran melanda",
+   "sector": "keselamatan",
+   "ministry": "Kementerian Kesihatan",
+   "momentum": 44,
+   "mentions24h": 0,
+   "mentions7d": 1,
+   "change24h": 0,
+   "trend7d": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "sentiment": {
+    "negative": 100,
+    "neutral": 0,
+    "positive": 0
    },
    "sources": {
     "news": 100,
@@ -1694,129 +1275,110 @@
    "headlines": [
     {
      "source": "Berita Harian",
-     "time": "10/11/2026",
-     "text": "Polis kesan individu main mercun di persimpangan lampu isyarat di Klang",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeEQwRUFFSFAtU0hobEtxTWViY0RQaE84N3JtY3BrUU9ONTI0R2Z4MHFjSDNWOGthZC03NTBkU1UxY3hEM0U1LWhFSmNQY2Q4RUU5aWhYOGFVWUJiY0FUb2ZhbFd3cTFmb3k0VkE1Um5VeWVVMjNXU0VUazByWDA1V0Q4c01NcGZyN0RuYzJ6QUNCaFdxaHFPejZPZmlYbVJPYlpTNzlBZkpSMTc1WWFzVUVvTmVtYmlNejZYY05YUWlMcTDSAcgBQVVfeXFMT2RCRFQtWGZiMC1IYXMtTktaa05QRmtsalhFOFI3NTlKR3llVVhHajJTS3JBeFRkMEtocEY5NWZQdjRYOXRsS1Npanpwc0EzTTNpdldZZlRHNEVueWtqQ1VETW5fSjVVV1lSckRmZi03cFNNTjJDUDhpTE4xSDZ6aVZoRVJLbHktSHRtb181TlExRkJRWHFvZm03b2Z3dHEtZElfaVZhbUQweWJvSzVHZ3BoeXRkeFFrM2FTLWpFMUtqV0g3OWIxN2k?oc=5"
-    },
-    {
-     "source": "Harian Metro",
-     "time": "10/11/2026",
-     "text": "Polis cari individu main mercun secara berbahaya di Klang",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaGt1VURVNmg0RWplZkZQSEV1dzgzVUNaaTZXZ1VuUVIwWW56U0NnQXd4UE1qOWd1cW91TXJSU3ZJSGU4ck1pZ0lhTDZqNkhLRFNTMDVKQ3JZdC1JRFk1SDhfaFgxaWVMQ2daeDcxQ1hSem5EX3BTUnozU3ZkNVp1emlTbVlNU1V0UFk3bUhaa2V1eWNMUmItSVB5RXVoeTVlaTBZZnFxV1dUVDN30gGyAUFVX3lxTE16bXU4b3hwTENPUTVwR0dxNmF1WmR6T2dJVmRqYUJ6VTktbk5YZ3lvYVdJTXlIX09Xclhyc2NrUU5IMEdadWlpNnZXZFJ5aVlDUkt1NWZYMXI1UUJvTGFyNFR4NGZ6RkwyQy1Ic3ZWNEQtTFVSSG9UMFhnWVNoS1Q0bGd6SGh4bHhGSHJPY1o4Q0pzWkxtbEp6a2w0dDVJTWxxMU9peVVZczd0bWtDTndtRlE?oc=5"
-    },
-    {
-     "source": "MalaysiaGazette",
-     "time": "28/10/2026",
-     "text": "Tiga lelaki ditahan pecah masuk studio seni di Klang",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmdBcGIxRWliTnFvb202eE12ZGV0MVdsdk1GZ0VHejNxQUdrTlB1YnZnMFpIRURxM2ItYV9rME9SRzJDWkYyMk45RG14Y3hCaHJxZUhwLXRhbkt6Z21lYTdLWUFKMW9OdkRsdVQ3U0hBa0pCZUNVaDJRcnBJQmlyNlB4eTRhYUx6S3JSYUFnMkhyNDZNOVlJ?oc=5"
+     "time": "14/12/2026",
+     "text": "Rumah setingkat, butik pengantin dan kedai runcit terbakar di Klang",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOVdUUGNsSGJHR3NMSnJOV3dnSFNMZHdvS2c4RndBOHFCWm5NVVd1TkNfNm5hUDBTd0t2TWtYdVJlNkFEN3pxUjNkYU1XSVR0Q2JmSXdsS2RpdGQ1cHN3ZTJxeG12NFllbEVCWXlsUTdCOVpqYmtEZ21DX1BjU0VQOE9XYVI0Z09pbV8tYmE1OTFGMGhCTTdxVDcxRlUyNEdTb2h2WnJzSzY0NUlxSUhiamdIdExrclRPYjlEb9IBwgFBVV95cUxPYXdfS3FKS201LWJFTWRDQk1oZU5pZDM3R2c0aTN6YlN5Zm1jNW1VbzQxTHltUjBrcGtXbXZfX3hfdGZBS1VSaDB1RzZIdkZPakZjYmtKSWVoZTJTZmkySkpWamZrZXhIVXlycUh2X004ZVgzdFZrbzdQQkZiR1NjamFQNW1DU2Y5YmlsNFNWS19Zb0ZsVm5JZlYyWm9OT0k0eWtTYnJ3QUhCY2tJa0hfTXpIaEJvUlpVTDZ6bThuWEtXUQ?oc=5"
     }
    ],
-   "angle": "Langkah-langkah untuk meningkatkan keselamatan awam dan ketenteraman di kawasan Klang.",
+   "angle": "Apakah langkah yang diambil untuk menangani kebakaran di Klang?",
    "keywords": [
-    "keselamatan",
-    "awam",
-    "tenteram",
-    "langkah"
+    "kebakaran",
+    "rumah",
+    "butik",
+    "kedai",
+    "klang"
    ],
-   "coverage": {
-    "from": "28/10/2026",
-    "to": "10/11/2026"
-   },
    "incidents": [
     {
-     "summary": "Polis menyiasat individu yang memainkan mercun di persimpangan lampu isyarat di Klang.",
-     "date": "tidak dinyatakan",
-     "status": "dalam siasatan polis",
-     "legal": false,
-     "sources": [
-      "Berita Harian (10/11/2026)",
-      "Harian Metro (10/11/2026)"
-     ]
-    },
-    {
-     "summary": "Tiga lelaki ditahan atas tuduhan pecah masuk ke studio seni di Klang.",
-     "date": "28/10/2026",
-     "status": "individu ditahan",
-     "legal": true,
-     "sources": [
-      "MalaysiaGazette (28/10/2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "isu-ca1c195d",
-   "constituency": "P110 Klang",
-   "area": "Klang Wonderland",
-   "title": "Gangguan bunyi di Klang Wonderland",
-   "short": "Bunyi, gangguan",
-   "sector": "infra",
-   "ministry": "Kementerian Perumahan dan Kerajaan Tempatan",
-   "momentum": 40,
-   "mentions24h": 0,
-   "mentions7d": 1,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 30,
-    "neutral": 60,
-    "positive": 10
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Kosmo Online",
-     "time": "08/12/2026",
-     "text": "[VIDEO] ‘Klang Wonderland’ kembali lagi, penduduk tak lena tidur alih kereta",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUVKMmpRWFBSNnFaZUhaZkNVZFVmQURuYzBOb2ZNQWFFNDUwWmVqZVBaMjNJakVjUXhuV1hVNlg4bTVrM3ctSjVhcU1FRWtrRl9nSFA2enJPa2ZnYmxhYlMtd1pidEZPd0lwMmE3a2VKQmtaRndqV0E0OHBlZ3dHaGVKeDBWZlRiS18xSFZMUHBMeFlvUF9iT05Td0tEV29feGc4UnF0VlRrdGxG?oc=5"
-    }
-   ],
-   "angle": "Langkah-langkah untuk mengurangkan gangguan bunyi di kawasan perumahan.",
-   "keywords": [
-    "bunyi",
-    "gangguan",
-    "perumahan",
-    "langkah"
-   ],
-   "coverage": {
-    "from": "08/12/2026",
-    "to": "08/12/2026"
-   },
-   "incidents": [
-    {
-     "summary": "Penduduk di kawasan P110 Klang mengadu tentang gangguan bunyi yang disebabkan oleh acara 'Klang Wonderland'.",
-     "date": "tidak dinyatakan",
+     "summary": "Rumah setingkat, butik pengantin dan kedai runcit terbakar di Klang.",
+     "date": "14/12/2026",
      "status": "tidak dinyatakan",
      "legal": false,
      "sources": [
-      "Kosmo Online (08/12/2026)"
+      "Berita Harian (14/12/2026)"
      ]
     }
-   ]
+   ],
+   "coverage": {
+    "from": "14/12/2026",
+    "to": "14/12/2026"
+   },
+   "locLevel": "umum"
   },
   {
-   "id": "isu-10614ac7",
+   "id": "isu-8e275593",
    "constituency": "P110 Klang",
-   "area": "Klang",
-   "title": "Penutupan Jalan Hulubalang 27 di Klang",
-   "short": "Jalan, penutupan",
-   "sector": "infra",
-   "ministry": "Kementerian Kerja Raya",
-   "momentum": 38,
+   "area": "Klang (lokasi umum, kerusi tepat belum dipastikan)",
+   "title": "LIMAS semak dakwaan pengebumian warga asing di kubur lama Klang",
+   "short": "Pengebumian warga asing",
+   "sector": "kos",
+   "ministry": "Kementerian Dalam Negeri",
+   "momentum": 44,
+   "mentions24h": 0,
+   "mentions7d": 1,
+   "change24h": 0,
+   "trend7d": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "sentiment": {
+    "negative": 50,
+    "neutral": 50,
+    "positive": 0
+   },
+   "sources": {
+    "news": 100,
+    "social": 0,
+    "complaints": 0
+   },
+   "dewan": null,
+   "hansard": "Belum disemak",
+   "headlines": [
+    {
+     "source": "Sze Han | Sinar Harian",
+     "time": "14/12/2026",
+     "text": "LIMAS semak dakwaan pengebumian warga asing di kubur lama Klang",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOGZ3QmdXd25TUEVab09ybjFwNzlnQUxsbG11TnBiWlNkSXlYczE2MFlPN2NMYmNvNlhNZmx5NTBvamtVR1JmY2xZaGRRRnZMNXZFYXVEekltMWNBSERfc05GbzEySnFXVWxGMHZEWVFjT2FmbFFFbmpxWnItUi1yTnJmUXRBVTN4TVdPOHpxb1hsLXVKSEo4UEtzZGl4b2F1Z0l2ZHZ4R1IzOUx1YzByS2pDVkFxMXZpSkZpWnNwOXFObzdJNzNTdjBOWFlKTlQ0MVBV0gFcQVVfeXFMUFN0NjFiamNHT0p5NGVMekVrNERKQnlVc0lKWWtyeFZONnhaTXhWczVCTGtyOWthdVVYbVh1dWRPcjFFZGI1cGFFOVMtRExZemRVZDlrMklJNTRVMnQ?oc=5"
+    }
+   ],
+   "angle": "Apakah langkah yang diambil untuk mengesahkan dakwaan pengebumian warga asing di kubur lama Klang?",
+   "keywords": [
+    "pengebumian",
+    "warga asing",
+    "kubur lama",
+    "klang"
+   ],
+   "incidents": [
+    {
+     "summary": "LIMAS (Lembaga Islam Selangor) sedang menyiasat dakwaan mengenai pengebumian warga asing di kubur lama Klang.",
+     "date": "14/12/2026",
+     "status": "dalam siasatan",
+     "legal": false,
+     "sources": [
+      "Sze Han | Sinar Harian (14/12/2026)"
+     ]
+    }
+   ],
+   "coverage": {
+    "from": "14/12/2026",
+    "to": "14/12/2026"
+   },
+   "locLevel": "umum"
+  },
+  {
+   "id": "isu-5ab24dc1",
+   "constituency": "P110 Klang",
+   "area": "Pulau Indah",
+   "title": "65 liter petrol jualan haram disita di Pulau Indah",
+   "short": "Jenayah jualan",
+   "sector": "keselamatan",
+   "ministry": "Kementerian Dalam Negeri",
+   "momentum": 26,
    "mentions24h": 0,
    "mentions7d": 1,
    "change24h": 0,
@@ -1830,9 +1392,9 @@
     0
    ],
    "sentiment": {
-    "negative": 20,
-    "neutral": 70,
-    "positive": 10
+    "negative": 0,
+    "neutral": 0,
+    "positive": 100
    },
    "sources": {
     "news": 100,
@@ -1843,98 +1405,36 @@
    "hansard": "Belum disemak",
    "headlines": [
     {
-     "source": "Media Selangor",
-     "time": "04/12/2026",
-     "text": "Jalan Hulubalang 27, Klang ditutup hingga 31 Januari",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MTXlaYTJNRGJGd1ExNjBnVzhzM3pVX3BJV3RVb0VrTGhSZDJqT0xJaHFnRURzRnJCU1I4Z3R4Q3RDRHEzeWJWLVB1NDZ6VXY4Qk1HQnhR?oc=5"
+     "source": "MalaysiaGazette",
+     "time": "19/11/2026",
+     "text": "65 liter petrol jualan haram disita di Pulau Indah",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPem41UVJlVERvR1ZfU3RlOXJ2eTE4R3hDMGY4MWgxNjQyMWR3dVpTd3FLNUxJY1MwZVZxVVJ3ck5jZGxJUzB1TWhRRkd1dWdhb1NiRHptN2dnVnMwR185QzFlU0NTLUpJdl8ybThnb29zMElaY1h6a3BwQlJsVVpUOUlXMjR4eHlqTTVlNy1jVGtKblFC?oc=5"
     }
    ],
-   "angle": "Langkah-langkah untuk menangani penutupan jalan dan kesannya kepada penduduk.",
+   "angle": "Langkah menangani jualan haram petrol di kawasan tersebut",
    "keywords": [
-    "jalan",
-    "penutupan",
-    "kesan",
-    "langkah"
+    "jenayah",
+    "jualan haram",
+    "petrol",
+    "pulau indah",
+    "klang"
    ],
-   "coverage": {
-    "from": "04/12/2026",
-    "to": "04/12/2026"
-   },
    "incidents": [
     {
-     "summary": "Jalan Hulubalang 27 di Klang ditutup hingga 31 Januari.",
-     "date": "tidak dinyatakan",
-     "status": "dalam siasatan atau penutupan sementara",
+     "summary": "65 liter petrol jualan haram disita di Pulau Indah.",
+     "date": "19/11/2026",
+     "status": "tidak dinyatakan",
      "legal": false,
      "sources": [
-      "Media Selangor (04/12/2026)"
+      "MalaysiaGazette (19/11/2026)"
      ]
     }
-   ]
-  },
-  {
-   "id": "isu-0eaa3a6c",
-   "constituency": "P110 Klang",
-   "area": "Pelabuhan Klang",
-   "title": "Pembinaan lorong khas motosikal di Pelabuhan Klang",
-   "short": "Loreng, motosikal",
-   "sector": "infra",
-   "ministry": "Kementerian Pengangkutan",
-   "momentum": 36,
-   "mentions24h": 0,
-   "mentions7d": 1,
-   "change24h": 0,
-   "trend7d": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "sentiment": {
-    "negative": 10,
-    "neutral": 80,
-    "positive": 10
-   },
-   "sources": {
-    "news": 100,
-    "social": 0,
-    "complaints": 0
-   },
-   "dewan": null,
-   "hansard": "Belum disemak",
-   "headlines": [
-    {
-     "source": "Portal Berita RTM",
-     "time": "29/10/2026",
-     "text": "KKR kaji bina lorong khas motosikal di Pelabuhan Klang",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTmxqVkFyaEVucVctWUF1QU9ZQW1OaDRlYkRJbHFfTW1fNW9MR25DODVPRjBvRmhkOGd6SGFQTzdvSXBtZXd0Ul81QWQ3WEtkOFRoM3BGeGRtc2o1Qm5jMHlCcDlUWjc4Zk5veVlqREhyV2JiSGVJdldMV1Y4Y0FqaUpqVTZtWDg0NVZQdDlaODFYUENxNmk2MW5hbFdSc0kwUTh6TVB5WC05aENYLVFyejFLc2poNXpHY25iWTNrRXMwOHQzNFVra1Z3?oc=5"
-    }
-   ],
-   "angle": "Langkah-langkah untuk memperbaiki infrastruktur pengangkutan di pelabuhan.",
-   "keywords": [
-    "loreng",
-    "motosikal",
-    "infrastruktur",
-    "pengangkutan"
    ],
    "coverage": {
-    "from": "29/10/2026",
-    "to": "29/10/2026"
+    "from": "19/11/2026",
+    "to": "19/11/2026"
    },
-   "incidents": [
-    {
-     "summary": "KKR sedang mengkaji cadangan untuk membina lorong khas motosikal di Pelabuhan Klang.",
-     "date": "tidak dinyatakan",
-     "status": "dalam kajian",
-     "legal": false,
-     "sources": [
-      "Portal Berita RTM (29/10/2026)"
-     ]
-    }
-   ]
+   "locLevel": "tempat"
   }
  ]
 }
