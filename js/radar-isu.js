@@ -423,19 +423,31 @@
         ]
       : [...(issue.headlines || []).map((h, index) => `${index + 1}. ${h.text} (${h.source}, ${h.time})`), ""];
     const coverage = issue.coverage ? `Tempoh liputan berita: ${issue.coverage.from} hingga ${issue.coverage.to}.` : "";
-    const rules = type === "bertulis"
-      ? "Soalan bertulis boleh meminta beberapa maklumat atau data."
-      : "Soalan lisan mesti satu fokus sahaja dan padat.";
+    /* Satu menteri sahaja: bahagian pertama senarai kementerian, cth. "MENTERI PERALIHAN TENAGA DAN TRANSFORMASI AIR" */
+    const minister = String(issue.ministry || "").split(";")[0]
+      .replace(/\(.*?\)/g, "").replace(/\s+melalui\s+.*$/i, "").replace(/^Kementerian\s+/i, "MENTERI ").trim().toUpperCase();
+    const others = String(issue.ministry || "").split(";").slice(1).map((s) => s.trim()).filter(Boolean);
+    const focus = type === "bertulis"
+      ? "Setiap versi soalan bertulis boleh meminta beberapa maklumat atau data yang berkaitan, tetapi kekal pada satu isu."
+      : "Setiap versi soalan lisan mesti SATU fokus sahaja (satu perkara yang ditanya), tidak melebihi 40 patah perkataan.";
     return [
-      `Sediakan SATU draf ${label.toLowerCase()} sahaja berdasarkan maklumat di bawah.`,
-      "Jawab dengan draf soalan itu SAHAJA. Jangan beri analisis, jadual, semakan Hansard, versi lain atau penerangan.",
-      `Format: "${ybName || "[Nama YB]"} [${seatName}] minta MENTERI ... menyatakan ...". ${rules} Guna fakta di bawah sahaja.`,
+      `Sediakan TIGA versi ${label.toLowerCase()} untuk isu di bawah. Setiap versi mesti sudut yang berbeza.`,
+      "",
+      "Langkah 1 (jangan tulis dalam jawapan): semak Hansard dalam knowledge base untuk soalan atau jawapan menteri tentang isu ini di kawasan ini, termasuk oleh YB sendiri. Jangan ulang sudut yang sudah ditanya atau sudah dijawab. Jika knowledge base menyebut nama rasmi projek atau agensi, guna nama rasmi itu.",
+      "Langkah 2: tulis tiga versi soalan.",
+      "",
+      "Peraturan:",
+      `- Format: "${ybName || "[Nama YB]"} [${seatName}] minta ${minister || "MENTERI ..."} menyatakan ...".`,
+      `- Tujukan kepada ${minister || "satu menteri"} sahaja. Tanya hanya perkara di bawah bidang kementerian itu.` + (others.length ? ` Perkara di bawah ${others.join("; ")} jangan dimasukkan.` : ""),
+      `- ${focus}`,
+      "- Jangan masukkan angka, tarikh, paras air, nama projek atau butiran berita dalam soalan, kecuali ia disahkan oleh Hansard dalam knowledge base.",
+      "- Jangan nyatakan sesuatu sebagai cadangan, siap atau sedang dibina kecuali disahkan oleh Hansard.",
+      "- Jangan rujuk kes yang melibatkan tangkapan atau mahkamah secara langsung.",
+      "- Jawapan hanya: Versi 1, Versi 2, Versi 3 (soalan sahaja), kemudian satu baris \"Sumber Hansard:\" (fail dan tarikh, atau \"tiada\"). Tiada analisis, jadual, kiraan perkataan atau ulangan maklumat di bawah.",
       "",
       `Isu: ${issue.title}`,
-      `Kementerian berkaitan: ${issue.ministry}`,
-      issue.angle ? `Sudut dicadangkan: ${issue.angle}` : "",
       "",
-      "Maklumat daripada berita dalam talian (dikelaskan oleh AI, belum disahkan):",
+      "Maklumat daripada berita dalam talian (konteks sahaja, belum disahkan):",
       ...facts,
       coverage
     ].filter((line, index, all) => line !== "" || (index > 0 && all[index - 1] !== "")).join("\n").trim();
