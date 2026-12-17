@@ -144,7 +144,6 @@
     if (options && options.tier) badges.push(badge(tier.label, "tier-" + tier.id, tier.icon));
     if (issue.myArea) badges.push(badge("Kawasan anda", "badge-area", "i-pin"));
     if (issue.dewan) badges.push(badge(issue.dewan.label, "badge-dewan", "i-dewan"));
-    if (isRelatedToChat(issue)) badges.push(badge("Dari perbualan", "badge-chat", "i-chat"));
     return badges;
   }
 
@@ -433,7 +432,7 @@
     return [
       `Sediakan TIGA versi ${label.toLowerCase()} untuk isu di bawah. Setiap versi mesti sudut yang berbeza.`,
       "",
-      "Langkah 1 (jangan tulis dalam jawapan): semak Hansard dalam knowledge base untuk soalan atau jawapan menteri tentang isu ini di kawasan ini, termasuk oleh YB sendiri. Jangan ulang sudut yang sudah ditanya atau sudah dijawab. Jika Hansard menyebut nama rasmi pelan, projek, program atau agensi, WAJIB guna nama rasmi itu.",
+      "Langkah 1 (jangan tulis dalam jawapan): semak Hansard dalam knowledge base (Dewan Rakyat, Dewan Negara, Kamar Khas dan jawapan bertulis) untuk soalan atau jawapan menteri tentang isu ini di kawasan ini oleh SESIAPA SAHAJA: mana-mana Ahli Parlimen, Senator atau YB sendiri. Jangan ulang sudut yang sudah ditanya atau sudah dijawab oleh sesiapa pun. Jika Hansard menyebut nama rasmi pelan, projek, program atau agensi, WAJIB guna nama rasmi itu.",
       "Langkah 2: tulis tiga versi soalan.",
       "",
       "Peraturan:",
@@ -444,8 +443,11 @@
       "- Jangan nyatakan sesuatu sebagai cadangan, siap atau sedang dibina kecuali disahkan oleh Hansard.",
       "- Jangan rujuk kes yang melibatkan tangkapan atau mahkamah secara langsung.",
       "- Jangan mulakan dengan \"menyatakan apakah\". Terus kepada perkara yang ditanya, cth. \"menyatakan langkah ...\".",
-      "- Mulakan jawapan terus dengan \"Versi 1:\". Tiada ayat pengenalan, analisis, jadual atau kiraan perkataan.",
-      "- Selepas Versi 3, tulis \"Sumber Hansard:\" dan setiap fail pada baris sendiri: nama fail, tarikh, satu ayat ringkasan, pautan. Tandakan \"(perlu disahkan, lebih setahun)\" jika sumber lebih dari setahun. Jika YB pernah meminta jawapan bertulis berkaitan yang belum diterima, nyatakan pada baris sumber itu. Jika tiada rekod, tulis \"Sumber Hansard: tiada\".",
+      "- Jawapan mesti dalam bentuk ini SAHAJA, tiada perkataan lain:",
+      "  Versi 1: <soalan>",
+      "  Versi 2: <soalan>",
+      "  Versi 3: <soalan>",
+      "- JANGAN tulis: ayat pengenalan, label atau penerangan sudut, kiraan perkataan, senarai sumber, soalan tambahan, analisis isu, atau semakan pertindihan.",
       "",
       `Isu: ${issue.title}`,
       "",
@@ -573,7 +575,6 @@
       meta.append(document.createTextNode(`${tier.label} ${issue.momentum} · ${formatNumber(count(issue))} berita`));
       if (issue.dewan) meta.append(document.createTextNode(" · " + issue.dewan.label.split(" · ")[0]));
       button.append(top, meta);
-      if (related.length) button.append(badge("Dari perbualan", "badge-chat", "i-chat"));
       button.addEventListener("click", () => openIssue(issue.id));
       item.append(button);
       els.railList.append(item);
