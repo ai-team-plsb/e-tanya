@@ -970,3 +970,18 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .login-card .link-btn:hover { background: var(--primary); color: #fff; }
 .login-card .link-btn:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+/* Butang New Conversation portal, diletakkan atas butang yang sama dalam chat Quick.
+   Ia buka chat baharu dengan nama dan kawasan YB dihantar semula. */
+.et-newchat-btn {
+  position: absolute; top: 12px; right: 126px; z-index: 5;
+  width: 172px; height: 38px; padding: 0 10px;
+  display: flex; align-items: center; justify-content: flex-end; gap: 8px;
+  background: #fff; border: 0; border-radius: 8px;
+  color: #16191f; font: 500 15px/1 "Amazon Ember", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.et-newchat-btn svg { width: 20px; height: 20px; flex: none; color: #545b64; }
+.et-newchat-btn:hover { background: #f2f3f3; }
+.et-newchat-btn:focus-visible { outline: 2px solid #5a2fd6; outline-offset: 2px; }
+.et-newchat-btn:disabled { opacity: .6; cursor: progress; }

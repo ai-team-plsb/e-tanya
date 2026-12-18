@@ -234,6 +234,9 @@
       // Store MP context from Lambda response (if provided)
       if (result.mpName) sessionStorage.setItem("etanyaMpName", result.mpName);
       if (result.constituency) sessionStorage.setItem("etanyaConstituency", result.constituency);
+      /* Tiket untuk buka chat baharu tanpa log masuk semula (kekal sehingga tab ditutup) */
+      if (result.refreshToken) sessionStorage.setItem("etanyaTicket", result.refreshToken);
+      else sessionStorage.removeItem("etanyaTicket");
       
       window.location.assign("chat.html");
     } catch (error) {
