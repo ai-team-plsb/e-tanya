@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ms">
 <head>
   <meta charset="UTF-8">
@@ -67,7 +67,7 @@
         </button>
         <div class="mp-context" id="mp-context" aria-label="Konteks MP">
           <span class="context-label">Kawasan:</span>
-          <span id="constituency-name" class="constituency-value">—</span>
+          <span id="constituency-name" class="constituency-value">â€”</span>
         </div>
         <div class="user-menu">
           <button id="user-btn" class="user-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="user-pop">
@@ -105,7 +105,7 @@
         <section id="radar-view" class="insight-view" aria-labelledby="radar-title" hidden>
           <header class="insight-header">
             <div>
-              <p class="guide-eyebrow">Demo · Templat produksi</p>
+              <p class="guide-eyebrow">Demo Â· Templat produksi</p>
               <h2 id="radar-title" tabindex="-1">Isu Kawasan</h2>
               <p>Isu yang sedang naik dalam berita, media sosial dan aduan awam, dipadankan dengan urusan Dewan hari ini dan kawasan anda.</p>
             </div>
@@ -162,7 +162,7 @@
         <section id="dewan-view" class="insight-view" aria-labelledby="dewan-title" hidden>
           <header class="insight-header">
             <div>
-              <p class="guide-eyebrow">Demo simulasi · Dalam Dewan</p>
+              <p class="guide-eyebrow">Demo simulasi Â· Dalam Dewan</p>
               <h2 id="dewan-title" tabindex="-1">Soalan Tambahan</h2>
               <p>Mendengar jawapan Menteri, mengesan perkara yang tidak dijawab, dan menyediakan soalan tambahan sebelum YB perlu bangun.</p>
             </div>
@@ -422,7 +422,7 @@
 
   // Get MP context from sessionStorage (set by Lambda in login.html)
   const mpName = sessionStorage.getItem("etanyaMpName") || "YB Ahli Parlimen";
-  const mpConstituency = sessionStorage.getItem("etanyaConstituency") || "—";
+  const mpConstituency = sessionStorage.getItem("etanyaConstituency") || "â€”";
 
   /* Minta URL chat baharu daripada Lambda guna tiket log masuk (tanpa kata laluan) */
   const LOGIN_API = "https://klhjbosncgqt7cny7sya4pj5aq0mrhjz.lambda-url.ap-southeast-2.on.aws/";
@@ -436,6 +436,7 @@
         body: JSON.stringify({ action: "refresh", username: username.toLowerCase(), refreshToken: ticket })
       });
       const result = await response.json().catch(() => ({}));
+      if (response.ok && result.refreshToken) sessionStorage.setItem("etanyaTicket", result.refreshToken); // tiket diperbaharui 24 jam
       return response.ok && result.url ? result.url : "";
     } catch (error) {
       console.error(error);
@@ -466,7 +467,6 @@
     quickChatExperience = null;
     chatContainer.replaceChildren();
     await initializeChat(url);
-    chatContainer.append(newChatButton);
     newChatButton.disabled = false;
     restarting = false;
   }
@@ -490,7 +490,6 @@
     document.getElementById("constituency-name").textContent = mpConstituency;
     workspace.hidden = false;
     await initializeChat(url);
-    chatContainer.append(newChatButton);
   })();
 
   let quickChatExperience = null;
@@ -725,7 +724,7 @@
   function deleteSavedDraft(draftId) {
     const draft = savedDrafts.find((item) => item.id === draftId);
     if (currentDraftId === draftId && hasUnsavedDraftChanges()) return;
-    if (!draft || !window.confirm("Padam draf “" + draft.title + "”?")) return;
+    if (!draft || !window.confirm("Padam draf â€œ" + draft.title + "â€?")) return;
 
     const nextDrafts = savedDrafts.filter((item) => item.id !== draftId);
     if (!persistSavedDrafts(nextDrafts)) return;
@@ -836,27 +835,27 @@
       [
         "Rekod dan jawapan terdahulu",
         "Semak bagaimana isu ini pernah dibangkitkan di Parlimen: " + queryContext + ". Jika ada rekod, ringkaskan jawapan kerajaan yang berkaitan.",
-        "Cari rekod terdahulu berkaitan: “" + queryPreview + "”"
+        "Cari rekod terdahulu berkaitan: â€œ" + queryPreview + "â€"
       ],
       [
         "Rangka soalan Parlimen",
         "Berdasarkan isu ini: " + queryContext + ", sediakan beberapa versi soalan Parlimen dengan sudut yang berbeza. Gunakan butiran yang telah saya berikan dan tanya hanya jika maklumat penting masih tiada.",
-        "Bina draf soalan daripada isu: “" + queryPreview + "”"
+        "Bina draf soalan daripada isu: â€œ" + queryPreview + "â€"
       ],
       [
         "Fokus kawasan saya",
         "Berdasarkan isu ini: " + queryContext + ", bantu saya melihat kesan atau tindakan berkaitan kawasan saya. Gunakan kawasan yang telah saya sebut; jika belum, tanya kawasan saya terlebih dahulu.",
-        "Teliti kaitan isu dengan kawasan bagi: “" + queryPreview + "”"
+        "Teliti kaitan isu dengan kawasan bagi: â€œ" + queryPreview + "â€"
       ],
       [
         "Pelaksanaan dan hasil",
         "Bagi isu ini: " + queryContext + ", bantu saya meneliti status pelaksanaan, hasil yang boleh diukur dan cara kemajuan dipantau.",
-        "Semak pelaksanaan isu: “" + queryPreview + "”"
+        "Semak pelaksanaan isu: â€œ" + queryPreview + "â€"
       ],
       [
         "Soalan susulan",
         "Berdasarkan isu ini dan konteks perbualan: " + queryContext + ", cadangkan soalan susulan yang menguji komitmen, garis masa atau tindakan seterusnya tanpa mengulang perkara yang telah dibincangkan.",
-        "Sediakan langkah susulan untuk isu: “" + queryPreview + "”"
+        "Sediakan langkah susulan untuk isu: â€œ" + queryPreview + "â€"
       ]
     ].forEach(([title, prompt]) => createSuggestion(title, prompt));
   }
@@ -948,7 +947,7 @@
     const disclaimer = document.createElement("div");
     disclaimer.className = "ai-disclaimer";
     disclaimer.innerHTML = `
-      <strong>⚠️ Amaran Penting:</strong> Jawapan ini adalah draf bantuan AI sahaja. 
+      <strong>âš ï¸ Amaran Penting:</strong> Jawapan ini adalah draf bantuan AI sahaja. 
       Sebarang soalan yang anda sediakan perlu diubahsuai untuk memastikan ia berlainan 
       daripada soalan MP lain dan mematuhi peraturan Parlimen. 
       Tanggungjawab akhir untuk ketelitian dan ketepatan adalah kepada anda.
@@ -972,7 +971,7 @@
       const duplicateCheck = await detectDuplicateQuestion(prompt, 0.9);
       if (duplicateCheck.isDuplicate) {
         // Show warning but allow sending
-        const warning = `⚠️ Amaran: Soalan yang hampir serupa (${duplicateCheck.similarity}% sama) telah disediakan oleh ${duplicateCheck.matchedQuestion.mpName} untuk ${duplicateCheck.matchedQuestion.topic}. Sila ubahsuai untuk memastikan soalan anda berlainan.`;
+        const warning = `âš ï¸ Amaran: Soalan yang hampir serupa (${duplicateCheck.similarity}% sama) telah disediakan oleh ${duplicateCheck.matchedQuestion.mpName} untuk ${duplicateCheck.matchedQuestion.topic}. Sila ubahsuai untuk memastikan soalan anda berlainan.`;
         showToast(warning);
         setTimeout(() => {
           const msgEl = document.createElement("p");

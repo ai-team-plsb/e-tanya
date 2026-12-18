@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    e-Tanya - login + ruang kerja chat
    Rujukan visual: mockup e-Tanya (navy, emas, biru lembut)
    ========================================================================== */
@@ -974,11 +974,11 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* Butang New Conversation portal, diletakkan atas butang yang sama dalam chat Quick.
    Ia buka chat baharu dengan nama dan kawasan YB dihantar semula. */
 .et-newchat-btn {
-  position: absolute; top: 12px; right: 126px; z-index: 5;
-  width: 172px; height: 38px; padding: 0 10px;
+  position: absolute; top: 12px; right: 108px; z-index: 5;
+  width: 182px; height: 38px; padding: 0 6px; white-space: nowrap;
   display: flex; align-items: center; justify-content: flex-end; gap: 8px;
   background: #fff; border: 0; border-radius: 8px;
-  color: #16191f; font: 500 15px/1 "Amazon Ember", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #16191f; font: 500 14px/1 "Amazon Ember", system-ui, -apple-system, "Segoe UI", sans-serif;
   cursor: pointer;
 }
 .et-newchat-btn svg { width: 20px; height: 20px; flex: none; color: #545b64; }

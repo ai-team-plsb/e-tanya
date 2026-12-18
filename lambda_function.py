@@ -1,4 +1,4 @@
-import json
+﻿import json
 import os
 import boto3
 from difflib import SequenceMatcher
@@ -263,6 +263,38 @@ def _q_date(q):
         return ""
 
 
+COGNITO_POOL_ID = os.environ.get("COGNITO_POOL_ID", "")
+_cognito = None
+
+
+def get_profile(args):
+    """Kenal pasti MP daripada e-mel atau nama pengguna Quick (cth. mpb7051d@etanya.invalid
+    atau etanya-mp-quick-identity/etanya-mpb7051d). Pulangkan nama dan kawasan daripada Cognito."""
+    global _cognito
+    raw = " ".join(str(args.get(k) or "") for k in ("identity", "email", "userName")).lower()
+    m = re.search(r"(?:etanya-)?(mp[0-9a-z]{3,})(?:@etanya\.invalid)?", raw)
+    mp_id = m.group(1) if m else ""
+    if not mp_id or not COGNITO_POOL_ID:
+        return {"status": "not_found", "message": "Profil tidak dijumpai. Minta YB nyatakan nama dan kawasan."}
+    _cognito = _cognito or boto3.client("cognito-idp", region_name="ap-southeast-2")
+    token = None
+    while True:
+        kw = {"UserPoolId": COGNITO_POOL_ID, "Limit": 60}
+        if token:
+            kw["PaginationToken"] = token
+        page = _cognito.list_users(**kw)
+        for u in page.get("Users", []):
+            a = {x["Name"]: x["Value"] for x in u.get("Attributes", [])}
+            if a.get("custom:mp_id", "").lower() == mp_id:
+                name, seat = a.get("custom:mp_name", ""), a.get("custom:constituency", "")
+                return {"status": "ok", "mpName": name, "constituency": seat, "mpId": mp_id,
+                        "message": f"Pengguna ini ialah {name}, kawasan {seat}. Jangan tanya nama atau kawasan lagi."}
+        token = page.get("PaginationToken")
+        if not token:
+            break
+    return {"status": "not_found", "message": "Profil tidak dijumpai. Minta YB nyatakan nama dan kawasan."}
+
+
 def list_my_questions(args):
     """Senarai soalan yang dihantar oleh SATU MP, ikut julat tarikh (YYYY-MM-DD, waktu Malaysia)."""
     who = _norm_name(args.get("mpName"))
@@ -343,6 +375,23 @@ MCP_TOOLS = [
                         "destructiveHint": False, "idempotentHint": False, "openWorldHint": False},
     },
     {
+        "name": "getProfile",
+        "title": "Kenal pasti Ahli Parlimen",
+        "description": ("Panggil pada permulaan SETIAP perbualan baharu, sebelum menjawab. Beri e-mel atau nama "
+                        "pengguna Quick bagi pengguna semasa (contoh mpb7051d@etanya.invalid). Memulangkan nama "
+                        "penuh dan kawasan Parlimen Ahli. Jika status ok, guna maklumat itu dan jangan tanya "
+                        "nama atau kawasan Ahli."),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "identity": {"type": "string", "description": "E-mel atau nama pengguna Quick pengguna semasa."},
+            },
+            "required": ["identity"],
+        },
+        "annotations": {"title": "Kenal pasti Ahli Parlimen", "readOnlyHint": True,
+                        "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
+    },
+    {
         "name": "listMyQuestions",
         "title": "Senarai soalan yang telah dihantar",
         "description": ("Senaraikan soalan yang telah dihantar oleh Ahli Parlimen yang sedang log masuk, ikut "
@@ -386,8 +435,8 @@ def _mcp_dispatch(msg):
             requested = params.get("protocolVersion")
             result = {
                 "protocolVersion": requested if requested in MCP_PROTOCOL_VERSIONS else MCP_PROTOCOL_VERSIONS[0],
-                "capabilities": {"tools": {"listChanged": False}},
-                "serverInfo": {"name": "etanya-soalan", "version": "1.0.0"},
+                "capabilities": {"tools": {"listChanged": True}},
+                "serverInfo": {"name": "etanya-soalan", "version": "1.1.0"},
                 "instructions": "Alat untuk menyemak pertindihan dan menghantar soalan Parlimen e-Tanya.",
             }
         elif method == "ping":
@@ -396,6 +445,12 @@ def _mcp_dispatch(msg):
             result = {"tools": MCP_TOOLS}
         elif method == "tools/call":
             name = params.get("name")
+            if name == "getProfile":
+                data = get_profile(params.get("arguments") or {})
+                print(json.dumps({"mcp_tool": name, "status": data["status"]}))
+                return {"jsonrpc": "2.0", "id": mid, "result": {
+                    "content": [{"type": "text", "text": data["message"] + "\n" + json.dumps(data, ensure_ascii=False)}],
+                    "structuredContent": data, "isError": False}}
             if name == "listMyQuestions":
                 data = list_my_questions(params.get("arguments") or {})
                 print(json.dumps({"mcp_tool": name, "status": data["status"], "count": data["count"]}))
