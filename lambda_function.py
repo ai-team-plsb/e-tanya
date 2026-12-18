@@ -447,7 +447,8 @@ def _mcp_dispatch(msg):
             name = params.get("name")
             if name == "getProfile":
                 data = get_profile(params.get("arguments") or {})
-                print(json.dumps({"mcp_tool": name, "status": data["status"]}))
+                print(json.dumps({"mcp_tool": name, "status": data["status"],
+                                  "identity": str((params.get("arguments") or {}).get("identity", ""))[:80]}))
                 return {"jsonrpc": "2.0", "id": mid, "result": {
                     "content": [{"type": "text", "text": data["message"] + "\n" + json.dumps(data, ensure_ascii=False)}],
                     "structuredContent": data, "isError": False}}
