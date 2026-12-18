@@ -2,9 +2,12 @@ import json
 import os
 import boto3
 from difflib import SequenceMatcher
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
 import uuid
 import base64
+import re
+
+MYT = timezone(timedelta(hours=8))
 
 qs = boto3.client("quicksight", region_name="ap-southeast-2")
 s3 = boto3.client("s3", region_name="ap-southeast-2")
@@ -102,6 +105,9 @@ def save_question_to_s3(question_data, existing_questions):
     try:
         question_data["id"] = str(uuid.uuid4())
         question_data["timestamp"] = datetime.utcnow().isoformat()
+        now_myt = datetime.now(MYT)
+        question_data["dateMYT"] = now_myt.strftime("%Y-%m-%d")      # tarikh hantar, waktu Malaysia
+        question_data["timeMYT"] = now_myt.strftime("%H:%M")
         
         existing_questions.append(question_data)
         
@@ -239,6 +245,49 @@ def evaluate_question(args, save):
                    question_id=question_data["id"])
 
 
+def _norm_name(s):
+    """Nama MP sebagai ID: huruf kecil, tanpa gelaran YB/Tuan/Puan/Dato' dan tanda baca."""
+    s = re.sub(r"[^a-z0-9/ ]", " ", str(s or "").lower())
+    s = re.sub(r"\b(yb|yang berhormat|tuan|puan|hajah|haji|dato|datuk|datin|seri|sri|dr|ir)\b", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _q_date(q):
+    """Tarikh hantar (waktu Malaysia). Rekod lama tanpa dateMYT dikira daripada timestamp UTC."""
+    if q.get("dateMYT"):
+        return q["dateMYT"]
+    try:
+        return (datetime.fromisoformat(q["timestamp"]).replace(tzinfo=timezone.utc).astimezone(MYT)
+                .strftime("%Y-%m-%d"))
+    except Exception:
+        return ""
+
+
+def list_my_questions(args):
+    """Senarai soalan yang dihantar oleh SATU MP, ikut julat tarikh (YYYY-MM-DD, waktu Malaysia)."""
+    who = _norm_name(args.get("mpName"))
+    if not who:
+        return {"status": "error", "count": 0, "questions": [], "message": "Nama Ahli Parlimen diperlukan."}
+    today = datetime.now(MYT).strftime("%Y-%m-%d")
+    d_from = str(args.get("dateFrom") or "0000-01-01").strip()[:10]
+    d_to = str(args.get("dateTo") or today).strip()[:10]
+    rows = []
+    for q in load_questions_from_s3():
+        if _norm_name(q.get("mpName")) != who:
+            continue
+        d = _q_date(q)
+        if d and d_from <= d <= d_to:
+            rows.append({"date": d, "time": q.get("timeMYT", ""), "type": q.get("type", ""),
+                         "question": q.get("question", ""), "questionId": q.get("id", "")})
+    rows.sort(key=lambda r: (r["date"], r["time"]), reverse=True)
+    if rows:
+        msg = f"{len(rows)} soalan dijumpai dari {d_from} hingga {d_to} (hari ini {today})."
+    else:
+        msg = f"Tiada soalan direkodkan bagi tempoh {d_from} hingga {d_to} (hari ini {today})."
+    return {"status": "ok", "count": len(rows), "dateFrom": d_from, "dateTo": d_to, "today": today,
+            "questions": rows, "message": msg}
+
+
 def handle_agent_submit(body):
     """REST route POST /submit-question (OpenAPI action)."""
     result = evaluate_question(body, save=True)
@@ -293,6 +342,26 @@ MCP_TOOLS = [
         "annotations": {"title": "Hantar soalan Parlimen", "readOnlyHint": False,
                         "destructiveHint": False, "idempotentHint": False, "openWorldHint": False},
     },
+    {
+        "name": "listMyQuestions",
+        "title": "Senarai soalan yang telah dihantar",
+        "description": ("Senaraikan soalan yang telah dihantar oleh Ahli Parlimen yang sedang log masuk, ikut "
+                        "tarikh hantar (waktu Malaysia). Guna apabila Ahli bertanya soalan apa yang dihantar "
+                        "pada tarikh tertentu, semalam, minggu lepas dan sebagainya. Tukar tarikh relatif "
+                        "kepada YYYY-MM-DD berdasarkan medan 'today' dalam jawapan atau tarikh semasa. "
+                        "Untuk satu hari, beri dateFrom dan dateTo yang sama."),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "mpName": {"type": "string", "description": "Nama penuh Ahli Parlimen daripada konteks log masuk."},
+                "dateFrom": {"type": "string", "description": "Tarikh mula, YYYY-MM-DD (waktu Malaysia)."},
+                "dateTo": {"type": "string", "description": "Tarikh akhir, YYYY-MM-DD (waktu Malaysia)."},
+            },
+            "required": ["mpName"],
+        },
+        "annotations": {"title": "Senarai soalan yang telah dihantar", "readOnlyHint": True,
+                        "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
+    },
 ]
 
 
@@ -327,6 +396,14 @@ def _mcp_dispatch(msg):
             result = {"tools": MCP_TOOLS}
         elif method == "tools/call":
             name = params.get("name")
+            if name == "listMyQuestions":
+                data = list_my_questions(params.get("arguments") or {})
+                print(json.dumps({"mcp_tool": name, "status": data["status"], "count": data["count"]}))
+                return {"jsonrpc": "2.0", "id": mid, "result": {
+                    "content": [{"type": "text", "text": data["message"] + "\n" + json.dumps(data, ensure_ascii=False)}],
+                    "structuredContent": data,
+                    "isError": data["status"] == "error",
+                }}
             if name not in ("checkQuestion", "submitQuestion"):
                 return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32602, "message": f"Unknown tool: {name}"}}
             data = evaluate_question(params.get("arguments") or {}, save=(name == "submitQuestion"))
