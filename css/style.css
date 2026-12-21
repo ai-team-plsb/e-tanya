@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    e-Tanya - login + ruang kerja chat
    Rujukan visual: mockup e-Tanya (navy, emas, biru lembut)
    ========================================================================== */
@@ -985,3 +985,24 @@ ul { margin: 0; padding: 0; list-style: none; }
 .et-newchat-btn:hover { background: #f2f3f3; }
 .et-newchat-btn:focus-visible { outline: 2px solid #5a2fd6; outline-offset: 2px; }
 .et-newchat-btn:disabled { opacity: .6; cursor: progress; }
+
+/* Lupa Kata Laluan (kiri) dan Daftar Akaun Baharu (kanan) sebaris, lebih kecil */
+.login-card .link-row { display: flex; gap: 10px; margin-top: 12px; }
+.login-card .link-row .link-btn { flex: 1; margin: 0; height: 38px; font-size: .86rem; }
+
+/* Halaman log masuk muat satu skrin: kemaskan jarak bila skrin rendah */
+@media (min-width: 641px) and (max-height: 820px) {
+  .login { height: 100vh; height: 100dvh; min-height: 0; }
+  .login-top { padding-top: 14px; }
+  .login-main { padding-top: 8px; padding-bottom: 10px; gap: 12px; }
+  .login-copy h1 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); }
+  .gold-rule { margin: 10px 0 8px; }
+  .login-copy p { font-size: .95rem; }
+  .login-card { padding: 18px 24px; }
+  .login-card .intro { margin: 4px 0 12px; }
+  .login-card form, .login-card .field { gap: 10px; }
+  .login-card input { height: 42px; }
+  .btn-primary { height: 44px; }
+  .member-shortcut { padding-top: 8px; padding-bottom: 8px; }
+  .login-foot { padding: 8px 20px; }
+}

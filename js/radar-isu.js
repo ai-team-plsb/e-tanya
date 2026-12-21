@@ -1,4 +1,4 @@
-﻿/* Radar Isu (demo)
+/* Radar Isu (demo)
    Membaca isu daripada data/radar-isu.json (dijana daripada berita dalam talian). Untuk produksi, tukar DATA_URL
    kepada titik akhir API yang memulangkan JSON dengan bentuk yang sama. */
 (function () {
@@ -398,63 +398,9 @@
   }
 
   function buildQuestionPrompt(issue, type) {
-    const label = type === "bertulis" ? "Soalan bertulis" : "Soalan lisan";
-    const mpName = sessionStorage.getItem("etanyaMpName") || "";
-    /* Nama kawasan tanpa kod, ikut format kertas aturan urusan: "Nama YB [Klang]" */
-    const seatName = String(issue.constituency || "").replace(/^P\.?\s*\d+\s*/i, "").trim();
-    const ybName = mpName.replace(/^YB\s+/i, "").trim();
-    const items = issue.incidents || [];
-    const section = (category, heading) => {
-      const list = items.filter((item) => (item.category || "kejadian") === category);
-      if (!list.length) return [];
-      return [heading, ...list.map((item, index) => {
-        const when = category === "kejadian" && item.date && item.date !== "tidak dinyatakan" ? ` Tarikh: ${item.date}.` : "";
-        const status = category === "kejadian" && item.status && item.status !== "tidak dinyatakan" ? ` Status: ${item.status}.` : "";
-        const legal = item.legal ? " (Melibatkan tangkapan atau kes mahkamah.)" : "";
-        return `${index + 1}. ${item.summary}${when}${status}${legal} Sumber: ${item.sources.join(", ")}.`;
-      }), ""];
-    };
-    const facts = items.length
-      ? [
-          ...section("kejadian", "Kejadian:"),
-          ...section("perkembangan", "Perkembangan (status projek, peruntukan, kenyataan agensi):"),
-          ...section("kenyataan_yb", "Kenyataan YB sendiri sebelum ini (bukan kejadian baharu):")
-        ]
-      : [...(issue.headlines || []).map((h, index) => `${index + 1}. ${h.text} (${h.source}, ${h.time})`), ""];
-    const coverage = issue.coverage ? `Tempoh liputan berita: ${issue.coverage.from} hingga ${issue.coverage.to}.` : "";
-    /* Satu menteri sahaja: bahagian pertama senarai kementerian, cth. "MENTERI PERALIHAN TENAGA DAN TRANSFORMASI AIR" */
-    const minister = String(issue.ministry || "").split(";")[0]
-      .replace(/\(.*?\)/g, "").replace(/\s+melalui\s+.*$/i, "").replace(/^Kementerian\s+/i, "MENTERI ").trim().toUpperCase();
-    const others = String(issue.ministry || "").split(";").slice(1).map((s) => s.trim()).filter(Boolean);
-    const focus = type === "bertulis"
-      ? "Setiap versi soalan bertulis boleh meminta beberapa maklumat atau data yang berkaitan, tetapi kekal pada satu isu."
-      : "Setiap versi soalan lisan mesti SATU fokus sahaja: satu perkara yang ditanya. Jangan gabungkan dua permintaan dengan \"serta\", \"dan juga\" atau \"termasuk\". Maksimum 40 patah perkataan, dikira bermula dari perkataan \"menyatakan\" hingga akhir soalan.";
-    return [
-      `Sediakan TIGA versi ${label.toLowerCase()} untuk isu di bawah. Setiap versi mesti sudut yang berbeza.`,
-      "",
-      "Langkah 1 (jangan tulis dalam jawapan): semak Hansard dalam knowledge base (Dewan Rakyat, Dewan Negara, Kamar Khas dan jawapan bertulis) untuk soalan atau jawapan menteri tentang isu ini di kawasan ini oleh SESIAPA SAHAJA: mana-mana Ahli Parlimen, Senator atau YB sendiri. Jangan ulang sudut yang sudah ditanya atau sudah dijawab oleh sesiapa pun. Jika Hansard menyebut nama rasmi pelan, projek, program atau agensi, WAJIB guna nama rasmi itu.",
-      "Langkah 2: tulis tiga versi soalan.",
-      "",
-      "Peraturan:",
-      `- Format: "${ybName || "[Nama YB]"} [${seatName}] minta ${minister || "MENTERI ..."} menyatakan ...".`,
-      `- Tujukan kepada ${minister || "satu menteri"} sahaja. Tanya hanya perkara di bawah bidang kementerian itu.` + (others.length ? ` Perkara di bawah ${others.join("; ")} jangan dimasukkan.` : ""),
-      `- ${focus}`,
-      "- Jangan masukkan angka, tarikh, paras air, nama projek atau butiran berita dalam soalan, kecuali ia disahkan oleh Hansard dalam knowledge base.",
-      "- Jangan nyatakan sesuatu sebagai cadangan, siap atau sedang dibina kecuali disahkan oleh Hansard.",
-      "- Jangan rujuk kes yang melibatkan tangkapan atau mahkamah secara langsung.",
-      "- Jangan mulakan dengan \"menyatakan apakah\". Terus kepada perkara yang ditanya, cth. \"menyatakan langkah ...\".",
-      "- Jawapan mesti dalam bentuk ini SAHAJA, tiada perkataan lain:",
-      "  Versi 1: <soalan>",
-      "  Versi 2: <soalan>",
-      "  Versi 3: <soalan>",
-      "- JANGAN tulis: ayat pengenalan, label atau penerangan sudut, kiraan perkataan, senarai sumber, soalan tambahan, analisis isu, atau semakan pertindihan.",
-      "",
-      `Isu: ${issue.title}`,
-      "",
-      "Maklumat daripada berita dalam talian (konteks sahaja, belum disahkan):",
-      ...facts,
-      coverage
-    ].filter((line, index, all) => line !== "" || (index > 0 && all[index - 1] !== "")).join("\n").trim();
+    /* Ringkas, sama macam YB taip sendiri: agent beri soalan sahaja, tanpa analisis panjang. */
+    const jenis = type === "bertulis" ? "soalan bukan lisan" : "soalan lisan";
+    return `Sila janakan ${jenis} mengenai isu ${issue.title}. Jawab terus Versi 1, Versi 2 dan Versi 3 sahaja, tanpa sebarang penerangan.`;
   }
 
   function buildBriefPrompt(issue) {
