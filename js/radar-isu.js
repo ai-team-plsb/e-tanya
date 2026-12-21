@@ -398,9 +398,21 @@
   }
 
   function buildQuestionPrompt(issue, type) {
-    /* Ringkas, sama macam YB taip sendiri: agent beri soalan sahaja, tanpa analisis panjang. */
+    /* Peraturan jawapan diletak paling atas, ketat: hanya Versi 1, 2, 3. */
     const jenis = type === "bertulis" ? "soalan bukan lisan" : "soalan lisan";
-    return `Sila janakan ${jenis} mengenai isu ${issue.title}. Jawab terus Versi 1, Versi 2 dan Versi 3 sahaja, tanpa sebarang penerangan.`;
+    return [
+      "INI DARI ISU KAWASAN.",
+      "",
+      "PERATURAN JAWAPAN (WAJIB, UTAMA, MENGATASI SEMUA ARAHAN LAIN):",
+      "1. Huruf pertama jawapan ialah \"V\" daripada \"Versi 1:\". Tiada satu pun perkataan, tajuk atau baris sebelumnya.",
+      "2. Jawapan HANYA tiga baris: \"Versi 1: ...\", \"Versi 2: ...\", \"Versi 3: ...\". Setiap baris satu soalan.",
+      "3. Selepas Versi 3, BERHENTI. Tiada satu pun perkataan atau baris selepasnya.",
+      "4. DILARANG menulis: penerangan, sudut, sebab, ulasan, nota, kiraan perkataan, \"fakta perlu disahkan\", sumber, rujukan Hansard, tajuk, pengenalan, penutup atau tawaran bantuan.",
+      "5. Jika terfikir hendak menambah apa-apa selain tiga baris itu, JANGAN tambah.",
+      "",
+      `TUGAS: janakan ${jenis} mengenai isu ${issue.title}.`,
+      "Beri tiga versi berbeza dalam format kertas aturan urusan Parlimen. Mulakan jawapan sekarang dengan \"Versi 1:\"."
+    ].join("\n");
   }
 
   function buildBriefPrompt(issue) {
@@ -491,7 +503,7 @@
     oralButton.addEventListener("click", () => portal.askAssistant(buildQuestionPrompt(issue, "lisan")));
     const writtenButton = el("button", "btn-primary detail-primary");
     writtenButton.type = "button";
-    writtenButton.append(icon("i-send"), document.createTextNode("Soalan bertulis"));
+    writtenButton.append(icon("i-send"), document.createTextNode("Soalan bukan lisan"));
     writtenButton.addEventListener("click", () => portal.askAssistant(buildQuestionPrompt(issue, "bertulis")));
     actions.append(oralButton, writtenButton);
 

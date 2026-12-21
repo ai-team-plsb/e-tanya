@@ -996,7 +996,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   .login-top { padding-top: 14px; }
   .login-main { padding-top: 8px; padding-bottom: 10px; gap: 12px; }
   .login-copy h1 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); }
-  .gold-rule { margin: 10px 0 8px; }
+  .gold-rule { margin: 10px auto 8px; }
   .login-copy p { font-size: .95rem; }
   .login-card { padding: 18px 24px; }
   .login-card .intro { margin: 4px 0 12px; }
