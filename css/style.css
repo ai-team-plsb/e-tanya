@@ -1008,5 +1008,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 /* Tajuk log masuk satu baris, lebih besar. Font ikut portal Parlimen (Tahoma). */
-.login-copy h1 { font-size: clamp(1.5rem, 3.6vw, 2.7rem); white-space: nowrap; letter-spacing: 0; }
+.login-copy h1 { font-size: clamp(1.3rem, 2.8vw, 2.1rem); white-space: nowrap; letter-spacing: 0; width: max-content; position: relative; left: 50%; transform: translateX(-50%); }
+@media (max-width: 640px) { .login-copy h1 { white-space: normal; width: auto; left: 0; transform: none; text-align: center; } }
 button, input, select, textarea { font-family: inherit; }
