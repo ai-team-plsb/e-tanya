@@ -1121,3 +1121,164 @@ body.login-v2 .login-foot {
   body.login-v2 .login-copy h1 { font-size: 28px; }
   body.login-v2 .login-card .link-row { flex-direction: column; align-items: flex-start; gap: 12px; }
 }
+/* Telefon: nama e-Tanya satu baris dan tidak terpotong dalam bar atas */
+@media (max-width: 480px) {
+  .topbar .lockup { gap: 8px; flex-shrink: 1; min-width: 0; }
+  .topbar .lockup-parlimen img { width: 40px; height: 32px; }
+  .topbar .lockup-app img { width: 30px; height: 30px; }
+  .topbar .lockup-app strong { white-space: nowrap; font-size: 1.1rem; }
+  .topbar .lockup-divider { display: none; }
+}
+/* ==========================================================================
+   TELEFON (640px ke bawah): ikut design etanya-mobile.html
+   Bar navigasi bawah, Isu Kawasan sebagai kad + suis Senarai/Peta,
+   butiran isu sebagai skrin sendiri, kad akaun sebagai sheet bawah.
+   Desktop dan tablet tidak terkesan.
+   ========================================================================== */
+.m-sub, .m-seg, .m-back, .m-grip, .user-pop .m-who, .user-pop .m-confirm { display: none; }
+.lockup-app small.m-seat { display: none; }
+
+@media (max-width: 640px) {
+  .app { background: #f6f8fc; }
+
+  /* Bar atas */
+  .topbar { height: 60px; padding: 0 14px; gap: 8px; border-bottom: 1px solid #e5e9f2; }
+  .topbar .lockup { gap: 8px; min-width: 0; }
+  .topbar .lockup-parlimen img { width: 40px; height: 32px; }
+  .topbar .lockup-app img { width: 32px; height: 32px; border-radius: 50%; }
+  .topbar .lockup-app > span { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .topbar .lockup-app strong { font-size: 18px; white-space: nowrap; }
+  .topbar .lockup-app small.m-seat { display: block; font-size: 12px; color: #66718a; opacity: 1; margin: 0; white-space: nowrap; }
+  .topbar .mp-context { display: none; }
+  .user-btn { padding: 0; border: 0; background: none; }
+  .user-btn .avatar { width: 38px; height: 38px; background: #0b2a56; color: #fff; }
+
+  /* Bar navigasi bawah */
+  .sidebar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    padding: 6px 8px calc(10px + env(safe-area-inset-bottom));
+    background: #fff; border: 0; border-top: 1px solid #e5e9f2;
+  }
+  .sidebar nav { flex-direction: row; gap: 4px; overflow: visible; padding: 0; }
+  .sidebar .nav-item {
+    flex: 1; width: auto; flex-direction: column; justify-content: center; gap: 3px;
+    padding: 6px; border-radius: 12px; font-size: 12px; color: #66718a; background: none; white-space: nowrap;
+  }
+  .sidebar .nav-item .icon { width: 22px; height: 22px; margin: 0; }
+  .sidebar .nav-item[aria-current="page"] { background: #e6eefc; color: #0b2a56; font-weight: 600; }
+  .sidebar .nav-badge { display: none; }
+  .main { padding: 16px 16px calc(84px + env(safe-area-inset-bottom)); }
+
+  /* Sediakan Soalan: chat penuh skrin antara bar atas dan bar bawah */
+  .chat-card { height: calc(100dvh - 60px - 72px - 32px); min-height: 380px; max-height: none; }
+
+  /* Isu Kawasan: senarai */
+  #radar-view .insight-header { margin-bottom: 0; }
+  #radar-view .insight-header .guide-eyebrow,
+  #radar-view .insight-header p,
+  #radar-view .demo-banner,
+  #radar-view .build-notes { display: none; }
+  #radar-view .insight-header h2 { font-size: 22px; line-height: 1.3; color: #0b2554; }
+  #radar-view .m-sub { display: block; font-size: 12.5px; color: #66718a; margin: 4px 0 0; }
+  #radar-view .m-seg { display: flex; background: #e6ebf5; border-radius: 12px; padding: 4px; margin: 14px 0; }
+  #radar-view .m-seg button {
+    flex: 1; padding: 9px; border: 0; border-radius: 9px; background: none;
+    font-size: 14px; color: #0b2554; cursor: pointer;
+  }
+  #radar-view .m-seg button[aria-pressed="true"] { background: #fff; font-weight: 600; box-shadow: 0 1px 4px rgba(11, 37, 84, .14); }
+
+  #radar-view .radar-layout { display: block; }
+  #radar-view .radar-col { display: block; }
+  #radar-view .radar-col > .panel:first-child { display: none; }
+  #radar-view .radar-col > .panel:last-child { padding: 0; background: none; border: 0; box-shadow: none; }
+  #radar-view .radar-col > .panel:last-child > .panel-head { display: none; }
+  #radar-view .radar-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  #radar-view .radar-item {
+    display: flex; width: 100%; align-items: center; gap: 12px; text-align: left;
+    padding: 12px; background: #fff; border: 1px solid #e3e8f2; border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(11, 37, 84, .05);
+  }
+  #radar-view .radar-item::after {
+    content: ""; flex: none; width: 8px; height: 8px; margin-right: 4px;
+    border-top: 2px solid #8a94a8; border-right: 2px solid #8a94a8; transform: rotate(45deg);
+  }
+  #radar-view .radar-rank {
+    flex: none; width: 30px; height: 30px; border-radius: 9px;
+    display: grid; place-items: center; background: #eaf0fb; color: #0b2554; font-weight: 700;
+  }
+  #radar-view .radar-item-body { flex: 1; min-width: 0; }
+  #radar-view .radar-item-body strong { display: block; font-size: 14px; line-height: 1.35; font-weight: 600; color: #0b2554; margin-bottom: 3px; }
+  #radar-view .radar-item-meta { font-size: 12px; color: #66718a; }
+  #radar-view .radar-item .badge-row { display: none; }
+  #radar-view .radar-item:has(.tier-hot) { background: #fff8f8; border-color: #f3b6bb; }
+  #radar-view .radar-item:has(.tier-hot) .radar-rank { background: #d92d3a; color: #fff; }
+
+  /* Isu Kawasan: peta */
+  #radar-view.m-map .radar-col > .panel:first-child { display: block; border-radius: 16px; padding: 12px; }
+  #radar-view.m-map .radar-col > .panel:last-child { display: none; }
+
+  /* Butiran isu: skrin sendiri */
+  #radar-view #radar-detail { display: none; }
+  #radar-view.m-detail .insight-header,
+  #radar-view.m-detail .m-sub,
+  #radar-view.m-detail .m-seg,
+  #radar-view.m-detail .radar-col,
+  #radar-view.m-detail #radar-error { display: none; }
+  #radar-view.m-detail #radar-detail { display: block; padding: 0; background: none; border: 0; box-shadow: none; }
+  #radar-view .m-back {
+    display: inline-flex; align-items: center; gap: 6px; margin: 0 0 14px; padding: 6px 0;
+    border: 0; background: none; color: #0b2554; font-size: 15px; font-weight: 600; cursor: pointer;
+  }
+  #radar-view .m-back .icon { width: 22px; height: 22px; }
+  #radar-view .detail-head h3 { font-size: 22px; line-height: 1.3; color: #0b2554; }
+  #radar-view .stat-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 16px 0; }
+  #radar-view .stat { background: #fff; border-radius: 12px; padding: 12px 8px; text-align: center; }
+  #radar-view .stat-value { font-size: 22px; }
+  #radar-view .stat-note { display: none; }
+  #radar-view .detail-block { background: #fff; border-radius: 12px; padding: 14px; margin-bottom: 8px; }
+  #radar-view .detail-split { display: block; }
+  #radar-view .detail-note { display: none; }
+  /* Butang soalan sentiasa di bawah skrin, atas bar navigasi */
+  #radar-view .detail-actions {
+    position: sticky; bottom: calc(72px + env(safe-area-inset-bottom)); z-index: 5;
+    display: flex; gap: 8px; margin: 12px -16px 0; padding: 12px 16px 14px;
+    background: #fff; box-shadow: 0 -4px 16px rgba(11, 37, 84, .08);
+  }
+  #radar-view .detail-actions .btn-primary { flex: 1; height: 52px; margin: 0; border-radius: 12px; font-size: 15px; background: #0b2a56; }
+  #radar-view .detail-actions .btn-primary + .btn-primary { background: #fff; color: #0b2a56; border: 2px solid #0b2a56; }
+
+  /* Kad akaun: sheet dari bawah */
+  .user-pop:not([hidden]) {
+    position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 60;
+    display: block; width: auto; min-width: 0; margin: 0;
+    padding: 10px 20px calc(24px + env(safe-area-inset-bottom));
+    background: #fff; border: 0; border-radius: 28px 28px 0 0; text-align: center;
+    box-shadow: 0 0 0 100vmax rgba(11, 26, 58, .5);
+  }
+  .user-pop .m-grip { display: block; width: 40px; height: 4px; border-radius: 4px; background: #d5dbe8; margin: 0 auto 18px; }
+  .user-pop .m-who { display: flex; flex-direction: column; align-items: center; gap: 4px; margin-bottom: 22px; }
+  .user-pop .m-big {
+    width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 12px;
+    background: #0b2a56; color: #fff; font-size: 24px; font-weight: 700;
+    box-shadow: 0 0 0 4px #fff, 0 0 0 6px #d4a12a;
+  }
+  .user-pop .m-who b { font-size: 18px; color: #0b2554; }
+  .user-pop .m-who small { font-size: 12px; color: #66718a; }
+  .user-pop .m-pill { font-style: normal; background: #e6eefc; color: #0b2a56; font-size: 12px; padding: 5px 12px; border-radius: 20px; margin-top: 6px; }
+  .user-pop #logout {
+    display: flex; justify-content: center; align-items: center; gap: 8px; width: 100%;
+    padding: 15px; border: 0; border-radius: 14px; background: #fdecee; color: #c32330; font-weight: 600; font-size: 15px;
+  }
+  .user-pop.m-confirming .m-who, .user-pop.m-confirming #logout { display: none; }
+  .user-pop .m-confirm:not([hidden]) { display: block; }
+  .user-pop .m-ico { display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #fdecee; color: #c32330; margin-bottom: 12px; }
+  .user-pop .m-confirm h3 { font-size: 22px; color: #0b2554; }
+  .user-pop .m-confirm p { margin: 8px 0 20px; font-size: 14px; line-height: 1.5; color: #66718a; }
+  .user-pop .m-out-fill { width: 100%; padding: 15px; border: 0; border-radius: 14px; background: #c32330; color: #fff; font-weight: 600; font-size: 15px; }
+  .user-pop .m-cancel { width: 100%; padding: 15px; margin-top: 8px; border: 0; border-radius: 14px; background: #eef1f7; color: #0b2554; font-weight: 600; font-size: 15px; }
+}@media (max-width: 640px) {
+  #radar-view h2:focus, #radar-view h3:focus { outline: none; }
+  .user-pop .m-out-fill, .user-pop .m-cancel { display: block; text-align: center; }
+  #radar-view .detail-actions .btn-primary { font-size: 14px; padding: 0 8px; white-space: nowrap; gap: 6px; }
+  #radar-view .detail-actions .btn-primary .icon { width: 16px; height: 16px; }
+}

@@ -6,7 +6,8 @@
 
   const DATA_URL = "data/mod-dewan.json";
   const workspace = document.getElementById("workspace");
-  if (!workspace || workspace.hidden || !window.eTanya) return;
+  /* Jangan semak workspace.hidden: sama seperti radar-isu.js */
+  if (!workspace || !window.eTanya) return;
 
   const portal = window.eTanya;
   const SVG_NS = "http://www.w3.org/2000/svg";

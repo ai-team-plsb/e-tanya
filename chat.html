@@ -19,6 +19,8 @@
     <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
     <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
     <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></symbol>
+    <symbol id="i-chev-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
     <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
     <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></symbol>
     <symbol id="i-note" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h8"/></symbol>
@@ -57,7 +59,7 @@
         <span class="lockup-divider" aria-hidden="true"></span>
         <span class="lockup-app">
           <img src="Parliament_Of_Malaysia.svg.webp" alt="">
-          <span><strong>e-Tanya</strong></span>
+          <span><strong>e-Tanya</strong><small id="m-seat" class="m-seat"></small></span>
         </span>
       </a>
 
@@ -67,7 +69,7 @@
         </button>
         <div class="mp-context" id="mp-context" aria-label="Konteks MP">
           <span class="context-label">Kawasan:</span>
-          <span id="constituency-name" class="constituency-value">â€”</span>
+          <span id="constituency-name" class="constituency-value">—</span>
         </div>
         <div class="user-menu">
           <button id="user-btn" class="user-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="user-pop">
@@ -76,6 +78,21 @@
             <svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg>
           </button>
           <div id="user-pop" class="user-pop" hidden>
+            <!-- Telefon sahaja: kad akaun dan pengesahan log keluar (CSS sorok di desktop) -->
+            <span class="m-grip" aria-hidden="true"></span>
+            <div class="m-who">
+              <span class="m-big" id="m-initials" aria-hidden="true"></span>
+              <b id="m-name"></b>
+              <small>Ahli Parlimen</small>
+              <em class="m-pill" id="m-pill"></em>
+            </div>
+            <div class="m-confirm" id="m-confirm" hidden>
+              <span class="m-ico" aria-hidden="true"><svg class="icon"><use href="#i-logout"/></svg></span>
+              <h3>Log keluar?</h3>
+              <p>Pastikan draf anda sudah disalin atau disimpan.</p>
+              <button id="m-logout-yes" class="m-out-fill" type="button">Ya, log keluar</button>
+              <button id="m-logout-no" class="m-cancel" type="button">Batal</button>
+            </div>
             <button id="logout" type="button"><svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg>Log Keluar</button>
           </div>
         </div>
@@ -105,12 +122,18 @@
         <section id="radar-view" class="insight-view" aria-labelledby="radar-title" hidden>
           <header class="insight-header">
             <div>
-              <p class="guide-eyebrow">Demo Â· Templat produksi</p>
+              <p class="guide-eyebrow">Demo · Templat produksi</p>
               <h2 id="radar-title" tabindex="-1">Isu Kawasan</h2>
               <p>Isu yang sedang naik dalam berita, media sosial dan aduan awam, dipadankan dengan urusan Dewan hari ini dan kawasan anda.</p>
             </div>
             <p id="radar-updated" class="insight-updated"></p>
           </header>
+          <!-- Telefon sahaja: penerangan pendek dan suis Senarai / Peta -->
+          <p class="m-sub">Dijana AI daripada berita. Semak sumber sebelum dipetik.</p>
+          <div class="m-seg" role="group" aria-label="Paparan Isu Kawasan">
+            <button type="button" data-m-tab="list" aria-pressed="true">Senarai</button>
+            <button type="button" data-m-tab="map" aria-pressed="false">Peta</button>
+          </div>
           <p class="demo-banner" role="note"><strong>Daripada berita dalam talian.</strong> Isu di halaman ini dikesan daripada berita akhbar Malaysia dan dikelaskan oleh AI. Sila semak sumber asal sebelum dipetik.</p>
           <div class="filter-row" role="group" aria-label="Tapis isu" hidden style="display:none">
             <button class="filter-chip" type="button" data-radar-filter="all" aria-pressed="true">Semua</button>
@@ -162,7 +185,7 @@
         <section id="dewan-view" class="insight-view" aria-labelledby="dewan-title" hidden>
           <header class="insight-header">
             <div>
-              <p class="guide-eyebrow">Demo simulasi Â· Dalam Dewan</p>
+              <p class="guide-eyebrow">Demo simulasi · Dalam Dewan</p>
               <h2 id="dewan-title" tabindex="-1">Soalan Tambahan</h2>
               <p>Mendengar jawapan Menteri, mengesan perkara yang tidak dijawab, dan menyediakan soalan tambahan sebelum YB perlu bangun.</p>
             </div>
@@ -422,7 +445,7 @@
 
   // Get MP context from sessionStorage (set by Lambda in login.html)
   const mpName = sessionStorage.getItem("etanyaMpName") || "YB Ahli Parlimen";
-  const mpConstituency = sessionStorage.getItem("etanyaConstituency") || "â€”";
+  const mpConstituency = sessionStorage.getItem("etanyaConstituency") || "—";
 
   /* Minta URL chat baharu daripada Lambda guna tiket log masuk (tanpa kata laluan) */
   const LOGIN_API = "https://klhjbosncgqt7cny7sya4pj5aq0mrhjz.lambda-url.ap-southeast-2.on.aws/";
@@ -488,6 +511,16 @@
     document.getElementById("user-name").textContent = username;
     document.getElementById("mp-title").textContent = mpName;
     document.getElementById("constituency-name").textContent = mpConstituency;
+    /* Telefon: kawasan di bawah nama e-Tanya, dan kad akaun */
+    document.getElementById("m-seat").textContent = mpConstituency;
+    document.getElementById("m-name").textContent = mpName;
+    document.getElementById("m-pill").textContent = mpConstituency;
+    document.getElementById("m-initials").textContent = mpName
+      .replace(/^(YB|Yang Berhormat)\s+/i, "")
+      .replace(/^(Tuan|Puan|Dato'?|Datuk|Datin|Dr\.?|Haji|Hajah|Tan Sri|Senator)\s+/gi, "")
+      .replace(/^(Tuan|Puan|Dato'?|Datuk|Datin|Dr\.?|Haji|Hajah)\s+/gi, "")
+      .split(/\s+/).filter((word) => /^[A-Za-z]/.test(word) && !/^(bin|binti|a\/l|a\/p|al|ap)$/i.test(word))
+      .slice(0, 2).map((word) => word[0].toUpperCase()).join("") || "YB";
     workspace.hidden = false;
     await initializeChat(url);
   })();
@@ -724,7 +757,7 @@
   function deleteSavedDraft(draftId) {
     const draft = savedDrafts.find((item) => item.id === draftId);
     if (currentDraftId === draftId && hasUnsavedDraftChanges()) return;
-    if (!draft || !window.confirm("Padam draf â€œ" + draft.title + "â€?")) return;
+    if (!draft || !window.confirm("Padam draf “" + draft.title + "”?")) return;
 
     const nextDrafts = savedDrafts.filter((item) => item.id !== draftId);
     if (!persistSavedDrafts(nextDrafts)) return;
@@ -835,27 +868,27 @@
       [
         "Rekod dan jawapan terdahulu",
         "Semak bagaimana isu ini pernah dibangkitkan di Parlimen: " + queryContext + ". Jika ada rekod, ringkaskan jawapan kerajaan yang berkaitan.",
-        "Cari rekod terdahulu berkaitan: â€œ" + queryPreview + "â€"
+        "Cari rekod terdahulu berkaitan: “" + queryPreview + "”"
       ],
       [
         "Rangka soalan Parlimen",
         "Berdasarkan isu ini: " + queryContext + ", sediakan beberapa versi soalan Parlimen dengan sudut yang berbeza. Gunakan butiran yang telah saya berikan dan tanya hanya jika maklumat penting masih tiada.",
-        "Bina draf soalan daripada isu: â€œ" + queryPreview + "â€"
+        "Bina draf soalan daripada isu: “" + queryPreview + "”"
       ],
       [
         "Fokus kawasan saya",
         "Berdasarkan isu ini: " + queryContext + ", bantu saya melihat kesan atau tindakan berkaitan kawasan saya. Gunakan kawasan yang telah saya sebut; jika belum, tanya kawasan saya terlebih dahulu.",
-        "Teliti kaitan isu dengan kawasan bagi: â€œ" + queryPreview + "â€"
+        "Teliti kaitan isu dengan kawasan bagi: “" + queryPreview + "”"
       ],
       [
         "Pelaksanaan dan hasil",
         "Bagi isu ini: " + queryContext + ", bantu saya meneliti status pelaksanaan, hasil yang boleh diukur dan cara kemajuan dipantau.",
-        "Semak pelaksanaan isu: â€œ" + queryPreview + "â€"
+        "Semak pelaksanaan isu: “" + queryPreview + "”"
       ],
       [
         "Soalan susulan",
         "Berdasarkan isu ini dan konteks perbualan: " + queryContext + ", cadangkan soalan susulan yang menguji komitmen, garis masa atau tindakan seterusnya tanpa mengulang perkara yang telah dibincangkan.",
-        "Sediakan langkah susulan untuk isu: â€œ" + queryPreview + "â€"
+        "Sediakan langkah susulan untuk isu: “" + queryPreview + "”"
       ]
     ].forEach(([title, prompt]) => createSuggestion(title, prompt));
   }
@@ -947,7 +980,7 @@
     const disclaimer = document.createElement("div");
     disclaimer.className = "ai-disclaimer";
     disclaimer.innerHTML = `
-      <strong>âš ï¸ Amaran Penting:</strong> Jawapan ini adalah draf bantuan AI sahaja. 
+      <strong>⚠️ Amaran Penting:</strong> Jawapan ini adalah draf bantuan AI sahaja. 
       Sebarang soalan yang anda sediakan perlu diubahsuai untuk memastikan ia berlainan 
       daripada soalan MP lain dan mematuhi peraturan Parlimen. 
       Tanggungjawab akhir untuk ketelitian dan ketepatan adalah kepada anda.
@@ -971,7 +1004,7 @@
       const duplicateCheck = await detectDuplicateQuestion(prompt, 0.9);
       if (duplicateCheck.isDuplicate) {
         // Show warning but allow sending
-        const warning = `âš ï¸ Amaran: Soalan yang hampir serupa (${duplicateCheck.similarity}% sama) telah disediakan oleh ${duplicateCheck.matchedQuestion.mpName} untuk ${duplicateCheck.matchedQuestion.topic}. Sila ubahsuai untuk memastikan soalan anda berlainan.`;
+        const warning = `⚠️ Amaran: Soalan yang hampir serupa (${duplicateCheck.similarity}% sama) telah disediakan oleh ${duplicateCheck.matchedQuestion.mpName} untuk ${duplicateCheck.matchedQuestion.topic}. Sila ubahsuai untuk memastikan soalan anda berlainan.`;
         showToast(warning);
         setTimeout(() => {
           const msgEl = document.createElement("p");
@@ -1074,10 +1107,30 @@
   /* Menu pengguna */
   const userBtn = document.getElementById("user-btn");
   const userPop = document.getElementById("user-pop");
+  const phoneQuery = window.matchMedia("(max-width: 640px)");
+  const mConfirm = document.getElementById("m-confirm");
+  const logoutBtn = document.getElementById("logout");
+  let logoutConfirmed = false;
+  function showLogoutConfirm(show) {
+    mConfirm.hidden = !show;
+    userPop.classList.toggle("m-confirming", show);
+  }
   function toggleUserMenu(open) {
     userPop.hidden = !open;
     userBtn.setAttribute("aria-expanded", String(open));
+    if (!open) showLogoutConfirm(false);
   }
+  /* Telefon: tanya dulu sebelum log keluar. Desktop kekal seperti biasa. */
+  logoutBtn.addEventListener("click", (event) => {
+    if (!phoneQuery.matches || logoutConfirmed) return;
+    event.stopImmediatePropagation();
+    showLogoutConfirm(true);
+  }, true);
+  document.getElementById("m-logout-yes").addEventListener("click", () => {
+    logoutConfirmed = true;
+    logoutBtn.click();
+  });
+  document.getElementById("m-logout-no").addEventListener("click", () => showLogoutConfirm(false));
   userBtn.addEventListener("click", (event) => {
     event.stopPropagation();
     toggleUserMenu(userPop.hidden);

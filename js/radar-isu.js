@@ -6,9 +6,14 @@
 
   const DATA_URL = "data/radar-isu.json";
   const workspace = document.getElementById("workspace");
-  if (!workspace || workspace.hidden || !window.eTanya) return;
+  /* Jangan semak workspace.hidden: bila halaman dibuka semula, workspace masih tersorok
+     sementara URL chat diminta semula daripada Lambda. Semakan itu buat radar tak dimuatkan langsung. */
+  if (!workspace || !window.eTanya) return;
 
   const portal = window.eTanya;
+  const radarView = document.getElementById("radar-view");
+  const mobileTabs = Array.from(document.querySelectorAll("[data-m-tab]"));
+  const phoneQuery = window.matchMedia("(max-width: 640px)");
   const SVG_NS = "http://www.w3.org/2000/svg";
   const CENTER = 200;
   const RINGS = [
@@ -509,8 +514,26 @@
 
     const note = el("p", "detail-note", "Butang di atas menghantar isu ini dan tajuk beritanya ke Sediakan Soalan. Tekan tajuk berita untuk membaca sumber asal.");
 
-    els.detail.append(header, stats, trend, charts, parliament, headlines, actions, note);
+    /* Telefon sahaja (CSS sorok di desktop): butang kembali ke senarai */
+    const back = el("button", "m-back");
+    back.type = "button";
+    back.append(icon("i-arrow-left"), document.createTextNode("Tukar isu"));
+    back.addEventListener("click", closeMobileDetail);
+
+    els.detail.append(back, header, stats, trend, charts, parliament, headlines, actions, note);
   }
+
+  /* ---------- Telefon: Senarai / Peta dan skrin butiran ---------- */
+  function closeMobileDetail() {
+    radarView.classList.remove("m-detail");
+    window.scrollTo(0, 0);
+  }
+
+  function setMobileTab(tab) {
+    radarView.classList.toggle("m-map", tab === "map");
+    mobileTabs.forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.mTab === tab)));
+  }
+  mobileTabs.forEach((button) => button.addEventListener("click", () => setMobileTab(button.dataset.mTab)));
 
   /* ---------- Kad Radar di panel kanan chat ---------- */
   function renderRail() {
@@ -556,7 +579,12 @@
       const dot = els.chart.querySelector(`[data-issue="${id}"]`);
       if (dot) dot.focus();
     }
-    if (options && options.scroll && window.matchMedia("(max-width: 1100px)").matches) {
+    const picked = options && (options.scroll || options.refocusDot || options.focus);
+    if (picked && phoneQuery.matches) {
+      /* Telefon: butiran isu dibuka sebagai skrin sendiri */
+      radarView.classList.add("m-detail");
+      window.scrollTo(0, 0);
+    } else if (options && options.scroll && window.matchMedia("(max-width: 1100px)").matches) {
       els.detail.scrollIntoView({ behavior: "smooth", block: "start" });
     }
     const title = document.getElementById("radar-detail-title");
@@ -596,6 +624,8 @@
   els.railOpen.addEventListener("click", () => portal.showView("radar"));
   document.addEventListener("etanya:prompt-sent", () => { if (data) renderAll(); });
   document.addEventListener("etanya:view-changed", (event) => {
+    /* Tekan tab Isu Kawasan semula: kembali ke senarai */
+    radarView.classList.remove("m-detail");
     if (data && event.detail.view === "radar") {
       renderChart();
       renderList();
