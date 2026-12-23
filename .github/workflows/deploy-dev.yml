@@ -1,0 +1,54 @@
+name: Deploy DEV
+
+# Setiap push ke branch "dev" akan naik terus ke laman DEV:
+# https://dutbk20ugufmd.cloudfront.net
+# Pre-production (d17lip49s9vx5q.cloudfront.net) TIDAK disentuh oleh workflow ini.
+
+on:
+  push:
+    branches: [dev]
+  workflow_dispatch:
+
+permissions:
+  id-token: write   # untuk log masuk AWS guna OIDC (tiada access key disimpan)
+  contents: read
+
+concurrency:
+  group: deploy-dev
+  cancel-in-progress: true
+
+env:
+  AWS_REGION: us-east-1
+  DEV_BUCKET: etanya-site-dev-497511975569
+  DEV_DISTRIBUTION: E164TM30Y718PD
+  DEPLOY_ROLE: arn:aws:iam::497511975569:role/etanya-dev-deploy
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Log masuk AWS (role DEV sahaja)
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ env.DEPLOY_ROLE }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Upload fail laman ke S3 DEV
+        run: |
+          aws s3 sync . "s3://${DEV_BUCKET}" --delete \
+            --exclude "*" \
+            --include "*.html" \
+            --include "css/*" --include "js/*" --include "img/*" --include "data/*" \
+            --include "*.svg" --include "*.webp" --include "*.jpg" --include "*.jpeg" --include "*.png" \
+            --exclude ".github/*"
+
+      - name: Kosongkan cache CloudFront DEV
+        run: |
+          aws cloudfront create-invalidation \
+            --distribution-id "${DEV_DISTRIBUTION}" --paths "/*" \
+            --query 'Invalidation.Id' --output text
+
+      - name: Pautan DEV
+        run: echo "DEV live di https://dutbk20ugufmd.cloudfront.net/login.html"
