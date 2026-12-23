@@ -102,7 +102,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   background:
     radial-gradient(ellipse 28% 42% at 0% 0%, rgba(54, 127, 198, .62) 0%, rgba(72, 139, 199, .3) 54%, transparent 100%),
     radial-gradient(ellipse 52% 70% at 96% 8%, rgba(36, 111, 190, .62) 0%, rgba(54, 127, 198, .40) 58%, transparent 100%),
-    url("../parlimen-tower-clock-2560x1440.jpg.jpeg") center / cover no-repeat;
+    url("../parlimen-bangunan.jpg") center / cover no-repeat;
 }
 .login-top .lockup { color: #fff; text-shadow: 0 1px 3px rgba(4, 23, 48, .95), 0 0 8px rgba(4, 23, 48, .8); }
 .login-top .lockup-app small { opacity: 1; }
@@ -561,9 +561,9 @@ ul { margin: 0; padding: 0; list-style: none; }
    RADAR ISU + MOD DEWAN (demo)
    ========================================================================== */
 :root {
-  --tier-hot: #dc3c3d;
-  --tier-rising: #f18a59;
-  --tier-watch: #7a88a3;
+  --tier-hot: #e11d2e;
+  --tier-rising: #f59e0b;
+  --tier-watch: #2563eb;
   --series-1: #257de0;
   --series-2: #f47230;
   --series-3: #00b894;

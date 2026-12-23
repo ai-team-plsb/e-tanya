@@ -233,7 +233,7 @@
         const spread = members.length === 1 ? 0 : -18 + (36 / (members.length - 1)) * memberIndex;
         const angle = sectorAngle(sectorIndex) + spread;
         const point = polar(radiusFor(issue.momentum), angle);
-        const dotRadius = 6 + 8 * Math.sqrt(count(issue) / maxMentions);
+        const dotRadius = 8 + 9 * Math.sqrt(count(issue) / maxMentions);
         const tier = tierOf(issue);
         const classes = ["radar-dot", "tier-" + tier.id];
         if (issue.dewan) classes.push("is-dewan");
