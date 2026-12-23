@@ -1011,3 +1011,113 @@ ul { margin: 0; padding: 0; list-style: none; }
 .login-copy h1 { font-size: clamp(1.3rem, 2.8vw, 2.1rem); white-space: nowrap; letter-spacing: 0; width: max-content; position: relative; left: 50%; transform: translateX(-50%); }
 @media (max-width: 640px) { .login-copy h1 { white-space: normal; width: auto; left: 0; transform: none; text-align: center; } }
 button, input, select, textarea { font-family: inherit; }
+
+/* ==========================================================================
+   LOG MASUK v2: split screen. Foto + tajuk kiri (60%), borang putih kanan (40%).
+   Visual sahaja. Semua di bawah body.login-v2, jadi halaman lain tak terkesan.
+   ========================================================================== */
+body.login-v2 {
+  --lv2-navy: #0B2554;
+  --lv2-gold: #D4A12A;
+  --lv2-ink: #1b2433;
+  --lv2-ink-2: #4a5568;
+  --lv2-line: #7a8699;
+}
+body.login-v2 .login {
+  display: grid;
+  grid-template-columns: minmax(0, 60fr) minmax(0, 40fr);
+  grid-template-rows: auto 1fr auto;
+  height: auto; min-height: 100vh; min-height: 100dvh;
+  overflow: visible;
+  background: #fff;
+}
+body.login-v2 .login-bg {
+  grid-column: 1; grid-row: 1 / 4; inset: 0 40% 0 0;
+  background:
+    linear-gradient(rgba(11, 37, 84, .55), rgba(11, 37, 84, .55)),
+    url("../parlimen-bangunan.jpg") center / cover no-repeat;
+}
+body.login-v2 .login-top { grid-column: 1; grid-row: 1; padding: 40px 56px 0; }
+body.login-v2 .login-top .lockup { text-shadow: none; gap: 20px; }
+body.login-v2 .lockup-parlimen img { width: 72px; height: 54px; }
+body.login-v2 .lockup-parlimen span { font-size: .95rem; }
+body.login-v2 .lockup-app img { width: 50px; height: 50px; }
+body.login-v2 .lockup-app strong { font-size: 1.65rem; }
+
+body.login-v2 .login-main { display: contents; }
+body.login-v2 .login-copy {
+  grid-column: 1; grid-row: 2; align-self: center;
+  width: auto; padding: 0 56px; text-align: left;
+}
+body.login-v2 .login-copy h1 {
+  font-size: clamp(2.25rem, 2.8vw, 2.5rem); line-height: 1.2; font-weight: 700; letter-spacing: 0;
+  white-space: normal; width: auto; position: static; left: auto; transform: none;
+  text-shadow: none; text-align: left; color: #fff;
+}
+body.login-v2 .gold-rule { width: 72px; height: 3px; background: var(--lv2-gold); margin: 22px 0 0; }
+
+body.login-v2 .login-card {
+  grid-column: 2; grid-row: 1 / 3; align-self: center; justify-self: center;
+  width: min(100%, 520px); max-width: none;
+  margin: 0; padding: 40px;
+  background: #fff; color: var(--lv2-ink);
+  border-radius: 0; box-shadow: none;
+}
+body.login-v2 .login-card h2 { font-size: 28px; color: var(--lv2-navy); margin-bottom: 28px; }
+body.login-v2 .login-card .intro { font-size: 16px; color: var(--lv2-ink-2); margin: -16px 0 24px; }
+body.login-v2 .login-card .field { margin-bottom: 20px; }
+body.login-v2 .login-card .field > .icon { left: 16px; width: 22px; height: 22px; color: var(--lv2-ink-2); }
+body.login-v2 .login-card input,
+body.login-v2 .login-card .field input {
+  height: 56px; font-size: 18px; padding: 0 52px 0 50px;
+  border: 1.5px solid var(--lv2-line); border-radius: 10px; color: var(--lv2-ink);
+}
+body.login-v2 .login-card .field input::placeholder { color: #5a6577; opacity: 1; }
+body.login-v2 .login-card .field input:focus { border-color: var(--lv2-navy); box-shadow: 0 0 0 4px rgba(11, 37, 84, .15); }
+body.login-v2 .field-toggle { width: 44px; height: 44px; }
+body.login-v2 .form-msg { font-size: 16px; min-height: 0; margin: 0 0 12px; }
+body.login-v2 .form-msg:empty { display: none; }
+
+body.login-v2 .login-card .btn-primary {
+  height: 56px; font-size: 18px; border-radius: 10px;
+  background: var(--lv2-navy); margin-top: 4px;
+}
+body.login-v2 .login-card .btn-primary:hover:not(:disabled) { background: #13336f; }
+
+/* Lupa Kata Laluan dan Daftar jadi pautan teks */
+body.login-v2 .login-card .link-row { display: flex; justify-content: space-between; gap: 16px; margin-top: 20px; }
+body.login-v2 .login-card .link-btn,
+body.login-v2 .login-card .link-row .link-btn {
+  display: inline-block; flex: 0 1 auto; width: auto; height: auto;
+  margin: 0; padding: 4px 0;
+  background: none; border: 0; border-radius: 0;
+  color: var(--lv2-navy); font-size: 16px; font-weight: 600;
+  text-decoration: underline; text-underline-offset: 4px;
+}
+body.login-v2 .login-card .link-btn:hover { background: none; color: #13336f; text-decoration-thickness: 2px; }
+body.login-v2 #register-form > .link-btn { display: block; margin: 20px auto 0; }
+
+body.login-v2 .login-foot {
+  grid-column: 2; grid-row: 3;
+  background: none; color: var(--lv2-ink-2);
+  font-size: 14px; padding: 0 40px 28px;
+}
+
+/* iPad tegak dan telefon: satu lajur. Foto di atas, borang putih di bawah */
+@media (max-width: 900px) {
+  body.login-v2 .login { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto auto; }
+  body.login-v2 .login-bg { grid-column: 1; grid-row: 1 / 3; inset: 0; }
+  body.login-v2 .login-top { padding: 28px 28px 0; }
+  body.login-v2 .login-copy { grid-row: 2; padding: 36px 28px 44px; min-height: 0; }
+  body.login-v2 .login-copy h1 { font-size: 32px; }
+  body.login-v2 .login-card { grid-column: 1; grid-row: 3; width: 100%; max-width: 560px; padding: 36px 28px; }
+  body.login-v2 .login-foot { grid-column: 1; grid-row: 4; text-align: center; padding: 0 28px 24px; }
+}
+@media (max-width: 480px) {
+  body.login-v2 .login-top .lockup { gap: 12px; }
+  body.login-v2 .lockup-parlimen img { width: 56px; height: 42px; }
+  body.login-v2 .lockup-app img { width: 40px; height: 40px; }
+  body.login-v2 .lockup-app strong { font-size: 1.35rem; }
+  body.login-v2 .login-copy h1 { font-size: 28px; }
+  body.login-v2 .login-card .link-row { flex-direction: column; align-items: flex-start; gap: 12px; }
+}
