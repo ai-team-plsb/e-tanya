@@ -314,7 +314,8 @@
         const num = svgEl("text", { x: point.x, y: point.y + 4.5, "text-anchor": "middle", class: "dot-num" });
         num.textContent = String(rankOf[issue.id]);
         group.append(num);
-        group.addEventListener("click", () => selectIssue(issue.id));
+        /* Tekan bulatan: buka butiran isu (telefon: skrin butiran; skrin kecil: skrol ke butiran) */
+        group.addEventListener("click", () => selectIssue(issue.id, { scroll: true }));
         group.addEventListener("keydown", (event) => {
           if (event.key === "Enter" || event.key === " ") {
             event.preventDefault();
@@ -462,17 +463,32 @@
     svg.append(svgEl("polyline", { points: points.map((point) => `${point.x},${point.y}`).join(" "), class: "spark-line" }));
     const last = points[points.length - 1];
     svg.append(svgEl("circle", { cx: last.x, cy: last.y, r: 4, class: "spark-dot" }));
+    /* Tekan atau hover pada graf: tunjuk bilangan berita hari itu (tooltip <title> tidak keluar di telefon) */
+    const marker = svgEl("circle", { cx: last.x, cy: last.y, r: 5, class: "spark-marker" });
+    const guide = svgEl("line", { x1: last.x, y1: 0, x2: last.x, y2: height - padY, class: "spark-guide" });
+    svg.append(guide, marker);
+    const readout = el("p", "spark-readout");
+    const show = (point) => {
+      marker.setAttribute("cx", point.x);
+      marker.setAttribute("cy", point.y);
+      guide.setAttribute("x1", point.x);
+      guide.setAttribute("x2", point.x);
+      readout.textContent = `${point.label}: ${formatNumber(point.value)} berita`;
+    };
     points.forEach((point) => {
       const hit = svgEl("rect", { x: point.x - step / 2, y: 0, width: step, height, class: "spark-hit" });
       const title = svgEl("title");
-      title.textContent = `${point.label}: ${formatNumber(point.value)} sebutan`;
+      title.textContent = `${point.label}: ${formatNumber(point.value)} berita`;
       hit.append(title);
+      hit.addEventListener("click", () => show(point));
+      hit.addEventListener("mouseenter", () => show(point));
       svg.append(hit);
     });
+    show(last);
     const wrap = el("div", "sparkline-wrap");
     const axis = el("div", "sparkline-axis");
     axis.append(el("span", "", "6 hari lalu"), el("span", "", "Hari ini"));
-    wrap.append(svg, axis);
+    wrap.append(svg, axis, readout);
     return wrap;
   }
 

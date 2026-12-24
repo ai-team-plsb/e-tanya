@@ -1334,3 +1334,19 @@ body.login-v2 .login-foot {
   #radar-view.m-detail #radar-detail { display: flex; flex-direction: column; }
   #radar-view.m-detail #radar-detail > .detail-actions { order: 99; }
 }
+/* Telefon: butang X dan latar gelap untuk kad akaun */
+.m-close, .m-backdrop { display: none; }
+@media (max-width: 640px) {
+  .m-backdrop:not([hidden]) { display: block; position: fixed; inset: 0; z-index: 59; background: rgba(11, 26, 58, .5); }
+  .user-pop:not([hidden]) { box-shadow: 0 -10px 40px rgba(11, 26, 58, .2); }
+  .user-pop .m-close {
+    display: grid; place-items: center; position: absolute; right: 14px; top: 14px;
+    width: 40px; height: 40px; border: 0; border-radius: 50%;
+    background: #eef1f7; color: #0b2554; font-size: 26px; line-height: 1; cursor: pointer;
+  }
+}
+/* Graf 7 hari: penanda dan bacaan bila ditekan */
+.spark-hit { fill: transparent; cursor: pointer; }
+.spark-marker { fill: #fff; stroke: #1a4585; stroke-width: 2.5; pointer-events: none; }
+.spark-guide { stroke: #aebfdc; stroke-width: 1; stroke-dasharray: 3 3; pointer-events: none; }
+.spark-readout { margin: 6px 0 0; font-size: 14px; font-weight: 600; color: #0b2554; }

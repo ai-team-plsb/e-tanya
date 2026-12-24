@@ -80,6 +80,7 @@
           <div id="user-pop" class="user-pop" hidden>
             <!-- Telefon sahaja: kad akaun dan pengesahan log keluar (CSS sorok di desktop) -->
             <span class="m-grip" aria-hidden="true"></span>
+            <button id="m-close" class="m-close" type="button" aria-label="Tutup">&times;</button>
             <div class="m-who">
               <span class="m-big" id="m-initials" aria-hidden="true"></span>
               <b id="m-name"></b>
@@ -1111,11 +1112,23 @@
     mConfirm.hidden = !show;
     userPop.classList.toggle("m-confirming", show);
   }
+  /* Telefon: latar gelap di belakang kad akaun. Tekan latar atau butang X untuk tutup. */
+  const mBackdrop = document.createElement("div");
+  mBackdrop.className = "m-backdrop";
+  mBackdrop.hidden = true;
+  document.body.append(mBackdrop);
   function toggleUserMenu(open) {
     userPop.hidden = !open;
+    mBackdrop.hidden = !open;
     userBtn.setAttribute("aria-expanded", String(open));
     if (!open) showLogoutConfirm(false);
   }
+  mBackdrop.addEventListener("click", () => toggleUserMenu(false));
+  document.getElementById("m-close").addEventListener("click", (event) => {
+    event.stopPropagation();
+    toggleUserMenu(false);
+    userBtn.focus();
+  });
   /* Telefon: tanya dulu sebelum log keluar. Desktop kekal seperti biasa. */
   logoutBtn.addEventListener("click", (event) => {
     if (!phoneQuery.matches || logoutConfirmed) return;
