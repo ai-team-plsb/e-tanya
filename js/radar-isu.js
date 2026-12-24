@@ -1,4 +1,4 @@
-/* Radar Isu (demo)
+/* Radar Isu
    Membaca isu daripada data/radar-isu.json (dijana daripada berita dalam talian). Untuk produksi, tukar DATA_URL
    kepada titik akhir API yang memulangkan JSON dengan bentuk yang sama. */
 (function () {
@@ -136,6 +136,24 @@
     return data.issues.slice().sort((first, second) => second.momentum - first.momentum);
   }
 
+  /* Skor dalam perkataan, supaya MP tahu sama ada tinggi atau rendah */
+  function scoreVerdict(score) {
+    if (score >= 75) return "Tinggi: perlu perhatian segera";
+    if (score >= 55) return "Sederhana: sedang meningkat";
+    return "Rendah: dipantau";
+  }
+
+  /* Senarai panjang: tunjuk 10 dahulu, kemudian butang "Tunjuk lagi" */
+  const PAGE_SIZE = 10;
+  let listLimit = PAGE_SIZE;
+
+  /* Nombor tetap setiap isu (1 = momentum tertinggi). Sama di peta, petunjuk dan senarai. */
+  function rankMap() {
+    const map = {};
+    sortedIssues().forEach((issue, index) => { map[issue.id] = index + 1; });
+    return map;
+  }
+
   function badge(text, className, iconId) {
     const node = el("span", "issue-badge " + (className || ""));
     if (iconId) node.append(icon(iconId));
@@ -148,7 +166,6 @@
     const tier = tierOf(issue);
     if (options && options.tier) badges.push(badge(tier.label, "tier-" + tier.id, tier.icon));
     if (issue.myArea) badges.push(badge("Kawasan anda", "badge-area", "i-pin"));
-    if (issue.dewan) badges.push(badge(issue.dewan.label, "badge-dewan", "i-dewan"));
     return badges;
   }
 
@@ -192,7 +209,7 @@
       const point = polar(ring.r, 120);
       const text = svgEl("text", { x: point.x, y: point.y + 3, "text-anchor": "middle", class: "radar-ring-label" });
       text.textContent = ring.label;
-      svg.append(text);
+      /* label sektor tidak dipaparkan */
     });
 
     /* Label sektor di luar gelang */
@@ -212,7 +229,7 @@
         tspan.textContent = line;
         text.append(tspan);
       });
-      svg.append(text);
+      /* label sektor tidak dipaparkan */
     });
 
     /* Sapuan radar (hiasan; dimatikan oleh prefers-reduced-motion) */
@@ -227,6 +244,7 @@
     svg.append(sweep);
 
     /* Titik isu */
+    const rankOf = rankMap();
     const dotsLayer = svgEl("g", { class: "radar-dots" });
     const labelsLayer = svgEl("g", { class: "radar-labels", "aria-hidden": "true" });
 
@@ -257,8 +275,11 @@
         title.textContent = `${issue.short} · skor ${issue.momentum} · ${formatNumber(count(issue))} berita`;
         group.append(title);
         group.append(svgEl("circle", { cx: point.x, cy: point.y, r: dotRadius + 7, class: "dot-hit" }));
-        if (issue.dewan) group.append(svgEl("circle", { cx: point.x, cy: point.y, r: dotRadius + 4, class: "dot-dewan" }));
         group.append(svgEl("circle", { cx: point.x, cy: point.y, r: dotRadius, class: "dot" }));
+        /* Nombor isu dalam bulatan, sama dengan nombor dalam senarai dan petunjuk di bawah peta */
+        const num = svgEl("text", { x: point.x, y: point.y + 4.5, "text-anchor": "middle", class: "dot-num" });
+        num.textContent = String(rankOf[issue.id]);
+        group.append(num);
         group.addEventListener("click", () => selectIssue(issue.id));
         group.addEventListener("keydown", (event) => {
           if (event.key === "Enter" || event.key === " ") {
@@ -268,8 +289,8 @@
         });
         dotsLayer.append(group);
 
-        /* Label langsung hanya untuk isu yang dipilih, diletakkan keluar dari pusat supaya tidak bertindih */
-        if (issue.id === selectedId && matchesFilter(issue)) {
+        /* Label terapung dibuang: ia bertindih dengan label sektor. Nama isu kini dalam petunjuk bernombor. */
+        if (false) {
           const radians = (angle * Math.PI) / 180;
           const cos = Math.cos(radians);
           const sin = Math.sin(radians);
@@ -288,7 +309,21 @@
     });
 
     svg.append(dotsLayer, labelsLayer);
-    els.chart.replaceChildren(svg);
+
+    /* Petunjuk bernombor di bawah peta: 1 = nama isu, 2 = nama isu ... Tekan untuk buka isu. */
+    const key = el("ol", "radar-key");
+    sortedIssues().forEach((issue) => {
+      const item = el("li");
+      const button = el("button", "radar-key-item" + (issue.id === selectedId ? " is-selected" : ""));
+      button.type = "button";
+      button.append(el("span", "radar-key-num tier-" + tierOf(issue).id, String(rankOf[issue.id])),
+                    el("span", "radar-key-text", issue.short || issue.title));
+      button.title = issue.title;
+      button.addEventListener("click", () => selectIssue(issue.id, { scroll: true }));
+      item.append(button);
+      key.append(item);
+    });
+    els.chart.replaceChildren(svg, key);
   }
 
   /* ---------- Senarai ---------- */
@@ -301,14 +336,19 @@
       ? "Tiada isu sepadan dengan prompt yang dihantar melalui portal. Teks yang ditaip terus dalam chat tidak dapat dibaca oleh portal."
       : "Tiada isu untuk tapisan ini.";
 
-    issues.forEach((issue, index) => {
+    /* Isu terpilih sentiasa dipaparkan walaupun di luar 10 pertama */
+    const selectedIndex = issues.findIndex((issue) => issue.id === selectedId);
+    if (selectedIndex >= listLimit) listLimit = Math.ceil((selectedIndex + 1) / PAGE_SIZE) * PAGE_SIZE;
+    const more = issues.length - listLimit;
+
+    issues.slice(0, listLimit).forEach((issue, index) => {
       const tier = tierOf(issue);
       const item = el("li");
       const button = el("button", "radar-item");
       button.type = "button";
       button.setAttribute("aria-current", String(issue.id === selectedId));
 
-      const rank = el("span", "radar-rank", String(index + 1));
+      const rank = el("span", "radar-rank", String(rankMap()[issue.id] || index + 1));
       const body = el("span", "radar-item-body");
       const title = el("strong", "", issue.title);
       const meta = el("span", "radar-item-meta");
@@ -325,6 +365,15 @@
       item.append(button);
       els.list.append(item);
     });
+
+    if (more > 0) {
+      const item = el("li");
+      const moreButton = el("button", "radar-more", `Tunjuk ${Math.min(more, PAGE_SIZE)} isu lagi (${more} lagi)`);
+      moreButton.type = "button";
+      moreButton.addEventListener("click", () => { listLimit += PAGE_SIZE; renderList(); });
+      item.append(moreButton);
+      els.list.append(item);
+    }
   }
 
   /* ---------- Butiran isu ---------- */
@@ -423,7 +472,7 @@
   function buildBriefPrompt(issue) {
     return [
       `Sediakan nota taklimat ringkas untuk isu: ${issue.title}.`,
-      `Konteks daripada Isu Kawasan (daripada berita dalam talian): kementerian ${issue.ministry}; ${formatNumber(count(issue))} berita dalam 7 hari; sumber utama ${(issue.sources.official || 0) > 0 ? "berita dan kenyataan rasmi" : "berita"}; rekod Hansard: ${issue.hansard}`,
+      `Konteks daripada Isu Kawasan (daripada berita dalam talian): kementerian ${issue.ministry}; ${formatNumber(count(issue))} berita dalam 7 hari; sumber utama ${(issue.sources.official || 0) > 0 ? "berita dan kenyataan rasmi" : "berita"}`,
       "Susun mengikut latar belakang, perkara utama, pihak berkaitan, soalan yang wajar dibangkitkan, dan maklumat yang perlu disahkan."
     ].join(" ");
   }
@@ -433,8 +482,6 @@
       `Isu: ${issue.title}`,
       `Kementerian: ${issue.ministry}`,
       `Skor momentum: ${issue.momentum}/100 · ${formatNumber(count(issue))} berita dalam 7 hari`,
-      `Dewan hari ini: ${issue.dewan ? issue.dewan.label : "Tiada"}`,
-      `Rekod Hansard: ${issue.hansard}`,
       `Sudut soalan: ${issue.angle}`,
       "",
       "Sebutan terkini:",
@@ -465,7 +512,7 @@
 
     const stats = el("div", "stat-row");
     stats.append(
-      statTile("Skor momentum", String(issue.momentum), "daripada 100"),
+      statTile("Skor momentum", String(issue.momentum), scoreVerdict(issue.momentum)),
       statTile("Jumlah berita", formatNumber(count(issue))),
       statTile("Sumber berita", String(sourceCount(issue)))
     );

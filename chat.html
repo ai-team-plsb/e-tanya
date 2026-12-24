@@ -103,7 +103,7 @@
       <aside class="sidebar" aria-label="Navigasi ruang kerja">
         <nav>
           <button class="nav-item" id="nav-assistant" type="button" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Sediakan Soalan</button>
-          <button class="nav-item" id="nav-radar" type="button"><svg class="icon" aria-hidden="true"><use href="#i-radar"/></svg>Isu Kawasan<span class="nav-badge">Demo</span></button>
+          <button class="nav-item" id="nav-radar" type="button"><svg class="icon" aria-hidden="true"><use href="#i-radar"/></svg>Isu Kawasan</button>
           <button class="nav-item" id="nav-dewan" type="button" hidden style="display:none"><svg class="icon" aria-hidden="true"><use href="#i-dewan"/></svg>Soalan Tambahan<span class="nav-badge">Demo</span></button>
           <button class="nav-item" id="nav-guide" type="button" hidden style="display:none"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg>Panduan Pengguna</button>
         </nav>
@@ -122,7 +122,6 @@
         <section id="radar-view" class="insight-view" aria-labelledby="radar-title" hidden>
           <header class="insight-header">
             <div>
-              <p class="guide-eyebrow">Demo · Templat produksi</p>
               <h2 id="radar-title" tabindex="-1">Isu Kawasan</h2>
               <p>Isu yang sedang naik dalam berita pelbagai media, kenyataan rasmi kementerian, agensi dan Kabinet, serta media sosial awam, dipadankan dengan kawasan anda.</p>
             </div>
@@ -154,9 +153,7 @@
                   <li><span class="legend-dot tier-hot" aria-hidden="true"></span>Panas (75+)</li>
                   <li><span class="legend-dot tier-rising" aria-hidden="true"></span>Meningkat (55 hingga 74)</li>
                   <li><span class="legend-dot tier-watch" aria-hidden="true"></span>Dipantau (bawah 55)</li>
-                  <li><span class="legend-ring" aria-hidden="true"></span>Dalam Dewan hari ini</li>
-                  <li class="legend-note">Saiz titik: jumlah sebutan 24 jam</li>
-                </ul>
+                                                    </ul>
               </section>
               <section class="panel" aria-labelledby="radar-list-title">
                 <header class="panel-head">
@@ -172,11 +169,10 @@
           <details class="panel build-notes">
             <summary>Cara Isu Kawasan dibina untuk produksi</summary>
             <ol class="pipeline">
-              <li><strong>Sumber</strong><span>Berita dalam talian daripada pelbagai media (RSS dan Google News), kenyataan rasmi kementerian, agensi dan Kabinet, media sosial awam (percuma melalui Google News), serta Hansard. Setiap media diberi berat yang sama. Isu dipaparkan hanya jika disahkan oleh 1 sumber rasmi atau 2 media berita berbeza.</span></li>
+              <li><strong>Sumber</strong><span>Berita dalam talian daripada pelbagai media (RSS dan Google News), kenyataan rasmi kementerian, agensi dan Kabinet, media sosial awam (percuma melalui Google News). Setiap media diberi berat yang sama. Isu dipaparkan hanya jika disahkan oleh 1 sumber rasmi atau 2 media berita berbeza.</span></li>
               <li><strong>Pengumpulan berjadual</strong><span>Amazon EventBridge Scheduler mencetuskan AWS Lambda atau Step Functions setiap 15 minit. Data mentah disimpan dalam Amazon S3.</span></li>
               <li><strong>Pemprosesan AI</strong><span>Amazon Bedrock mengelaskan topik dan kementerian, mengukur sentimen, meringkaskan, dan mengenal pasti lokasi. Bedrock Guardrails menapis kandungan.</span></li>
               <li><strong>Indeks dan skor</strong><span>Amazon OpenSearch menyimpan carian teks dan vektor. Skor momentum menggabungkan kadar kenaikan sebutan, kepelbagaian sumber dan kaitan Parlimen.</span></li>
-              <li><strong>Padanan Parlimen</strong><span>Isu dipadankan dengan Hansard dan soalan dalam aturan urusan hari ini, kemudian ditanda jika melibatkan kawasan YB.</span></li>
               <li><strong>API dan paparan</strong><span>API Gateway dan Lambda memulangkan JSON dengan bentuk yang sama seperti <code>data/radar-isu.json</code>. Halaman ini tidak perlu diubah.</span></li>
             </ol>
             <p class="build-caveat">Sebelum produksi: semak syarat penggunaan setiap sumber media, keperluan data kekal di Malaysia, dan wilayah AWS bagi setiap perkhidmatan serta model.</p>
@@ -347,7 +343,7 @@
             <article class="guide-card">
               <span class="guide-step" aria-hidden="true">7</span>
               <div>
-                <h3>Cuba Isu Kawasan (demo)</h3>
+                <h3>Cuba Isu Kawasan</h3>
                 <p><strong>Isu Kawasan</strong> menunjukkan isu yang sedang naik di kawasan anda. Ia menggunakan data contoh dan boleh menghantar konteks terus kepada pembantu AI.</p>
               </div>
             </article>
