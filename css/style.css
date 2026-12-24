@@ -1304,3 +1304,33 @@ body.login-v2 .login-foot {
 }
 .radar-more:hover { background: #eef3fb; }.radar-key-text { white-space: normal; overflow: visible; text-overflow: clip; }
 #radar-title:focus { outline: none; }
+/* Arah isu dan umur berita */
+.trend-chip { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+.trend-up { background: #fdecee; color: #b42318; }
+.trend-down { background: #e7f6ec; color: #17733a; }
+.trend-flat { background: #eef1f7; color: #4a5568; }
+.radar-item-age { display: block; margin-top: 3px; font-size: 12px; color: #4a5568; }
+/* Butang soalan di atas butiran isu (desktop) */
+.radar-detail .detail-actions { margin: 14px 0 6px; }
+
+/* Telefon: teks lebih besar untuk Ahli Parlimen yang lebih berusia */
+@media (max-width: 640px) {
+  html { font-size: 17px; }
+  #radar-view .radar-item-body strong { font-size: 16px; }
+  #radar-view .radar-item-meta, #radar-view .radar-item-age { font-size: 14px; }
+  #radar-view .trend-chip { font-size: 13px; }
+  #radar-view .m-sub { font-size: 14px; }
+  #radar-view .m-seg button { font-size: 16px; padding: 11px; }
+  #radar-view .detail-head h3 { font-size: 24px; }
+  #radar-view .headline-text { font-size: 16px; line-height: 1.45; }
+  #radar-view .headline-meta { font-size: 13px; }
+  #radar-view .stat-label { font-size: 13px; }
+  #radar-view .stat-note { display: block; font-size: 12px; }
+  #radar-view .detail-actions .btn-primary { font-size: 16px; height: 56px; }
+  .sidebar .nav-item { font-size: 13px; }
+  .topbar .lockup-app small.m-seat { font-size: 13px; }
+  /* Butang soalan di skrin telefon kekal di bawah (sticky), jadi atur semula ke hujung */
+  #radar-view #radar-detail { display: none; }
+  #radar-view.m-detail #radar-detail { display: flex; flex-direction: column; }
+  #radar-view.m-detail #radar-detail > .detail-actions { order: 99; }
+}

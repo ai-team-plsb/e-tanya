@@ -136,6 +136,40 @@
     return data.issues.slice().sort((first, second) => second.momentum - first.momentum);
   }
 
+  /* Umur berita terkini: "Hari ini", "Semalam", "3 hari lalu" (ikut tarikh terbit dalam data) */
+  function parseDMY(text) {
+    const m = String(text || "").match(/(\d{1,2})\/(\d{1,2})\/(\d{4})/);
+    return m ? new Date(Number(m[3]), Number(m[2]) - 1, Number(m[1])) : null;
+  }
+  function latestAgeLabel(issue) {
+    const dates = (issue.headlines || []).map((h) => parseDMY(h.time)).filter(Boolean);
+    if (!dates.length) return "";
+    const latest = new Date(Math.max(...dates));
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    const days = Math.round((today - latest) / 86400000);
+    if (days <= 0) return "Berita terkini: hari ini";
+    if (days === 1) return "Berita terkini: semalam";
+    return `Berita terkini: ${days} hari lalu`;
+  }
+
+  /* Naik atau turun: minggu ini berbanding minggu lepas (prev7d daripada pipeline),
+     atau 3 hari terakhir berbanding 3 hari terawal dalam trend 7 hari jika prev7d tiada */
+  function trendOf(issue) {
+    let now, before;
+    if (issue.prev7d != null && issue.last7d != null) {
+      now = issue.last7d;
+      before = issue.prev7d;
+    } else {
+      const t = issue.trend7d || [];
+      now = t.slice(-3).reduce((a, b) => a + b, 0);
+      before = t.slice(0, 3).reduce((a, b) => a + b, 0);
+    }
+    if (now > before) return { id: "up", label: "Naik", arrow: "\u2191" };
+    if (now < before) return { id: "down", label: "Turun", arrow: "\u2193" };
+    return { id: "flat", label: "Stabil", arrow: "\u2192" };
+  }
+
   /* Skor dalam perkataan, supaya MP tahu sama ada tinggi atau rendah */
   function scoreVerdict(score) {
     if (score >= 75) return "Tinggi: perlu perhatian segera";
@@ -354,7 +388,11 @@
       const meta = el("span", "radar-item-meta");
       const tierLabel = el("span", "tier-label tier-" + tier.id);
       tierLabel.append(icon(tier.icon), document.createTextNode(`${tier.label} ${issue.momentum}`));
-      meta.append(tierLabel, document.createTextNode(` · ${formatNumber(count(issue))} berita`));
+      const trend = trendOf(issue);
+      meta.append(tierLabel, document.createTextNode(` · ${formatNumber(count(issue))} berita · `),
+                  el("span", "trend-chip trend-" + trend.id, `${trend.arrow} ${trend.label}`));
+      const age = latestAgeLabel(issue);
+      if (age) meta.append(el("span", "radar-item-age", age));
       const badges = el("span", "badge-row");
       issueBadges(issue).forEach((node) => badges.append(node));
       body.append(title, meta);
@@ -513,8 +551,9 @@
     const stats = el("div", "stat-row");
     stats.append(
       statTile("Skor momentum", String(issue.momentum), scoreVerdict(issue.momentum)),
-      statTile("Jumlah berita", formatNumber(count(issue))),
-      statTile("Sumber berita", String(sourceCount(issue)))
+      statTile("Jumlah berita", formatNumber(count(issue)), latestAgeLabel(issue).replace("Berita terkini: ", "Terkini ")),
+      statTile("Arah isu", `${trendOf(issue).arrow} ${trendOf(issue).label}`,
+               issue.prev7d != null ? "berbanding minggu lepas" : "berbanding awal minggu")
     );
 
     const trend = block("Berita dalam 7 hari terakhir");
@@ -572,7 +611,8 @@
     back.append(icon("i-arrow-left"), document.createTextNode("Tukar isu"));
     back.addEventListener("click", closeMobileDetail);
 
-    els.detail.append(back, header, stats, trend, charts, parliament, headlines, actions, note);
+    /* Soalan lisan / bukan lisan diutamakan: terus di bawah tajuk isu */
+    els.detail.append(back, header, actions, stats, trend, charts, parliament, headlines, note);
   }
 
   /* ---------- Telefon: Senarai / Peta dan skrin butiran ---------- */
