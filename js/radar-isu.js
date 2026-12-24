@@ -27,9 +27,9 @@
     { id: "watch", min: 0, label: "Dipantau", icon: "i-eye" }
   ];
   const SOURCES = [
-    { key: "news", label: "Berita", className: "seg-news" },
-    { key: "social", label: "Media sosial", className: "seg-social" },
-    { key: "complaints", label: "Aduan awam", className: "seg-complaints" }
+    { key: "news", label: "Media berita", className: "seg-news" },
+    { key: "official", label: "Kenyataan rasmi", className: "seg-complaints" },
+    { key: "social", label: "Media sosial", className: "seg-social" }
   ];
   const SENTIMENT = [
     { key: "negative", label: "Negatif", className: "seg-negative" },
@@ -332,7 +332,7 @@
     const wrap = el("div", "stack");
     const bar = el("div", "stack-bar");
     bar.setAttribute("role", "img");
-    bar.setAttribute("aria-label", label + ": " + parts.map((part) => `${part.label} ${values[part.key]}%`).join(", "));
+    bar.setAttribute("aria-label", label + ": " + parts.map((part) => `${part.label} ${values[part.key] || 0}%`).join(", "));
     parts.forEach((part) => {
       const value = values[part.key];
       if (!value) return;
@@ -345,7 +345,7 @@
     legend.setAttribute("aria-hidden", "true");
     parts.forEach((part) => {
       const item = el("li");
-      item.append(el("span", "swatch " + part.className), document.createTextNode(`${part.label} ${values[part.key]}%`));
+      item.append(el("span", "swatch " + part.className), document.createTextNode(`${part.label} ${values[part.key] || 0}%`));
       legend.append(item);
     });
     wrap.append(bar, legend);
@@ -423,7 +423,7 @@
   function buildBriefPrompt(issue) {
     return [
       `Sediakan nota taklimat ringkas untuk isu: ${issue.title}.`,
-      `Konteks daripada Isu Kawasan (daripada berita dalam talian): kementerian ${issue.ministry}; ${formatNumber(count(issue))} berita dalam 7 hari; sumber utama ${issue.sources.social >= issue.sources.news ? "media sosial" : "berita"}; rekod Hansard: ${issue.hansard}`,
+      `Konteks daripada Isu Kawasan (daripada berita dalam talian): kementerian ${issue.ministry}; ${formatNumber(count(issue))} berita dalam 7 hari; sumber utama ${(issue.sources.official || 0) > 0 ? "berita dan kenyataan rasmi" : "berita"}; rekod Hansard: ${issue.hansard}`,
       "Susun mengikut latar belakang, perkara utama, pihak berkaitan, soalan yang wajar dibangkitkan, dan maklumat yang perlu disahkan."
     ].join(" ");
   }
@@ -496,7 +496,12 @@
       const item = el("li");
       const text = el(headline.link ? "a" : "span", "headline-text", headline.text);
       if (headline.link) { text.href = headline.link; text.target = "_blank"; text.rel = "noopener noreferrer"; }
-      item.append(text, el("span", "headline-meta", [headline.source, headline.time].filter(Boolean).join(" · ")));
+      const meta = el("span", "headline-meta", [headline.source, headline.time].filter(Boolean).join(" · "));
+      const tag = headline.ybStatement ? "Kenyataan YB"
+        : headline.kind === "rasmi" ? "Kenyataan rasmi"
+        : headline.kind === "sosial" ? "Media sosial" : "";
+      if (tag) meta.prepend(el("span", "badge badge-official", tag), document.createTextNode(" "));
+      item.append(text, meta);
       headlineList.append(item);
     });
     headlines.append(headlineList);

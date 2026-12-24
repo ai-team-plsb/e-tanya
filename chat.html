@@ -124,7 +124,7 @@
             <div>
               <p class="guide-eyebrow">Demo · Templat produksi</p>
               <h2 id="radar-title" tabindex="-1">Isu Kawasan</h2>
-              <p>Isu yang sedang naik dalam berita, media sosial dan aduan awam, dipadankan dengan urusan Dewan hari ini dan kawasan anda.</p>
+              <p>Isu yang sedang naik dalam berita pelbagai media, kenyataan rasmi kementerian, agensi dan Kabinet, serta media sosial awam, dipadankan dengan kawasan anda.</p>
             </div>
             <p id="radar-updated" class="insight-updated"></p>
           </header>
@@ -172,7 +172,7 @@
           <details class="panel build-notes">
             <summary>Cara Isu Kawasan dibina untuk produksi</summary>
             <ol class="pipeline">
-              <li><strong>Sumber</strong><span>Berita dalam talian (RSS), media sosial awam, aduan awam, Hansard dan Aturan Urusan Mesyuarat harian.</span></li>
+              <li><strong>Sumber</strong><span>Berita dalam talian daripada pelbagai media (RSS dan Google News), kenyataan rasmi kementerian, agensi dan Kabinet, media sosial awam (percuma melalui Google News), serta Hansard. Setiap media diberi berat yang sama. Isu dipaparkan hanya jika disahkan oleh 1 sumber rasmi atau 2 media berita berbeza.</span></li>
               <li><strong>Pengumpulan berjadual</strong><span>Amazon EventBridge Scheduler mencetuskan AWS Lambda atau Step Functions setiap 15 minit. Data mentah disimpan dalam Amazon S3.</span></li>
               <li><strong>Pemprosesan AI</strong><span>Amazon Bedrock mengelaskan topik dan kementerian, mengukur sentimen, meringkaskan, dan mengenal pasti lokasi. Bedrock Guardrails menapis kandungan.</span></li>
               <li><strong>Indeks dan skor</strong><span>Amazon OpenSearch menyimpan carian teks dan vektor. Skor momentum menggabungkan kadar kenaikan sebutan, kepelbagaian sumber dan kaitan Parlimen.</span></li>
